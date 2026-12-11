@@ -1,0 +1,1563 @@
+% !TeX program = pdflatex
+% Documento de Requisitos de Software — Equipo 12.
+% Compilar: latexmk -pdf DRS_Equipo12_v1.1.tex
+% Imágenes del proyecto: carpeta imagenes.
+\documentclass[11pt,a4paper]{article}
+
+% ===================== FORMATO GENERAL =====================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{geometry}
+\geometry{top=2.35cm,bottom=2.25cm,left=1.9cm,right=1.9cm,headheight=15pt,headsep=12pt,footskip=23pt}
+\usepackage[table]{xcolor}
+\definecolor{AzulDRN}{HTML}{214F7C}
+\definecolor{AzulClaro}{HTML}{E8EFF6}
+\definecolor{GrisTexto}{HTML}{525B65}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{needspace}
+\usepackage{array,booktabs,longtable,calc}
+\usepackage{ragged2e}
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{xurl}
+\hypersetup{colorlinks=true,linkcolor=AzulDRN,urlcolor=AzulDRN,
+ pdftitle={Documento de Requisitos de Software - Equipo 12},
+ pdfauthor={Wilma Martínez Ramírez; Santiago Navarro Pulido; Mitul Rebolledo Gallardo}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.0}
+\raggedbottom
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash\hspace{0pt}}p{#1}}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.17}
+\setlength{\LTpre}{5pt}
+\setlength{\LTpost}{8pt}
+\setlength{\LTcapwidth}{\textwidth}
+\captionsetup{font=small,labelfont=bf,justification=centering,skip=7pt}
+\addto\captionsspanish{\renewcommand{\tablename}{Tabla}\renewcommand{\contentsname}{Índice}}
+
+% Títulos azules y líneas finas del formato existente del Equipo 12.
+\titleformat{\section}{\Large\bfseries\color{AzulDRN}}{\thesection}{0.8em}{}[\vspace{2pt}\titlerule]
+\titleformat{\subsection}{\large\bfseries\color{AzulDRN}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{AzulDRN}}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{12pt}{9pt}
+\titlespacing*{\subsection}{0pt}{12pt}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{GrisTexto}Documento de Requisitos de Software — Equipo 12}
+\fancyhead[R]{\footnotesize\color{GrisTexto}v1.1}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+
+% Formato de requisitos y marcadores de imágenes.
+\usepackage{enumitem}
+\usepackage{tabularx}
+\DeclareUnicodeCharacter{2190}{\ensuremath{\leftarrow}}
+\setlist{nosep,leftmargin=*}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2260}{\ensuremath{\ne}}
+\DeclareUnicodeCharacter{202F}{\,}
+\newcommand{\imagenpendiente}[3]{%
+  \begin{figure}[H]
+  \centering
+  \IfFileExists{#1}{%
+    \includegraphics[width=0.85\linewidth,height=0.57\textheight,keepaspectratio]{#1}%
+  }{%
+    \fbox{\parbox[c][#3][c]{0.82\linewidth}{\centering
+       \color{GrisTexto}\textbf{Espacio reservado para imagen}\\[5pt]
+       #2\\[5pt]\texttt{\detokenize{#1}}}}%
+  }
+  \caption{#2}
+  \end{figure}
+}
+
+
+
+% ================= FICHAS DE REQUISITOS ====================
+% Argumentos: ID, estado, requisito, origen, prioridad, validación, verificación.
+\newcommand{\fichaRS}[7]{%
+  \par\noindent
+  \begin{minipage}{\textwidth}
+  \small
+  \setlength{\tabcolsep}{6pt}%
+  \renewcommand{\arraystretch}{1.15}%
+  \begin{tabularx}{\textwidth}{@{}P{0.20\textwidth}X@{}}
+  \toprule
+  \rowcolor{AzulClaro}
+  \textbf{\color{AzulDRN}ID} & \textbf{\color{AzulDRN}#1}\hfill\textbf{Estado:} #2 \\
+  \midrule
+  \textbf{Requisito} & #3 \\
+  \addlinespace[2pt]
+  \textbf{Origen} & #4 \\
+  \addlinespace[2pt]
+  \textbf{Prioridad} & #5 \\
+  \addlinespace[2pt]
+  \textbf{Verificación} & #7 \\
+  \addlinespace[2pt]
+  \textbf{Validación} & #6 \\
+  \bottomrule
+  \end{tabularx}
+  \end{minipage}\par\vspace{7pt}%
+}
+
+% ======================== PORTADA =========================
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\raggedright
+{\small\bfseries\color{AzulDRN} UNIVERSIDAD VERACRUZANA\par}
+{\small Facultad de Estadística e Informática\par}
+\vspace{0.5cm}
+{\color{AzulDRN}\rule{\textwidth}{1.1pt}}\par
+\vspace{2.2cm}
+{\Large\bfseries\color{AzulDRN} EQUIPO 12 \enspace | \enspace DRS\par}
+\vspace{0.6cm}
+{\fontsize{32}{36}\selectfont\bfseries Documento de\\Requisitos de Software\par}
+\vspace{0.5cm}
+{\color{AzulDRN}\rule{3.2cm}{2.2pt}}\par
+\vspace{0.65cm}
+{\Large Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares\par}
+\vspace{0.35cm}
+{\large\color{GrisTexto} Especificación de Requisitos de Software\par}
+\vspace{0.5cm}
+{\setlength{\fboxsep}{8pt}\colorbox{AzulClaro}{\strut\bfseries\color{AzulDRN} Versión v1.1 \quad / \quad Revisión estructural}}\par
+\vfill
+% Datos del equipo. Modificar aquí si cambia la versión o la fecha.
+{\small\bfseries\color{AzulDRN} INTEGRANTES DEL EQUIPO\par}
+\vspace{0.25cm}
+{\large Wilma Martínez Ramírez\par
+Santiago Navarro Pulido\par
+Mitul Rebolledo Gallardo\par}
+\vspace{0.65cm}
+{\color{AzulDRN}\rule{\textwidth}{0.5pt}}\par
+\vspace{0.25cm}
+{\small\textbf{Fecha de emisión original:} 21 de noviembre de 2026\par\textbf{Fecha de revisión:} 11 de diciembre de 2026\par}
+\end{titlepage}
+
+
+\pagenumbering{arabic}
+
+\hypersetup{pageanchor=true}
+
+% ==================== CONTROL DE VERSIONES ==================
+
+\section*{Control de revisiones y cambios}
+
+\addcontentsline{toc}{section}{Control de revisiones y cambios}
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 6\tabcolsep) * \real{0.12}} P{(\textwidth - 6\tabcolsep) * \real{0.16}} P{(\textwidth - 6\tabcolsep) * \real{0.46}} P{(\textwidth - 6\tabcolsep) * \real{0.26}}@{}}
+\caption{Control de versiones}\label{tab:drs-1}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Versión} & \textbf{Fecha} & \textbf{Motivo} & \textbf{Estado / revisión} \\
+\midrule
+\endfirsthead
+\caption[]{Control de versiones (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Versión} & \textbf{Fecha} & \textbf{Motivo} & \textbf{Estado / revisión} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{v0.1} & 12/11/2026 & Primer borrador derivado de CU-01--CU-10 y DRN v0.5. & Propuesta del equipo; revisión sin acreditar. \\
+\addlinespace[2pt]
+\textbf{v0.2} & 15/11/2026 & Integración del diccionario de datos y revisión de trazabilidad con DRN y DRU & Pendiente de validación \\
+\addlinespace[2pt]
+\textbf{v0.3} & 21/11/2026 & Trazabilidad de la sesión de validación con la UAT, retiro del CU-10, integración de criterios de aceptación y prototipo de baja fidelidad & Borrador técnico. \\
+\addlinespace[2pt]
+\textbf{v1.0} & 07/11/2026 & Migración a LaTeX, conservando trazabilidad y revisión de trazabilidad con la sesión de validación & En proceso de Validación\\
+\addlinespace[2pt]
+\textbf{v1.1} & 11/12/2026 & Reestructuración del DRS conforme al catálogo de casos de uso vigente e incorporación de los apartados de datos, interfaces, calidad, verificación y validación. & En revisión. \\
+\addlinespace[2pt]
+\textbf{v1.1} & 11/12/2026 & Actualización de la matriz de trazabilidad bidireccional, conservando los identificadores de los requisitos existentes. & Pendiente de revisión. \\
+\addlinespace[2pt]
+\textbf{v1.1} & 11/12/2026 & Revisión de redacción y actualización de propósito, alcance, clases de usuario, referencias, asuntos abiertos y glosario conforme al DRN y DRU vigentes. Homologación de las referencias de origen de RQ-01 y RQ-02. Se conservan los enunciados de los requisitos y sus criterios de verificación. & En revisión. \\
+\addlinespace[2pt]
+\textbf{v1.1} & 11/12/2026 & Ajuste de la presentación del diccionario de datos y del registro de inspección formal a orientación vertical, sin modificar su contenido. & En revisión. \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+\clearpage
+
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+
+\clearpage
+
+% ==================== INTRODUCCIÓN ====================
+
+\section{Introducción}
+
+\Needspace{9\baselineskip}
+
+\subsection{Propósito}
+
+El presente Documento de Requisitos de Software (DRS) tiene como propósito especificar los requisitos funcionales, de datos, de interfaces y de calidad del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares, a partir de los objetivos y elementos de alcance del DRN v1.0 y de los requisitos de usuario y casos de uso del DRU v1.1.
+
+Los requisitos se presentan junto con su origen, prioridad, estado, verificación y validación. En esta versión se mantiene pendiente su revisión individual y la definición de los criterios de aceptación correspondientes. Las referencias a casos de uso de versiones anteriores se conservan hasta concluir la homologación con el DRU vigente.
+
+\Needspace{9\baselineskip}
+
+\subsection{Convenciones}
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 2\tabcolsep) * \real{0.27}} P{(\textwidth - 2\tabcolsep) * \real{0.73}}@{}}
+\caption{Convenciones del DRS}\label{tab:drs-2}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Marca / identificador} & \textbf{Uso} \\
+\midrule
+\endfirsthead
+\caption[]{Convenciones del DRS (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Marca / identificador} & \textbf{Uso} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{RS-NN-MM} & Requisito de software funcional. Los identificadores existentes se conservan; su relación con los casos de uso vigentes se establece en el apéndice C. \\
+\addlinespace[2pt]
+\textbf{RQ-0N} & Requisito candidato de calidad correspondiente a QC-0N del DRU. \\
+\addlinespace[2pt]
+\textbf{OB / AL / NU / RU / CU} & Objetivo de negocio, alcance, necesidad, requisito de usuario y caso de uso. Se citan por ID sin reproducir su texto. \\
+\addlinespace[2pt]
+\textbf{RN / AA / RC / DOC} & Regla de negocio, asunto abierto, Registro Común y documento normativo o institucional. \\
+\addlinespace[2pt]
+\textbf{[Supuesto]} & Interacción o decisión que no cuenta con validación institucional. \\
+\addlinespace[2pt]
+\textbf{[TBD: pregunta → destinatario]} & Dato, regla o umbral por determinar mediante la instancia indicada. \\
+\addlinespace[2pt]
+\textbf{Prioridad / Estado / Validación} & Prioridad sugerida por el equipo y su criterio, confirmación pendiente [AA-01]; estado Propuesto; validación Sin validar. \\
+\addlinespace[2pt]
+\textbf{Verificación} & Comprobación prevista para aceptar el requisito; no indica prueba ejecutada. \\
+\addlinespace[2pt]
+\textbf{E2-.. / VAL-..} & Fragmento de evidencia y observación de interesado de la segunda entrevista. No implican que un RS esté validado. \\
+\addlinespace[2pt]
+\textbf{CA-RS-.. / CA-RQ-..} & Criterio de aceptación candidato en Dado--Cuando--Entonces, asociado a un requisito. \\
+\addlinespace[2pt]
+\textbf{PR-..} & Observación de revisión de prototipo de baja fidelidad, formulada por el equipo, no por la UAT. \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+\Needspace{9\baselineskip}
+
+\subsection{Alcance}
+
+El alcance propuesto del producto comprende la consulta autorizada del estado y los antecedentes de las solicitudes (AL-01), el registro de la revisión y retroalimentación sobre los apoyos (AL-02), el registro y consulta de comunicaciones pertinentes (AL-03), el registro de acuerdos y actuaciones de seguimiento (AL-04), así como el registro de solicitudes y la documentación de su evaluación de factibilidad operativa (AL-05).
+
+El sistema no sustituye las decisiones de las instancias competentes ni aprueba ajustes razonables curriculares [RN-01]. Las ampliaciones y precisiones identificadas en el DRU, incluido el desistimiento voluntario, permanecen pendientes de confirmación [AA-01; AA-05; AA-08].
+
+\Needspace{9\baselineskip}
+
+\subsection{Referencias}
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 2\tabcolsep) * \real{0.29}} P{(\textwidth - 2\tabcolsep) * \real{0.71}}@{}}
+\caption{Documentos y fuentes de referencia}\label{tab:drs-3}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Documento / fuente} & \textbf{Referencia utilizada} \\
+\midrule
+\endfirsthead
+\caption[]{Documentos y fuentes de referencia (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Documento / fuente} & \textbf{Referencia utilizada} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{DRN v1.0 (Equipo 12)} & Objetivos OB-01--OB-03, alcance AL-01--AL-05, métricas, interesados y asuntos abiertos. \\
+\addlinespace[2pt]
+\textbf{DRU v1.1 (Equipo 12)} & Necesidades y requisitos de usuario, CU-01--CU-15, reglas de negocio, modelo de eventos, catálogo de estados y necesidades de calidad. \\
+\addlinespace[2pt]
+\textbf{Registro Común de la UAT (PY-03)} & Evidencia de la primera sesión de entrevista del 21/10/2026; pendiente de validación por la UAT. \\
+\addlinespace[2pt]
+\textbf{Segunda entrevista con la UAT} & Fragmentos E2-01--E2-25 y observaciones VAL-01--VAL-25. Evidencia de prácticas y necesidades; no implica la aprobación del software. \\
+\addlinespace[2pt]
+\textbf{DOC-11, DOC-31, DOC-45, DOC-46, DOC-47} & Documentos normativos e institucionales identificados en el DRN. \\
+\addlinespace[2pt]
+\textbf{Wiegers y Beatty (2013)} & \textit{Software Requirements}, 3.ª ed. Referencia metodológica para la especificación y trazabilidad de requisitos. \\
+\addlinespace[2pt]
+
+\end{longtable}
+}
+
+\Needspace{10\baselineskip}
+
+% ==================== DESCRIPCIÓN GENERAL ====================
+
+\section{Descripción general}
+
+\Needspace{9\baselineskip}
+
+\subsection{Perspectiva del producto}
+
+La solución propuesta busca mantener constancias consultables sobre solicitudes, factibilidad operativa de atención, comunicaciones, actuaciones de seguimiento y retroalimentación. Los servicios técnicos de la UAT no equivalen al procedimiento completo de ajustes curriculares y no acreditan integraciones automáticas [AA-01; AA-05; AA-06].
+
+\Needspace{9\baselineskip}
+
+\subsection{Clases de usuario}
+
+Las clases de usuario corresponden a los cuatro actores candidatos identificados en el DRU. Sus responsabilidades y permisos específicos permanecen sujetos a confirmación [AA-06; AA-10].
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 4\tabcolsep) * \real{0.2}} P{(\textwidth - 4\tabcolsep) * \real{0.4}} P{(\textwidth - 4\tabcolsep) * \real{0.4}}@{}}
+\caption{Clases de usuario candidatas}\label{tab:drs-4}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Actor candidato} & \textbf{Casos de uso según DRU} & \textbf{Aspectos sin confirmar} \\
+\midrule
+\endfirsthead
+\caption[]{Clases de usuario candidatas (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Actor candidato} & \textbf{Casos de uso según DRU} & \textbf{Aspectos sin confirmar} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{AC-01 · SOLICITANTE} & CU-01, CU-02, CU-03, CU-04, CU-07, CU-13 y CU-14 (cuando sea la persona beneficiaria). & Identificación, titularidad, acceso y condiciones de participación [AA-06; AA-10; AA-11]. \\
+\addlinespace[2pt]
+\textbf{AC-02 · ENCARGADO DE LA UAT} & CU-05, CU-06, CU-07, CU-08, CU-09, CU-10, CU-11, CU-12, CU-13 y CU-15. & Atribuciones, permisos y condiciones de gestión operativa; no se le atribuye aprobación curricular [AA-01; AA-06; AA-08; AA-10]. \\
+\addlinespace[2pt]
+\textbf{AC-03 · DOCENTE} & CU-01, CU-02, CU-03, CU-04, CU-07, CU-12, CU-13, CU-14 (participación por confirmar) y CU-15. & Titularidad de las solicitudes propias, información pertinente y permisos [AA-06; AA-10]. \\
+\addlinespace[2pt]
+\textbf{AC-04 · SERVICIO SOCIAL} & CU-01, CU-03, CU-07, CU-08, CU-10, CU-12, CU-13 y CU-15. & Operaciones de inserción delegada y consulta restringida [AA-06; AA-10]. \\
+\addlinespace[2pt]
+
+\end{longtable}
+}
+
+La participación directa de las personas beneficiarias que no coinciden con la persona solicitante permanece pendiente de definición. Las demás instancias institucionales se consideran interesados del negocio conforme al DRN; no se les asignan permisos de interacción con el software [AA-01; AA-06].
+
+\Needspace{9\baselineskip}
+
+\subsection{Entorno de operación}
+
+Actualmente no se dispone de evidencia que permita determinar las condiciones tecnológicas bajo las cuales operará el sistema. Por lo tanto, el entorno de operación descrito constituye una propuesta del Equipo 12, sujeta a revisión y confirmación por las instancias correspondientes [AA-01; AA-04; AA-06].
+
+Considerando la naturaleza del producto, la diversidad de sus actores y las necesidades de accesibilidad identificadas, se propone que el sistema opere como una aplicación web, accesible mediante navegadores de uso común desde computadoras de escritorio, portátiles y dispositivos móviles con conexión a Internet.
+
+El entorno de operación deberá considerar la compatibilidad con tecnologías de asistencia, particularmente lectores de pantalla, así como la navegación mediante teclado, conforme a las necesidades de calidad identificadas en el DRU [RC-P03-02; VAL-06; QC-01].
+
+Se propone que el sistema se encuentre alojado en infraestructura institucional o en aquella que sea autorizada por la Universidad Veracruzana, considerando las condiciones de seguridad, disponibilidad y protección de datos personales correspondientes.
+
+La infraestructura definitiva, los navegadores y dispositivos compatibles, las condiciones de conectividad y los mecanismos de acceso permanecen pendientes de confirmación [AA-04; AA-06; AA-10; AA-11; AA-13].
+\Needspace{9\baselineskip}
+
+\subsection{Restricciones}
+
+Las atribuciones institucionales limitan las decisiones curriculares [RN-01; DOC-31; DOC-45; DOC-46]. El tratamiento de datos personales debe atender las disposiciones pertinentes [RN-02; DOC-11]. La retroalimentación no equivale a aprobación curricular ni determina un cierre universal [RN-03]. No hay evidencia que autorice reglas técnicas de plataforma, interfaces o interoperabilidad [AA-06; AA-10].
+
+\Needspace{9\baselineskip}
+
+\subsection{Supuestos y dependencias}
+
+Se mantienen los supuestos y dependencias establecidos en el DRN. La especificación de los requisitos depende de la confirmación del alcance, las responsabilidades de los actores, las condiciones de acceso, el catálogo de estados y la información necesaria para la atención de las solicitudes [AA-01; AA-05; AA-06; AA-08; AA-10; AA-15]. Las prioridades y los criterios de aceptación deberán acordarse con los interesados correspondientes [AA-13].
+
+\Needspace{10\baselineskip}
+
+% ==================== REQUISITOS FUNCIONALES POR CASO DE USO ====================
+
+\section{Requisitos funcionales por caso de uso}
+
+Los requisitos funcionales se organizan por caso de uso conforme al DRU v1.1. Se derivan de las respuestas del sistema, los flujos, las postcondiciones y las garantías mínimas de los casos de uso, considerando las reglas de negocio aplicables.
+
+Los requisitos existentes conservan sus identificadores y permanecen sujetos a revisión respecto a los CU vigentes. Las verificaciones se presentan como criterios propuestos; no corresponden a pruebas ejecutadas.
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-01 --- Solicitar apoyo}
+
+Referencia anterior: CU-01.
+
+La persona solicitante registra su petición. Información y validaciones aún no aprobadas [RU-08; AA-05; AA-10].
+
+% RS-01-01
+
+\fichaRS
+{RS-01-01}
+{Propuesto}
+{Cuando el SOLICITANTE solicite apoyo, el SISTEMA debe solicitar una descripción de la necesidad de apoyo.[AA-10]}
+{CU-01, flujo normal pasos 1--2; RU-08; RC-P03-01; [Supuesto]}
+{Alta (sugerida); objetivo inicial de CU-01; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Iniciar un registro; comprobar que puede aportarse una descripción de la necesidad sin exigir campos no acordados.}
+
+% RS-01-02
+
+\fichaRS
+{RS-01-02}
+{Propuesto}
+{Cuando el SOLICITANTE proporcione la información de una solicitud, el SISTEMA debe verificar que cumplan las reglas de validación de datos para las solicitudes.}
+{CU-01, flujo normal paso 3; P-09; AA-08; AA-10; [Supuesto]}
+{Alta (sugerida); evita registros inválidos; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Proporcionar datos que cumplan y que incumplan las reglas una vez definidas; aceptar solo los válidos; campos y formatos: [TBD: reglas de datos → UAT y responsables de datos].}
+
+% RS-01-03
+
+\fichaRS
+{RS-01-03}
+{Propuesto}
+{Cuando el SOLICITANTE confirme una solicitud cuyos datos cumplan las reglas de registro, el SISTEMA debe registrar la solicitud.}
+{CU-01, flujo normal pasos 4--6 y postcondición; [Supuesto]}
+{Alta (sugerida); resultado básico del caso; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Confirmar una solicitud válida y constatar que existe una solicitud registrada y se comunica el resultado.}
+
+% RS-01-04
+
+\fichaRS
+{RS-01-04}
+{Propuesto}
+{Si los datos proporcionados incumplen las reglas de registro, el SISTEMA debe identificar los datos que requieren corrección.}
+{CU-01, flujo alternativo FA-01, paso de origen 3; garantía mínima; AA-08; AA-10}
+{Alta (sugerida); garantía mínima de CU-01; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Introducir información inválida; comprobar que se señala lo que requiere corrección y no se confirma un registro válido.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-02 --- Cancelar solicitud de apoyo}
+
+Referencia anterior: CU-10.
+
+Los requisitos de cancelación de la versión anterior se mantienen como antecedente. Su aplicación al desistimiento voluntario propuesto en CU-02 permanece pendiente [AA-05; AA-08].
+
+El solicitante pide cancelar su solicitud; condiciones y cobertura de alcance no aprobadas [RU-10; AA-05; AA-08].
+
+% RS-10-01
+
+\fichaRS
+{RS-10-01}
+{Propuesto}
+{Antes de procesar la cancelación de una solicitud, el SISTEMA debe comprobar su existencia y que el SOLICITANTE esté autorizado para solicitarla.}
+{CU-10, flujo normal pasos 1--2; PRE-1/PRE-2; [Supuesto]}
+{Alta (sugerida); seguridad de estado; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar cancelar propia y ajena; rechazar la no autorizada sin revelar datos.}
+
+% RS-10-02
+
+\fichaRS
+{RS-10-02}
+{Propuesto}
+{Cuando el SOLICITANTE confirme su solicitud de cancelación, el SISTEMA debe comprobar las condiciones de procedencia que determine la autoridad competente.}
+{CU-10, flujo normal pasos 3--4; PRE-3; AA-05; AA-08}
+{Media (sugerida); capacidad fuera de alcance explícito; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Probar solicitud con estados cancelables/no cancelables cuando se acuerde catálogo [TBD: reglas de cancelación → autoridad/UAT].}
+
+% RS-10-03
+
+\fichaRS
+{RS-10-03}
+{Propuesto}
+{Cuando proceda la cancelación, el SISTEMA debe registrar ese resultado y comunicarlo al SOLICITANTE sin eliminar por esa operación los antecedentes documentados.}
+{CU-10, flujo normal paso 5 y POST-1/POST-2; [Supuesto]; AA-10}
+{Media (sugerida); resultado propuesto no aprobado; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Realizar cancelación procedente; verificar constancia, comunicación y retención de antecedentes sujeta a política.}
+
+% RS-10-04
+
+\fichaRS
+{RS-10-04}
+{Propuesto}
+{Si la cancelación no procede o la solicitud no es consultable, el SISTEMA no debe declararla cancelada ni modificar su último estado confirmado.}
+{CU-10, excepción EX1 y garantía mínima; AA-08; AA-10}
+{Alta (sugerida); garantía mínima de integridad; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Simular una cancelación que no proceda según reglas aprobadas; comprobar que no se registra como cancelada y conserva su estado previo.}
+
+\Needspace{10\baselineskip}
+
+\subsection{CU-03 --- Corregir / Actualizar solicitud}
+
+\textbf{[PENDIENTE]} Derivar los requisitos funcionales y sus criterios de aceptación a partir del DRU vigente.
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-04 --- Consultar estado de solicitud}
+
+Referencia anterior: CU-03.
+
+El solicitante consulta el estado de revisión y el resultado de factibilidad disponible [RU-01; AL-01].
+
+% RS-03-01
+
+\fichaRS
+{RS-03-01}
+{Propuesto}
+{Antes de proporcionar el estado de revisión de una solicitud, el SISTEMA debe comprobar que el SOLICITANTE esté autorizado para consultarla.}
+{CU-03, precondiciones PRE-1/PRE-2 y flujo normal; RN-02; [Supuesto]}
+{Alta (sugerida); protege información de terceros; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar consulta propia y ajena; permitir solo la autorizada, usando permisos acordados.}
+
+% RS-03-02
+
+\fichaRS
+{RS-03-02}
+{Propuesto}
+{Cuando el SOLICITANTE autorizado consulte una solicitud que tenga un resultado de factibilidad registrado, el SISTEMA debe proporcionarle dicho resultado si cuenta con autorización para acceder a él.}
+{CU-03, descripción, flujo normal y POST-1/POST-2; [Supuesto]}
+{Alta (sugerida); objetivo CU-03; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar un resultado permitido y verificar que coincide con el registrado y no altera su estado.}
+
+% RS-03-03
+
+\fichaRS
+{RS-03-03}
+{Propuesto}
+{Si la consulta del SOLICITANTE no identifica una solicitud existente, el SISTEMA debe informar que no encuentra una coincidencia, sin atribuirle un resultado de factibilidad.}
+{CU-03, flujo alternativo FA-01; EV-05; [Supuesto]}
+{Media (sugerida); manejo de caso no concluido; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar datos que no identifiquen una solicitud existente; comprobar que se informa la ausencia sin publicar resultados de otras solicitudes.}
+
+% RS-03-04
+
+\fichaRS
+{RS-03-04}
+{Propuesto}
+{Si la solicitud no es consultable por el SOLICITANTE, el SISTEMA no debe divulgar su resultado ni modificar el registro.}
+{CU-03, excepción y garantía mínima; RN-02; AA-06; AA-10}
+{Alta (sugerida); privacidad y garantía mínima; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar consulta no autorizada; constatar que no se comunica resultado ni se altera la solicitud.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-05 --- Asignar responsable de solicitud}
+
+\textbf{[PENDIENTE]} Derivar los requisitos funcionales y sus criterios de aceptación a partir del DRU vigente.
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-06 --- Evaluar y dictaminar solicitud}
+
+Referencia anterior: CU-02.
+
+El encargado documenta un dictamen de factibilidad operativa de atención; no emite aprobación curricular [RU-09; RN-01].
+
+% RS-02-01
+
+\fichaRS
+{RS-02-01}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT solicite dictaminar la factibilidad operativa de una solicitud, el SISTEMA debe proporcionar las solicitudes que esté autorizado a revisar.}
+{CU-02, flujo normal pasos 1--2; RU-09; [Supuesto]}
+{Alta (sugerida); condición previa de revisión; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Con autorizaciones de prueba definidas, comprobar que el encargado solo consulta solicitudes permitidas [TBD: permisos → responsables del proceso].}
+
+% RS-02-02
+
+\fichaRS
+{RS-02-02}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT seleccione una solicitud para dictaminarla, el SISTEMA debe proporcionarle la información registrada que corresponda a su revisión.}
+{CU-02, flujo normal pasos 2--3; RN-02; [Supuesto]}
+{Alta (sugerida); soporta decisión humana; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Seleccionar una solicitud autorizada; verificar la disponibilidad de su información registrada sin incluir datos restringidos.}
+
+% RS-02-03
+
+\fichaRS
+{RS-02-03}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT indique el resultado de la revisión de factibilidad, el SISTEMA debe solicitar su confirmación antes de registrarlo como definitivo.}
+{CU-02, flujo normal pasos 6--7; garantía mínima; [Supuesto]}
+{Alta (sugerida); protege confirmación humana; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Proponer una conclusión sin confirmarla y comprobar que no aparece como definitiva; confirmarla y comprobar el cambio.}
+
+% RS-02-04
+
+\fichaRS
+{RS-02-04}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT confirme un resultado de factibilidad, el SISTEMA debe registrar el resultado vinculado con la solicitud correspondiente.}
+{CU-02, flujo normal pasos 5--8; postcondición; AA-08; [Supuesto]}
+{Alta (sugerida); resultado principal CU-02; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Confirmar factibilidad y comprobar constancia del resultado; estado concreto pendiente [TBD: catálogo/transiciones → UAT].}
+
+% RS-02-05
+
+\fichaRS
+{RS-02-05}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT confirme que una solicitud no es factible de atención, el SISTEMA debe conservar el resultado y la justificación documentada por dicho actor.}
+{CU-02, flujo alternativo FA-01, paso de origen 4; RN-01; [Supuesto]}
+{Alta (sugerida); ruta alternativa esencial; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Registrar no factibilidad; verificar que la justificación queda vinculada a la solicitud sin producir aprobación/denegación curricular.}
+
+% RS-02-06
+
+\fichaRS
+{RS-02-06}
+{Propuesto}
+{Cuando el resultado de una solicitud haya sido confirmado, el SISTEMA debe informar al SOLICITANTE que la solicitud fue revisada conforme al mecanismo que se defina.}
+{CU-02, flujo normal paso final de aviso; AA-06; AA-10; [Supuesto]}
+{Media (sugerida); completa aviso documentado; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Confirmar una revisión; verificar la comunicación del cambio cuando se defina mecanismo y destinatario [TBD: medio/alcance → UAT].}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-07 --- Consultar estado y responsables de una solicitud}
+
+Referencia anterior: CU-04.
+
+El solicitante consulta estado y responsable documentados, según permisos [RU-01; AL-01].
+
+% RS-04-01
+
+\fichaRS
+{RS-04-01}
+{Propuesto}
+{Antes de proporcionar el estado y los responsables de una solicitud, el SISTEMA debe comprobar la autorización del actor para consultarla.}
+{CU-04, flujo normal paso 2; PRE-2; RN-02}
+{Alta (sugerida); control de acceso; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar consulta con y sin permiso; no divulgar datos en el segundo caso.}
+
+% RS-04-02
+
+\fichaRS
+{RS-04-02}
+{Propuesto}
+{Cuando el SOLICITANTE esté autorizado, el SISTEMA debe comunicarle el estado documentado y la información de responsables permitida.}
+{CU-04, flujo normal pasos 3--5; POST-1; [Supuesto]}
+{Alta (sugerida); objetivo AL-01; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar solicitud permitida; constatar correspondencia con estado y responsables registrados; no modificar solicitud.}
+
+% RS-04-03
+
+\fichaRS
+{RS-04-03}
+{Propuesto}
+{Si una solicitud no tiene un responsable registrado, el SISTEMA debe informar al actor autorizado que no existe un responsable documentado para esa solicitud.}
+{CU-04, flujo alternativo FA-01; [Supuesto]}
+{Media (sugerida); alternativa identificada; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar solicitud sin responsable consultable; comprobar indicación de ausencia sin dato inventado.}
+
+% RS-04-04
+
+\fichaRS
+{RS-04-04}
+{Propuesto}
+{Si no existe la solicitud consultada o el actor carece de autorización, el SISTEMA no debe divulgar información de estado o responsables.}
+{CU-04, excepción EX1 y garantía mínima; RN-02}
+{Alta (sugerida); protección de información; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consulta ajena/inexistente; verificar negativa y ausencia de divulgación.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-08 --- Registrar actuación de seguimiento}
+
+Referencia anterior: CU-05.
+
+El encargado registra actuaciones vinculadas a una solicitud [RU-05; AL-04].
+
+% RS-05-01
+
+\fichaRS
+{RS-05-01}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT solicite documentar seguimiento, el SISTEMA debe comprobar que exista la solicitud y que el actor pueda registrar actuaciones en ella.}
+{CU-05, precondiciones y flujo normal; RN-02; [Supuesto]}
+{Alta (sugerida); integridad de asociación; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar seguimiento de solicitud válida/ajena; admitir solo la permitida.}
+
+% RS-05-02
+
+\fichaRS
+{RS-05-02}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT confirme una actuación que cumpla las condiciones de registro, el SISTEMA debe conservarla vinculada con la solicitud y confirmar el resultado.}
+{CU-05, flujo normal y postcondición; [Supuesto]}
+{Alta (sugerida); continuidad documental AL-04; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Confirmar actuación válida; comprobar vínculo persistente con la solicitud y aviso de registro [TBD: datos exigidos → UAT].}
+
+% RS-05-03
+
+\fichaRS
+{RS-05-03}
+{Propuesto}
+{Si la actuación no puede vincularse con una solicitud identificable y autorizada, el SISTEMA no debe registrarla como confirmada ni alterar los antecedentes existentes.}
+{CU-05, garantía mínima y excepción; AA-06; AA-08}
+{Alta (sugerida); garantía mínima; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar registrar actuación para solicitud inexistente; constatar ausencia de cambio en antecedentes.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-09 --- Rectificar actuación de seguimiento}
+
+\textbf{[PENDIENTE]} Derivar los requisitos funcionales y sus criterios de aceptación a partir del DRU vigente.
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-10 --- Consultar expediente}
+
+Referencia anterior: CU-06.
+
+El encargado consulta el expediente entendido como antecedentes de seguimiento; no se acredita expediente administrativo formal [RU-03; AL-04].
+
+% RS-06-01
+
+\fichaRS
+{RS-06-01}
+{Propuesto}
+{Antes de permitir la consulta de un expediente de solicitud, el SISTEMA debe comprobar que el ENCARGADO DE LA UAT está autorizado para consultar sus antecedentes.}
+{CU-06 «Consultar expediente», precondiciones y flujo normal; RN-02}
+{Alta (sugerida); protección de antecedentes; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Probar la consulta del expediente con un encargado autorizado y otro sin autorización; solo el primero obtiene antecedentes.}
+
+% RS-06-02
+
+\fichaRS
+{RS-06-02}
+{Propuesto}
+{Cuando existan antecedentes consultables de un expediente, el SISTEMA debe proporcionar al encargado únicamente los registrados y autorizados, sin modificarlos.}
+{CU-06, flujo normal; POST-1/POST-2; [Supuesto]}
+{Alta (sugerida); objetivo de continuidad AL-04; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar historial existente; comprobar coincidencia con constancias autorizadas e integridad posterior.}
+
+% RS-06-03
+
+\fichaRS
+{RS-06-03}
+{Propuesto}
+{Si no existen antecedentes consultables en el expediente identificado, el SISTEMA debe comunicar esa ausencia sin crear información de seguimiento.}
+{CU-06, flujo alternativo; [Supuesto]}
+{Media (sugerida); alternativa identificada; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar solicitud sin antecedentes; comprobar mensaje de ausencia y datos intactos.}
+
+% RS-06-04
+
+\fichaRS
+{RS-06-04}
+{Propuesto}
+{Si la solicitud no existe o el encargado carece de autorización, el SISTEMA no debe divulgar datos del expediente.}
+{CU-06, excepción y garantía mínima; RN-02}
+{Alta (sugerida); protección de datos; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Probar solicitud ajena/inexistente; confirmar rechazo y ausencia de divulgación.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-11 --- Concluir / Cerrar expediente}
+
+\textbf{[PENDIENTE]} Derivar los requisitos funcionales y sus criterios de aceptación a partir del DRU vigente.
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-12 --- Documentar comunicación sobre una solicitud}
+
+Referencia anterior: CU-07.
+
+El encargado documenta constancias de comunicaciones relacionadas con una solicitud, sin presumir que las envía desde el software [RU-06; AL-03].
+
+% RS-07-01
+
+\fichaRS
+{RS-07-01}
+{Propuesto}
+{Antes de registrar una constancia de comunicación, el SISTEMA debe comprobar la existencia de la solicitud y la autorización del ENCARGADO DE LA UAT.}
+{CU-07, flujo normal pasos 1--2; RN-02}
+{Alta (sugerida); control de relación; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar vinculación con solicitud autorizada y ajena; permitir solo la autorizada.}
+
+% RS-07-02
+
+\fichaRS
+{RS-07-02}
+{Propuesto}
+{Cuando el ENCARGADO DE LA UAT confirme una comunicación con datos que cumplen las condiciones acordadas, el SISTEMA debe conservar la constancia vinculada con la solicitud.}
+{CU-07, flujo normal pasos 3--6; postcondición; [Supuesto]}
+{Alta (sugerida); apoya coordinación OB-02; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Confirmar comunicación permitida; verificar constancia asociada sin inferir que el software la envió [TBD: campos → UAT].}
+
+% RS-07-03
+
+\fichaRS
+{RS-07-03}
+{Propuesto}
+{Si la solicitud no se identifica o el encargado no está autorizado, el SISTEMA no debe registrar una comunicación como confirmada.}
+{CU-07, flujo alternativo FA-01 y garantía mínima; [Supuesto]}
+{Alta (sugerida); garantía mínima; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar documentar una comunicación sin solicitud identificada; comprobar que no queda confirmada ninguna constancia nueva.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-13 --- Consultar comunicaciones de una solicitud}
+
+Referencia anterior: CU-08.
+
+El solicitante o encargado consulta únicamente comunicaciones autorizadas [RU-07; AL-03].
+
+% RS-08-01
+
+\fichaRS
+{RS-08-01}
+{Propuesto}
+{Antes de proporcionar constancias de comunicación, el SISTEMA debe verificar la relación del actor con la solicitud y las autorizaciones que le correspondan.}
+{CU-08, flujo normal pasos 1--2; RN-02}
+{Alta (sugerida); privacidad de comunicaciones; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar con actores de distinto permiso; verificar que solo quienes tienen acceso obtienen datos.}
+
+% RS-08-02
+
+\fichaRS
+{RS-08-02}
+{Propuesto}
+{Cuando existan comunicaciones consultables, el SISTEMA debe proporcionar solamente las permitidas para el actor, sin modificar su contenido.}
+{CU-08, flujo normal pasos 4--5 y POST-1/POST-2; [Supuesto]}
+{Alta (sugerida); resultado CU-08; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar solicitudes con comunicaciones internas y comunicables; mostrar solo estas últimas al solicitante conforme a reglas por definir.}
+
+% RS-08-03
+
+\fichaRS
+{RS-08-03}
+{Propuesto}
+{Si no existen comunicaciones consultables para el actor, el SISTEMA debe informar su ausencia sin divulgar comunicaciones restringidas.}
+{CU-08, flujo alternativo FA-01; [Supuesto]}
+{Media (sugerida); alternativa identificada; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar solicitud sin comunicaciones permitidas; comprobar aviso neutro.}
+
+% RS-08-04
+
+\fichaRS
+{RS-08-04}
+{Propuesto}
+{Si el actor no está autorizado para acceder a la solicitud, el SISTEMA no debe divulgar las comunicaciones asociadas.}
+{CU-08, garantía mínima; RN-02; AA-06; AA-10}
+{Alta (sugerida); control de acceso; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Consultar solicitud ajena; comprobar rechazo sin filtración de contenidos.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-14 --- Registrar retroalimentación sobre un apoyo}
+
+Referencia anterior: CU-09.
+
+El solicitante beneficiario comunica su valoración y observaciones respecto de un apoyo [RU-04; AL-02; RN-03].
+
+% RS-09-01
+
+\fichaRS
+{RS-09-01}
+{Propuesto}
+{Antes de recibir retroalimentación, el SISTEMA debe comprobar que el actor esté habilitado para referirse al apoyo identificado.}
+{CU-09, flujo normal pasos 1--2; PRE-1/PRE-2; [Supuesto]}
+{Alta (sugerida); vinculación pertinente; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar valoración sobre apoyo permitido/no permitido; aceptar solo la autorizada [TBD: identidad beneficiaria → UAT].}
+
+% RS-09-02
+
+\fichaRS
+{RS-09-02}
+{Propuesto}
+{Cuando el SOLICITANTE que también sea beneficiario confirme una valoración, el SISTEMA debe registrarla vinculada con el apoyo correspondiente y comunicar su recepción.}
+{CU-09, flujo normal pasos 3--6; postcondición; AA-06; [Supuesto]}
+{Alta (sugerida); objetivo de OB-03; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Registrar valoración y verificar vínculo con apoyo y confirmación, sin cierre automático.}
+
+% RS-09-03
+
+\fichaRS
+{RS-09-03}
+{Propuesto}
+{Si el SOLICITANTE beneficiario comunica que el apoyo requiere modificaciones, el SISTEMA debe registrar sus observaciones relacionadas con ese apoyo.}
+{CU-09, flujo alternativo FA-01; RN-03; [Supuesto]}
+{Alta (sugerida); ruta alterna de retroalimentación; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Registrar observaciones de modificación; verificar su conservación vinculada, sin considerar aprobación curricular.}
+
+% RS-09-04
+
+\fichaRS
+{RS-09-04}
+{Propuesto}
+{Si no puede comprobarse la autorización para proporcionar retroalimentación, el SISTEMA no debe registrar una valoración ni declarar concluido el apoyo.}
+{CU-09, garantía mínima; RN-02/RN-03; AA-06; AA-08}
+{Alta (sugerida); garantía mínima; Confirmación pendiente del patrocinador [AA-01].}
+{Sin validar}
+{Intentar registro no autorizado; comprobar ausencia de nuevo registro y cambios.}
+
+\Needspace{9\baselineskip}
+
+\subsection{CU-15 --- Consultar retroalimentación y reportes}
+
+\textbf{[PENDIENTE]} Derivar los requisitos funcionales y sus criterios de aceptación a partir del DRU vigente.
+
+\Needspace{9\baselineskip}
+
+\section{Requisitos de datos}
+
+\Needspace{9\baselineskip}
+
+\subsection{Modelo de datos}
+
+\textbf{[PENDIENTE]} Incorporar el modelo conceptual del dominio del DRU y actualizar las referencias de la tabla.
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 4\tabcolsep) * \real{0.23}} P{(\textwidth - 4\tabcolsep) * \real{0.39}} P{(\textwidth - 4\tabcolsep) * \real{0.38}}@{}}
+\caption{Modelo conceptual de información}\label{tab:drs-45}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Concepto} & \textbf{Relación / procedencia identificable} & \textbf{Detalle por confirmar} \\
+\midrule
+\endfirsthead
+\caption[]{Modelo conceptual de información (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Concepto} & \textbf{Relación / procedencia identificable} & \textbf{Detalle por confirmar} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Solicitud registrada} & CU-01, CU-02, CU-03, CU-04, CU-05, CU-07 y CU-10; RU-08/09. & Campos, identidad del solicitante, unicidad y estados [AA-05; AA-10]. \\
+\addlinespace[2pt]
+\textbf{Resultado de factibilidad} & CU-02 y CU-03; resultado operativo del encargado. & Catálogo y criterios, justificación y visibilidad [AA-01; AA-08]. \\
+\addlinespace[2pt]
+\textbf{Responsable y estado documentados} & CU-04; consulta de responsabilidad ligada a una solicitud. & Definiciones, fuentes y asignaciones [AA-06; AA-08]. \\
+\addlinespace[2pt]
+\textbf{Actuación / antecedente} & CU-05 y CU-06; continuidad de la atención. & Contenido, registro, integridad y conservación [AA-06; AA-10]. \\
+\addlinespace[2pt]
+\textbf{Comunicación documentada} & CU-07 y CU-08; constancia relacionada con la solicitud. & Datos pertinentes, permisos y canal de origen [AA-06; AA-10]. \\
+\addlinespace[2pt]
+\textbf{Apoyo y retroalimentación} & CU-09; valoración y observaciones de la persona beneficiaria. & Vinculación y legitimación de quien registra [AA-06; AA-08]. \\
+\addlinespace[2pt]
+\textbf{Resultado de cancelación} & CU-10; modificación de la solicitud si las condiciones proceden. & Estados cancelables y retención de antecedentes [AA-05; AA-08; AA-10]. \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+% Modelo conceptual del dominio.
+
+\imagenpendiente{imagenes/modelo_conceptual.png}{Modelo conceptual de información (pendiente de incorporar)}{5cm}
+
+\Needspace{9\baselineskip}
+
+\subsection{Diccionario de datos}
+
+\textbf{[PENDIENTE]} Actualizar el diccionario de datos de PY-08 conforme al inventario y los catálogos del DRU vigente.
+
+\setlength{\tabcolsep}{3pt}
+
+{\footnotesize
+\begin{longtable}{@{}P{(\textwidth - 10\tabcolsep) * \real{0.17}} P{(\textwidth - 10\tabcolsep) * \real{0.23}} P{(\textwidth - 10\tabcolsep) * \real{0.15}} P{(\textwidth - 10\tabcolsep) * \real{0.09}} P{(\textwidth - 10\tabcolsep) * \real{0.21}} P{(\textwidth - 10\tabcolsep) * \real{0.15}}@{}}
+\caption{Diccionario de datos (propuesta de PY-08)}\label{tab:drs-46}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Elemento de dato} & \textbf{Descripción} & \textbf{Composición o tipo de dato} & \textbf{Longitud} & \textbf{Valores} & \textbf{Fuente} \\
+\midrule
+\endfirsthead
+\caption[]{Diccionario de datos (propuesta de PY-08) (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Elemento de dato} & \textbf{Descripción} & \textbf{Composición o tipo de dato} & \textbf{Longitud} & \textbf{Valores} & \textbf{Fuente} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{DD-01. Identificador de solicitud} & Referencia que permite identificar una solicitud y relacionarla con sus resultados y actuaciones. & Identificador de solicitud. Formato por confirmar. & Por confirmar. & Reglas de identificación y unicidad por confirmar con los responsables del proceso. & CU-01, CU-03 a CU-08, CU-10; RS-03-03, RS-05-01; AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-02. Información de solicitud} & Conjunto de información proporcionada para solicitar un apoyo. & Estructura de información. Composición exacta por confirmar. & Por confirmar. & Campos obligatorios, formatos y condiciones de registro por confirmar con UAT. & CU-01; RS-01-02, RS-01-03; AA-05, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-03. Descripción de necesidad} & Información proporcionada por el solicitante para expresar el apoyo requerido. & Texto descriptivo. & Por confirmar. & Contenido permitido y criterios de validación por confirmar con UAT y responsables de datos. & CU-01; RS-01-01; RC-P03-01; AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-04. Relación solicitante--solicitud} & Asociación que permite determinar a qué solicitud se encuentra vinculado un solicitante. & Relación entre actor y solicitud. Identificadores concretos por confirmar. & No aplica. & Condiciones de asociación y autorización pendientes. & CU-01, CU-03, CU-10; RS-03-01, RS-10-01; AA-06, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-05. Resultado de factibilidad} & Resultado de la revisión de factibilidad operativa realizada por el encargado de la UAT. & Categoría de resultado. & No aplica como longitud conceptual. & Se contemplan factible y no factible en CU-02. Catálogo definitivo por confirmar. & CU-02, CU-03; RS-02-04, RS-02-05, RS-03-02; RC-P04-01/02; AA-08. \\
+\addlinespace[2pt]
+\textbf{DD-06. Confirmación del resultado de factibilidad} & Confirmación efectuada por el encargado antes de que el resultado sea considerado definitivo. & Condición o constancia de confirmación. & No aplica. & Resultado confirmado o sin confirmar. La necesidad de conservar una constancia específica está por definir. & CU-02; RS-02-03, RS-02-04; garantía mínima de CU-02. \\
+\addlinespace[2pt]
+\textbf{DD-07. Justificación de no factibilidad} & Razón documentada por el encargado cuando determina que una solicitud no puede atenderse. & Información descriptiva. & Por confirmar. & Contenido requerido y criterios de suficiencia por confirmar con UAT. & CU-02, FA-01; RS-02-05; AA-08, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-08. Estado de solicitud} & Situación documentada de una solicitud durante su atención. & Categoría de estado. & No aplica como longitud conceptual. & Catálogo de estados y transiciones por confirmar. & CU-02, CU-03, CU-04, CU-10; RS-04-02, RS-10-04; AA-06, AA-08. \\
+\addlinespace[2pt]
+\textbf{DD-09. Responsable de solicitud} & Persona o función responsable de las actuaciones pertinentes relacionadas con una solicitud. & Referencia a persona o función institucional. & Por confirmar. & Roles, asignaciones y ausencia de responsable por confirmar. & CU-04; RS-04-02, RS-04-03; NU-01; AA-06. \\
+\addlinespace[2pt]
+\textbf{DD-10. Actuación de seguimiento} & Información sobre una actuación documentada durante la atención de una solicitud. & Registro descriptivo relacionado con una solicitud. & Por confirmar. & Tipos de actuaciones y datos obligatorios por confirmar con los responsables del seguimiento. & CU-05; RS-05-02; RC-R03-01/02; AA-08, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-11. Antecedentes del expediente} & Conjunto de actuaciones y antecedentes documentados que pueden consultarse para dar continuidad a la atención. & Conjunto de registros asociados a una solicitud. & No aplica. & Composición, criterios de consulta y conservación pendientes de confirmación. & CU-06; RS-06-02, RS-06-03; RU-03; AA-06, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-12. Constancia de comunicación} & Información que documenta una comunicación pertinente relacionada con una solicitud. & Registro documental. Campos por confirmar. & Por confirmar. & Contenido, destinatarios y datos obligatorios por confirmar con UAT y responsables de privacidad. & CU-07, CU-08; RS-07-02, RS-08-02; RC-P04-03; AA-06, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-13. Información del resultado comunicado} & Información que el sistema proporciona al solicitante sobre el resultado de la revisión de su solicitud. & Información de salida vinculada con la solicitud. & Por confirmar. & Resultado comunicable y contenido permitido por confirmar. No existe un canal técnico acordado. & CU-02, CU-03; RS-02-06, RS-03-02; AA-06, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-14. Referencia del apoyo} & Referencia que permite relacionar una valoración u observación con el apoyo recibido. & Identificador o relación conceptual de apoyo. & Por confirmar. & Identificación y relación con la solicitud por confirmar. & CU-09; RS-09-01, RS-09-02; AA-06, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-15. Valoración del apoyo} & Expresión del solicitante beneficiario sobre si el apoyo recibido responde a sus necesidades. & Valoración del apoyo. & Por confirmar. & Se contempla indicar si responde a las necesidades o requiere modificaciones. Forma de expresión y catálogo por confirmar. & CU-09; RS-09-02; RC-P03-02, RC-P05-01; RN-03. \\
+\addlinespace[2pt]
+\textbf{DD-16. Observaciones sobre el apoyo} & Información proporcionada por la persona beneficiaria cuando considera necesarias modificaciones. & Texto descriptivo de observaciones. & Por confirmar. & Contenido permitido y criterios de registro por confirmar con UAT y personas beneficiarias. & CU-09, FA-01; RS-09-03; AA-08, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-17. Relación actor--apoyo} & Asociación utilizada para comprobar si una persona puede proporcionar retroalimentación sobre un apoyo determinado. & Relación entre actor y apoyo. & No aplica. & Condiciones de vinculación y autorización por confirmar. & CU-09; RS-09-01, RS-09-04; AA-06, AA-10. \\
+\addlinespace[2pt]
+\textbf{DD-18. Resultado de cancelación} & Resultado documentado de una solicitud de cancelación cuando corresponde ejecutar dicha operación. & Categoría de resultado. & No aplica como longitud conceptual. & Procedencia o improcedencia según condiciones por establecer. Estados cancelables y resultado registrado por confirmar. & CU-10; RS-10-02, RS-10-03, RS-10-04; AA-05, AA-08. \\
+\addlinespace[2pt]
+\textbf{DD-19. Autorización de acceso a información} & Condición que determina qué información de una solicitud, expediente o comunicación puede consultar o registrar un actor. & Relación entre actor, información y operación permitida. & No aplica. & Actores, operaciones y permisos específicos pendientes de definición institucional. & CU-03 a CU-10; RS-04-01, RS-06-01, RS-08-01; RN-02; AA-06, AA-10. \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+
+
+\setlength{\tabcolsep}{5pt}
+
+\Needspace{9\baselineskip}
+
+\subsection{Reportes}
+
+No se ha documentado que el producto deba emitir reportes. Las métricas M-01 a M-03 del DRN no implican automáticamente reportes dentro del software. [TBD: confirmar si se necesitan productos de información → patrocinador y responsables de registros; AA-07].
+
+\Needspace{9\baselineskip}
+
+\subsection{Obtención, conservación y eliminación de datos}
+
+La UAT recibe solicitudes por medios diversos, pero no existe decisión que autorice integrarlos automáticamente. El expediente tampoco define tiempos de conservación, rectificación, eliminación ni categorías personales del futuro software [AA-05; AA-10]. Los requisitos de garantías mínimas evitan declarar operaciones exitosas sin confirmación; no equivalen a una política de retención institucional aprobada.
+
+\Needspace{10\baselineskip}
+
+% ==================== INTERFACES EXTERNAS ====================
+
+\section{Interfaces externas}
+
+Las interfaces del producto permanecen pendientes de definición conforme al alcance y al entorno de operación.
+
+\subsection{Interfaces de usuario}
+
+Las interacciones previstas se describen en el catálogo de casos de uso del DRU. No hay evidencia de pantallas, controles, navegación, apariencia ni tecnología de acceso aprobados [AA-06; AA-11].
+
+\subsection{Interfaces de software}
+
+No se confirma integración automática con aplicaciones institucionales. El mapa del ecosistema del DRN es una representación hipotética [AA-06; AA-09].
+
+\subsection{Interfaces de hardware y comunicaciones}
+
+\textbf{Hardware.} No se especifican periféricos o equipos que el software deba controlar. Los servicios UAT de impresión y accesibilidad no constituyen requisitos de interfaz hardware para el producto [AA-05].
+
+\textbf{Comunicaciones.} El medio, protocolo y condiciones de comunicación del producto permanecen pendientes de definición [AA-06; AA-09; AA-10]. El registro de comunicaciones no implica su envío automático.
+
+\Needspace{10\baselineskip}
+
+\section{Requisitos de calidad y lineamientos de capacidad}
+
+\textbf{[PENDIENTE]} Revisar los requisitos de calidad y sus criterios de aceptación conforme a QC-01--QC-04 del DRU v1.1.
+
+Los requisitos de calidad se derivan de las necesidades de calidad observables del DRU. Las escalas, medidas y umbrales propuestos permanecen sujetos a confirmación. QC-03 mide el tiempo del proceso de atención, no una cualidad del software hasta que se establezca una responsabilidad específica del producto.
+
+\Needspace{9\baselineskip}
+
+\subsection{RQ-01 --- Accesibilidad y autonomía}
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 2\tabcolsep) * \real{0.23}} P{(\textwidth - 2\tabcolsep) * \real{0.77}}@{}}
+\caption{RQ-01 --- Accesibilidad y autonomía}\label{tab:drs-48}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Contenido} \\
+\midrule
+\endfirsthead
+\caption[]{RQ-01 --- Accesibilidad y autonomía (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Contenido} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Origen} & QC-01; RC-P03-02; VAL-03; VAL-06; VAL-13 \\
+\addlinespace[2pt]
+\textbf{Requisito candidato} & En las tareas de uso acordadas, el SISTEMA debe permitir que las personas participantes empleen las tecnologías de asistencia definidas para completar dichas tareas. \\
+\addlinespace[2pt]
+\textbf{Escala} & Número de intervenciones de terceros por tarea completada con tecnología de asistencia. \\
+\addlinespace[2pt]
+\textbf{Medida} & Prueba observada con participantes y registro de intervenciones. \\
+\addlinespace[2pt]
+\textbf{Umbral / aceptación} & [TBD: seleccionar tareas, tecnologías y máximo aceptable → UAT y personas usuarias; AA-11] \\
+\addlinespace[2pt]
+\textbf{Prioridad} & Alta (propuesta del equipo: el producto atiende contextos de accesibilidad; confirmación AA-01). \\
+\addlinespace[2pt]
+\textbf{Estado / validación} & Propuesto / Sin validar \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+\Needspace{9\baselineskip}
+
+\subsection{RQ-02 --- Facilidad de uso}
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 2\tabcolsep) * \real{0.23}} P{(\textwidth - 2\tabcolsep) * \real{0.77}}@{}}
+\caption{RQ-02 --- Facilidad de uso}\label{tab:drs-49}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Contenido} \\
+\midrule
+\endfirsthead
+\caption[]{RQ-02 --- Facilidad de uso (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Contenido} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Origen} & QC-02; RC-P03-02; VAL-06 (antecedentes indirectos) \\
+\addlinespace[2pt]
+\textbf{Requisito candidato} & En las tareas de prueba acordadas, el SISTEMA debe permitir completar las acciones previstas bajo los criterios de facilidad de uso que aprueben las personas responsables. \\
+\addlinespace[2pt]
+\textbf{Escala} & Valoración subjetiva propuesta en escala de 1 a 5; aún no adoptada. \\
+\addlinespace[2pt]
+\textbf{Medida} & Tareas de prueba y encuesta posterior con instrucciones uniformes. \\
+\addlinespace[2pt]
+\textbf{Umbral / aceptación} & [TBD: tareas, escala final, perfiles y umbral de aceptación → UAT y usuarios representativos; AA-11] \\
+\addlinespace[2pt]
+\textbf{Prioridad} & Media (propuesta del equipo: afecta adopción y tareas; confirmación AA-01). \\
+\addlinespace[2pt]
+\textbf{Estado / validación} & Propuesto / Sin validar \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+\Needspace{9\baselineskip}
+
+\subsection{RQ-04 --- Privacidad y control de acceso}
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 2\tabcolsep) * \real{0.23}} P{(\textwidth - 2\tabcolsep) * \real{0.77}}@{}}
+\caption{RQ-04 --- Privacidad y control de acceso}\label{tab:drs-50}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Contenido} \\
+\midrule
+\endfirsthead
+\caption[]{RQ-04 --- Privacidad y control de acceso (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Contenido} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Origen} & QC-04; RN-02; DOC-11; AA-06; AA-10 \\
+\addlinespace[2pt]
+\textbf{Requisito candidato} & Cuando un actor intente consultar información personal de una solicitud sin autorización, el SISTEMA no debe divulgar esa información. \\
+\addlinespace[2pt]
+\textbf{Escala} & Porcentaje de intentos de acceso no autorizado impedidos durante pruebas. \\
+\addlinespace[2pt]
+\textbf{Medida} & Pruebas de acceso con roles y permisos que se acuerden. \\
+\addlinespace[2pt]
+\textbf{Umbral / aceptación} & [TBD: perfiles, categorías, reglas y umbral aceptable → responsable institucional de datos; AA-06; AA-10] \\
+\addlinespace[2pt]
+\textbf{Prioridad} & Alta (propuesta del equipo: riesgo de divulgación de datos; confirmación AA-01). \\
+\addlinespace[2pt]
+\textbf{Estado / validación} & Propuesto / Sin validar \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+\Needspace{9\baselineskip}
+
+\subsection{QC-03 --- Oportunidad de atención (atributo del proceso)}
+
+El DRU mide horas o días hábiles desde la recepción de una solicitud hasta el aviso de disponibilidad de apoyo [RC-P05-01; RC-R02-03]. No se infiere que el SISTEMA controle ese plazo. Se conserva como preocupación del negocio, pendiente de decidir si alguna parte origina un requisito verificable del software [AA-07].
+
+\Needspace{9\baselineskip}
+
+\subsection{Comparación de prioridades de calidad (pendiente de confirmación)}
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 4\tabcolsep) * \real{0.19}} P{(\textwidth - 4\tabcolsep) * \real{0.42}} P{(\textwidth - 4\tabcolsep) * \real{0.39}}@{}}
+\caption{Comparación de prioridades de calidad}\label{tab:drs-51}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Par de atributos} & \textbf{Criterio para contrastarlos} & \textbf{Resultado} \\
+\midrule
+\endfirsthead
+\caption[]{Comparación de prioridades de calidad (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Par de atributos} & \textbf{Criterio para contrastarlos} & \textbf{Resultado} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{QC-01 / QC-02} & Autonomía con tecnología de asistencia frente a facilidad de uso percibida. & [TBD: ponderación / autoridad → patrocinador y personas usuarias]. \\
+\addlinespace[2pt]
+\textbf{QC-01 / QC-04} & Accesibilidad del acceso frente a protección de información personal. & [TBD: ponderación / autoridad → patrocinador y responsables de datos]. \\
+\addlinespace[2pt]
+\textbf{QC-02 / QC-04} & Facilidad de interacción frente a limitación de accesos a datos. & [TBD: ponderación / autoridad → patrocinador]. \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+\subsection{Lineamientos de capacidad}
+
+\textbf{[PENDIENTE]} Determinar los lineamientos de capacidad y los atributos de calidad aplicables al producto [AA-04; AA-13].
+
+
+
+% ==================== VERIFICACIÓN Y VALIDACIÓN ====================
+\section{Verificación y validación}
+\subsection{Registro de inspección formal}
+
+\textbf{[PENDIENTE]} Realizar la inspección de los requisitos actualizados. La tabla presenta los defectos identificados y las correcciones registradas en versiones anteriores.
+
+\setlength{\tabcolsep}{2pt}
+
+{\footnotesize
+\begin{longtable}{@{}P{(\textwidth - 14\tabcolsep) * \real{0.075}} P{(\textwidth - 14\tabcolsep) * \real{0.105}} P{(\textwidth - 14\tabcolsep) * \real{0.23}} P{(\textwidth - 14\tabcolsep) * \real{0.12}} P{(\textwidth - 14\tabcolsep) * \real{0.085}} P{(\textwidth - 14\tabcolsep) * \real{0.075}} P{(\textwidth - 14\tabcolsep) * \real{0.225}} P{(\textwidth - 14\tabcolsep) * \real{0.085}}@{}}
+\caption{Registro de inspección}\label{tab:drs-52}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Requisito o sección} & \textbf{Defecto identificado en versión anterior} & \textbf{Característica afectada} & \textbf{Gravedad propuesta} & \textbf{Encontró*} & \textbf{Corrección realizada} & \textbf{Estado} \\
+\midrule
+\endfirsthead
+\caption[]{Registro de inspección (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Requisito o sección} & \textbf{Defecto identificado en versión anterior} & \textbf{Característica afectada} & \textbf{Gravedad propuesta} & \textbf{Encontró*} & \textbf{Corrección realizada} & \textbf{Estado} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{DEF-01} & RS-01-02 & No se especificaba claramente que la validación correspondía a la información de una solicitud ni se referenciaba la pregunta pendiente. & Claridad y trazabilidad & Menor & Wilma & Se precisó la información que debe validarse y se agregó P-09 como origen de las reglas pendientes. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-02} & RS-02-01 & El requisito hablaba de revisar solicitudes, sin precisar que el objetivo era dictaminar su factibilidad operativa. & Precisión & Menor & Wilma & Se modificó el enunciado para indicar que el encargado consulta las solicitudes autorizadas para dictaminar su factibilidad. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-03} & RS-02-03 & La condición que desencadena la confirmación del resultado no estaba expresada claramente. & Claridad y verificabilidad & Mayor & Mitul & Se estableció que, cuando el encargado indique el resultado, el sistema debe solicitar su confirmación antes de registrarlo como definitivo. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-04} & RS-02-04 & El requisito mezclaba el registro del resultado con una actualización de estado cuyas reglas todavía no estaban definidas. & Precisión y completitud & Mayor & Wilma & Se delimitó la obligación al registro del resultado de factibilidad confirmado y su vinculación con la solicitud. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-05} & RS-02-05 & No se diferenciaba suficientemente el resultado de no factibilidad de su justificación documentada. & Claridad & Menor & Santiago & Se precisó que el sistema debe conservar tanto el resultado como la justificación proporcionada por el encargado. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-06} & RS-03-02 & El enunciado no identificaba explícitamente la acción de consulta realizada por el solicitante autorizado. & Claridad & Menor & Wilma & Se incorporó el evento de consulta y la condición de autorización para proporcionar el resultado registrado. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-07} & RS-03-03 & Se describía la ausencia de un resultado de revisión, pero el flujo alternativo del CU-03 correspondía a una solicitud inexistente. & Consistencia y trazabilidad & Mayor & Wilma & Se modificó la condición para que el sistema informe cuando no exista una solicitud que coincida con los datos proporcionados. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-08} & RS-04-03 & No se distinguía claramente entre una solicitud sin responsable registrado y una consulta sin información accesible. & Claridad & Menor & Santiago & Se precisó que, cuando la solicitud no tenga un responsable registrado, el sistema debe informar esa ausencia al actor autorizado. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-09} & RS-09-02 & La denominación «solicitante beneficiario» podía interpretarse como si ambos roles fueran siempre equivalentes. & Consistencia & Mayor & Mitul & Se especificó que el requisito aplica al solicitante que también sea beneficiario del apoyo, conforme al supuesto del CU-09. & Corregido \\
+\addlinespace[2pt]
+\textbf{DEF-10} & RS-10-02 & La expresión «evaluar las condiciones de cancelación» podía interpretarse como una decisión del sistema sin criterios institucionales definidos. & Precisión & Mayor & Wilma & Se sustituyó por «comprobar las condiciones de procedencia que determine la autoridad competente», evitando atribuir decisiones al software. & Corregido \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+
+
+\setlength{\tabcolsep}{5pt}
+
+\Needspace{9\baselineskip}
+
+\subsection{Validación}
+
+La validación tiene como propósito determinar si los requisitos de software satisfacen las necesidades de usuario y los objetivos del negocio. Los resultados de la segunda entrevista con la UAT constituyen antecedentes para su revisión, sin implicar la validación de los requisitos de software.
+
+\textbf{[PENDIENTE]} Validar los requisitos actualizados con los interesados correspondientes [AA-13].
+
+\subsubsection{Prototipo de baja fidelidad y guion de evaluación}
+
+\textbf{[PENDIENTE]} Incorporar el prototipo de baja fidelidad del producto y su guion de evaluación.
+
+\imagenpendiente{imagenes/prototipo_baja_fidelidad.png}{Prototipo de baja fidelidad (pendiente de incorporar)}{5cm}
+
+\Needspace{10\baselineskip}
+
+\subsubsection{Recorrido paso a paso de CU-01 frente a los requisitos de software}
+
+\textbf{[PENDIENTE]} Cotejar cada paso, flujo alternativo, excepción y postcondición de CU-01 con los requisitos y verificaciones correspondientes.
+
+\subsubsection{Registro de observaciones de validación con interesados}
+
+\textbf{[PENDIENTE]} Registrar las observaciones de validación y su trazabilidad con los requisitos de software.
+
+% ==================== ASUNTOS ABIERTOS Y CAMBIOS ====================
+
+\section{Asuntos abiertos y gestión de cambios}
+
+\Needspace{9\baselineskip}
+
+\subsection{Asuntos abiertos}
+
+El DRS utiliza el catálogo maestro de asuntos abiertos del DRN. La siguiente tabla identifica su aplicación en la especificación de los requisitos de software.
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 2\tabcolsep) * \real{0.13}} P{(\textwidth - 2\tabcolsep) * \real{0.87}}@{}}
+\caption{Asuntos abiertos del DRU y aplicación en el DRS}\label{tab:drs-53}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Aplicación en el DRS} \\
+\midrule
+\endfirsthead
+\caption[]{Asuntos abiertos del DRU y aplicación en el DRS (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Aplicación en el DRS} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{AA-01} & Autoridad para aprobar el alcance, prioridades, cambios y aceptación del producto. \\
+\addlinespace[2pt]
+\textbf{AA-02} & Requisitos relacionados con la continuidad de los apoyos y su seguimiento. \\
+\addlinespace[2pt]
+\textbf{AA-03} & Registros autorizados y fuentes de medición de los objetivos del negocio. \\
+\addlinespace[2pt]
+\textbf{AA-04} & Entorno de operación, infraestructura, recursos, capacitación y soporte. \\
+\addlinespace[2pt]
+\textbf{AA-05} & Confirmación del alcance y de las capacidades candidatas del DRU. \\
+\addlinespace[2pt]
+\textbf{AA-06} & Actores, operaciones permitidas, delegación y condiciones de acceso a la información. \\
+\addlinespace[2pt]
+\textbf{AA-07} & Criterios de medición, línea base y metas de los objetivos del negocio. \\
+\addlinespace[2pt]
+\textbf{AA-08} & Estados, transiciones, factibilidad, excepciones, desistimiento y conclusión de la atención. \\
+\addlinespace[2pt]
+\textbf{AA-09} & Eventos temporales, automatizaciones e integraciones con otros sistemas. \\
+\addlinespace[2pt]
+\textbf{AA-10} & Categorías de datos, finalidades, fundamento jurídico, permisos, conservación y privacidad. \\
+\addlinespace[2pt]
+\textbf{AA-11} & Participación de personas usuarias representativas y evaluación de accesibilidad y facilidad de uso. \\
+\addlinespace[2pt]
+\textbf{AA-13} & Responsables y criterios de aceptación y validación del producto. \\
+\addlinespace[2pt]
+\textbf{AA-15} & Tipos de solicitudes y servicios comprendidos en el alcance. \\
+\addlinespace[2pt]
+\textbf{AA-17} & Encuestas de satisfacción y datos agregados, diferenciados de la retroalimentación individual. \\
+\addlinespace[2pt]
+
+\end{longtable}
+}
+
+La resolución de los asuntos abiertos se documentará en el DRN y los cambios correspondientes deberán reflejarse en los requisitos de software.
+
+\subsection{Gobierno de línea base y control de cambios}
+
+\textbf{[PENDIENTE]} Documentar el procedimiento de revisión, aprobación, establecimiento de línea base y control de cambios del DRS.
+
+\clearpage
+
+\appendix
+
+\section{Glosario de términos del dominio}
+
+El DRS utiliza las definiciones establecidas en el glosario del DRN y en el glosario complementario del DRU vigente.
+
+\textbf{[PENDIENTE]} Incorporar los términos específicos de la especificación de software que no se encuentren definidos en dichos documentos.
+
+\Needspace{8\baselineskip}
+
+\section{Reglas de negocio y tablas de decisión}
+
+Las reglas de negocio aplicables al producto se encuentran en el catálogo RN-01--RN-12 del DRU. Los requisitos de software deberán relacionarse con las reglas correspondientes mediante su identificador en el campo Origen.
+
+\textbf{[PENDIENTE]} Revisar la aplicación de las reglas de negocio en los requisitos de software y las condiciones operativas asociadas.
+
+\subsection{Tablas de decisión}
+
+\textbf{[PENDIENTE]} Incorporar o referenciar las tablas de decisión necesarias conforme a las reglas de negocio del DRU.
+
+\clearpage
+
+\section{Matriz de trazabilidad bidireccional}
+
+La matriz de trazabilidad bidireccional relaciona los objetivos de negocio, elementos de alcance, necesidades y requisitos de usuario, casos de uso y requisitos de software. Permite identificar el origen de cada requisito y analizar su cobertura mediante las verificaciones correspondientes.
+
+Las asociaciones de los RS son preliminares y deberán revisarse conforme a los CU vigentes. Se conservan los identificadores existentes y se indican las brechas de derivación y alcance.
+
+\subsection{Trazabilidad funcional preliminar DRN--DRU--DRS}
+
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 12\tabcolsep) * \real{0.08}} P{(\textwidth - 12\tabcolsep) * \real{0.10}} P{(\textwidth - 12\tabcolsep) * \real{0.10}} P{(\textwidth - 12\tabcolsep) * \real{0.11}} P{(\textwidth - 12\tabcolsep) * \real{0.08}} P{(\textwidth - 12\tabcolsep) * \real{0.16}} P{(\textwidth - 12\tabcolsep) * \real{0.37}}@{}}
+\caption{Matriz de trazabilidad bidireccional preliminar de requisitos funcionales}\label{tab:drs-traza-actual}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{OB} & \textbf{AL} & \textbf{NU} & \textbf{RU} & \textbf{CU} & \textbf{RS} & \textbf{Verificación / estado de cobertura} \\
+\midrule
+\endfirsthead
+\caption[]{Matriz de trazabilidad bidireccional preliminar (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{OB} & \textbf{AL} & \textbf{NU} & \textbf{RU} & \textbf{CU} & \textbf{RS} & \textbf{Verificación / estado de cobertura} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+OB-01 & AL-01 & NU-01 & RU-01 & CU-04 & RS-03-01 a RS-03-04 & Verificación y cobertura pendientes de revisión (sección 3). Cobertura de actores y consultas por precisar [AA-06]. \\
+\addlinespace[2pt]
+OB-01 & AL-01 & NU-01 & RU-01 & CU-07 & RS-04-01 a RS-04-04 & Verificación y cobertura pendientes de revisión (sección 3). Cobertura de actores y consultas por precisar [AA-06]. \\
+\addlinespace[2pt]
+OB-01 & AL-01; AL-04 & NU-04 & RU-03 & CU-10 & RS-06-01 a RS-06-04 & Verificación y cobertura pendientes de revisión (sección 3). \\
+\addlinespace[2pt]
+OB-01 & AL-04 & NU-04 & RU-05 & CU-08 & RS-05-01 a RS-05-03 & Verificación y cobertura pendientes de revisión (sección 3). \\
+\addlinespace[2pt]
+OB-01 & AL-04 & NU-04 & RU-13 & CU-09 & [PENDIENTE] & Derivación de RS y verificaciones pendiente. Precisión o ampliación del alcance pendiente [AA-05]. \\
+\addlinespace[2pt]
+OB-01 & AL-04 & NU-04 & RU-14 & CU-11 & [PENDIENTE] & Derivación de RS y verificaciones pendiente. Precisión o ampliación del alcance pendiente [AA-05]. \\
+\addlinespace[2pt]
+OB-01 & AL-05 & NU-06 & RU-09 & CU-06 & RS-02-01 a RS-02-06 & Verificación y cobertura pendientes de revisión (sección 3). \\
+\addlinespace[2pt]
+OB-01 & AL-05 & NU-07 & RU-10 & CU-02 & RS-10-01 a RS-10-04 & Requisitos de cancelación de la versión anterior. Aplicación al desistimiento pendiente [AA-05; AA-08]. \\
+\addlinespace[2pt]
+OB-01 & AL-05 & NU-08 & RU-08 & CU-01 & RS-01-01 a RS-01-04 & Verificación y cobertura pendientes de revisión (sección 3). \\
+\addlinespace[2pt]
+OB-01 & AL-05 & NU-08 & RU-11; RU-16 & CU-03 & [PENDIENTE] & Derivación de RS y verificaciones pendiente. Precisión o ampliación del alcance pendiente [AA-05]. \\
+\addlinespace[2pt]
+OB-01 & AL-05 & NU-04 & RU-12 & CU-05 & [PENDIENTE] & Derivación de RS y verificaciones pendiente. Ampliación propuesta; vínculo con NU-04 parcial. \\
+\addlinespace[2pt]
+OB-02 & AL-03 & NU-02 & RU-06 & CU-12 & RS-07-01 a RS-07-03 & Verificación y cobertura pendientes de revisión (sección 3). \\
+\addlinespace[2pt]
+OB-02 & AL-03 & NU-02; NU-05 & RU-07 & CU-13 & RS-08-01 a RS-08-04 & Verificación y cobertura pendientes de revisión (sección 3). \\
+\addlinespace[2pt]
+OB-03 & AL-02 & NU-03 & RU-04 & CU-14 & RS-09-01 a RS-09-04 & Verificación y cobertura pendientes de revisión (sección 3). Participación adicional pendiente [AA-06]. \\
+\addlinespace[2pt]
+OB-03 & AL-02 & NU-09 & RU-15 & CU-15 & [PENDIENTE] & Derivación de RS y verificaciones pendiente. Consulta y reportes sujetos al alcance [AA-05; AA-17]. \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+\textbf{[PENDIENTE]} Completar la trazabilidad individual de cada RS con los CU, RN, EV y criterios de aceptación correspondientes.
+
+\subsection{Trazabilidad de requisitos de calidad}
+
+Los requisitos de calidad se relacionan de la siguiente manera: RQ-01 con QC-01, RQ-02 con QC-02 y RQ-04 con QC-04. QC-03 corresponde al proceso de negocio. \textbf{[PENDIENTE]} Revisar medidas, criterios de aceptación y vínculos con las versiones actuales.
+
+\subsection{Antecedente de trazabilidad}
+
+La siguiente matriz corresponde a la versión anterior del DRS. Se conserva como antecedente de las relaciones entre los requisitos y los casos de uso; no constituye la trazabilidad vigente.
+
+{\small
+\begin{longtable}{@{}P{(\textwidth - 8\tabcolsep) * \real{0.11}} P{(\textwidth - 8\tabcolsep) * \real{0.24}} P{(\textwidth - 8\tabcolsep) * \real{0.12}} P{(\textwidth - 8\tabcolsep) * \real{0.2}} P{(\textwidth - 8\tabcolsep) * \real{0.33}}@{}}
+\caption{Matriz de trazabilidad anterior (histórica)}\label{tab:drs-54}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{CU} & \textbf{OB / AL} & \textbf{NU} & \textbf{RU} & \textbf{Requisitos / verificación} \\
+\midrule
+\endfirsthead
+\caption[]{Matriz de trazabilidad anterior (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{CU} & \textbf{OB / AL} & \textbf{NU} & \textbf{RU} & \textbf{Requisitos / verificación} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{CU-01} & [TBD: cobertura en AL-01--AL-04] & NU-03 & RU-08 & RS-01-01 a RS-01-04; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-02} & [TBD: cobertura en AL-01--AL-04] & NU-06 & RU-09 & RS-02-01 a RS-02-06; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-03} & OB-01 · AL-01 & NU-01 & RU-01 & RS-03-01 a RS-03-04; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-04} & OB-01 · AL-01 & NU-01 & RU-01 / RU-02 (por confirmar) & RS-04-01 a RS-04-04; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-05} & OB-01 · AL-04 & NU-04 & RU-05 & RS-05-01 a RS-05-03; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-06} & OB-01 · AL-04 & NU-04 & RU-03 & RS-06-01 a RS-06-04; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-07} & OB-02 · AL-03 & NU-02 & RU-06 & RS-07-01 a RS-07-03; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-08} & OB-02 · AL-03 & NU-02 / NU-05 & RU-07 & RS-08-01 a RS-08-04; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-09} & OB-03 · AL-02 & NU-03 & RU-04 & RS-09-01 a RS-09-04; ver sección 3 \\
+\addlinespace[2pt]
+\textbf{CU-10} & [TBD: objetivo y alcance] & NU-07 & RU-10 & RS-10-01 a RS-10-04; ver sección 3 \\
+\addlinespace[2pt]
+\end{longtable}
+}
+
+Requisitos de calidad: RQ-01 ← QC-01; RQ-02 ← QC-02; RQ-04 ← QC-04. Sus medidas, pruebas y umbrales pendientes se especifican en la sección 6. QC-03 es preocupación del proceso, no obligación de software acreditada.
+
+\end{document}
