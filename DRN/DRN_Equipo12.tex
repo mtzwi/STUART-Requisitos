@@ -1,17 +1,13 @@
-% !TeX program = pdflatex
-% DRN Equipo 12 — conversión editorial del documento Word original.
-% Compilar: latexmk -pdf DRN_Equipo12_Editable.tex
-% Coloca tus imágenes junto a este archivo .tex. No hay imágenes incrustadas.
+% DRN Equipo 12
 \documentclass[11pt,a4paper]{article}
 
-% ===================== FORMATO GENERAL =====================
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[spanish,es-nodecimaldot]{babel}
 \usepackage{tgheros}
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage{geometry}
-\geometry{top=2.35cm,bottom=2.25cm,left=1.9cm,right=1.9cm,headheight=15pt,headsep=12pt,footskip=23pt}
+\geometry{top=2.35cm,bottom=2.35cm,left=1.9cm,right=1.9cm,headheight=15pt,headsep=12pt,footskip=24pt}
 \usepackage[table]{xcolor}
 \definecolor{AzulDRN}{HTML}{214F7C}
 \definecolor{AzulClaro}{HTML}{E8EFF6}
@@ -28,9 +24,27 @@
 \usepackage{hyperref}
 \usepackage{xurl}
 \hypersetup{colorlinks=true,linkcolor=AzulDRN,urlcolor=AzulDRN,
- pdftitle={Documento de Requisitos del Negocio - Equipo 12},
- pdfauthor={Wilma Martínez Ramírez; Santiago Navarro Pulido; Mitul Rebolledo Gallardo}}
+ pdftitle={Documento de Requisitos del Negocio - Equipo 12 - Version v1.0},
+ pdfauthor={Wilma Martinez Ramirez; Santiago Navarro Pulido; Mitul Rebolledo Gallardo}}
 \urlstyle{same}
+
+\newcommand{\docOne}{\href{run:../Documentos/DOC-01_ONU_convencion-derechos-personas-con-discapacidad_2006.pdf}{DOC-01}}
+\newcommand{\docEleven}{\href{run:../Documentos/DOC-11_MX_lgpdppso_dof-2025-03-20_reforma-2025-11-14.pdf}{DOC-11}}
+\newcommand{\docThirtyOne}{\href{run:../Documentos/DOC-31_UV_reglamento-inclusion-personas-con-discapacidad_cug-2021-05-28_compendio-2025.pdf}{DOC-31}}
+\newcommand{\docThirtyTwo}{\href{run:../Documentos/DOC-32_UV-FEI_reglamento-interno_cug-2021-05-28.pdf}{DOC-32}}
+\newcommand{\docThirtyThree}{\href{run:../Documentos/DOC-33_UV_estatuto-general_reforma-2025-12-15_compendio-2026.pdf}{DOC-33}}
+\newcommand{\docThirtyFour}{\href{run:../Documentos/DOC-34_UV_estatuto-de-los-alumnos-2008_compendio-2025-09-19.pdf}{DOC-34}}
+\newcommand{\docThirtySix}{\href{run:../Documentos/DOC-36_UV_reglamento-sistema-institucional-de-tutorias_compendio-2025-11-20.pdf}{DOC-36}}
+\newcommand{\docFortyFive}{\href{run:../Documentos/DOC-45_UV-CTAIE_acuerdos-escolaridad-permanencia-discapacidad_2023-12-04.pdf}{DOC-45}}
+\newcommand{\docFortySix}{\href{run:../Documentos/DOC-46_UV_protocolo-alumnado-con-discapacidad_2024-07.pdf}{DOC-46}}
+\newcommand{\docFortySeven}{\href{run:../Documentos/DOC-47_UV_guia-uso-unidades-accesibilidad-tecnologica_2024-03.pdf}{DOC-47}}
+\newcommand{\docFortyEight}{\href{run:../Documentos/DOC-48_UV_lineamientos-inclusion-estudiantes-discapacidad_2019.pdf}{DOC-48}}
+\newcommand{\docFiftyOne}{\href{run:../Documentos/DOC-51_UV-FEI_tesina-ajustes-razonables-fragmentos_2023-06.pdf}{DOC-51}}
+
+\newcommand{\versiondoc}{v1.0}
+\newcommand{\estadoversion}{Candidata a línea base (Entrega final académica; sujeta a ratificación por patrocinador institucional)}
+\newcommand{\estadoversionportada}{Candidata a línea base (Entrega final académica; sujeta a ratificación\\por patrocinador institucional)}
+
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{4pt plus 1pt}
 \setlength{\emergencystretch}{2em}
@@ -38,28 +52,30 @@
 \setcounter{tocdepth}{2}
 \setcounter{secnumdepth}{2}
 \newcolumntype{P}[1]{>{\RaggedRight\arraybackslash\hspace{0pt}}p{#1}}
+\newcolumntype{H}[1]{>{\RaggedRight\arraybackslash\hspace{0pt}\hyphenpenalty=10000\exhyphenpenalty=10000}p{#1}}
 \setlength{\tabcolsep}{5pt}
-\renewcommand{\arraystretch}{1.17}
+\setlength{\arrayrulewidth}{0.3pt}
+\renewcommand{\arraystretch}{1.16}
 \setlength{\LTpre}{5pt}
 \setlength{\LTpost}{8pt}
 \setlength{\LTcapwidth}{\textwidth}
 \captionsetup{font=small,labelfont=bf,justification=centering,skip=7pt}
 \addto\captionsspanish{\renewcommand{\tablename}{Tabla}\renewcommand{\contentsname}{Índice}}
 
-% Títulos azules y líneas finas, inspirados en la Versión Stuart.
 \titleformat{\section}{\Large\bfseries\color{AzulDRN}}{\thesection}{0.8em}{}[\vspace{2pt}\titlerule]
 \titleformat{\subsection}{\large\bfseries\color{AzulDRN}}{\thesubsection}{0.7em}{}
 \titlespacing*{\section}{0pt}{12pt}{9pt}
 \titlespacing*{\subsection}{0pt}{12pt}{5pt}
+
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\footnotesize\color{GrisTexto}Documento de Requisitos del Negocio — Equipo 12}
-\fancyhead[R]{\footnotesize\color{GrisTexto}v0.7}
-\fancyfoot[C]{\small\thepage}
+\fancyhead[L]{\footnotesize\color{GrisTexto}DRN --- Ajustes Razonables Curriculares}
+\fancyhead[R]{\footnotesize\color{GrisTexto}Equipo 12 \textbar{} Versión v1.0}
+\fancyfoot[L]{\footnotesize\color{GrisTexto}Versión v1.0 --- Candidata a línea base}
+\fancyfoot[R]{\small\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0.4pt}
 
-% ======================== PORTADA =========================
 \begin{document}
 \hypersetup{pageanchor=false}
 \begin{titlepage}
@@ -67,56 +83,55 @@
 \raggedright
 {\small\bfseries\color{AzulDRN} UNIVERSIDAD VERACRUZANA\par}
 {\small Facultad de Estadística e Informática\par}
-\vspace{0.5cm}
+\vspace{0.45cm}
 {\color{AzulDRN}\rule{\textwidth}{1.1pt}}\par
-\vspace{2.2cm}
+\vspace{1.75cm}
 {\Large\bfseries\color{AzulDRN} EQUIPO 12 \enspace | \enspace DRN\par}
-\vspace{0.6cm}
-{\fontsize{32}{36}\selectfont\bfseries Documento de\\Requisitos del Negocio\par}
-\vspace{0.5cm}
+\vspace{0.55cm}
+{\fontsize{31}{35}\selectfont\bfseries Documento de\\Requisitos del Negocio\par}
+\vspace{0.45cm}
 {\color{AzulDRN}\rule{3.2cm}{2.2pt}}\par
-\vspace{0.65cm}
+\vspace{0.6cm}
 {\Large Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares\par}
-\vspace{0.35cm}
+\vspace{0.3cm}
 {\large\color{GrisTexto} Documento de Visión y Alcance\par}
-\vspace{0.5cm}
-{\setlength{\fboxsep}{8pt}\colorbox{AzulClaro}{\strut\bfseries\color{AzulDRN} Versión v1.0 \quad / \quad Línea base inicial}}\par
+\vspace{0.65cm}
+{\setlength{\fboxsep}{8pt}\colorbox{AzulClaro}{\parbox{0.86\textwidth}{\centering
+  {\bfseries\color{AzulDRN} Versión v1.0}\\[3pt]
+  {\small \estadoversionportada}\par}}\par}
 \vfill
-% Datos del equipo. Modificar aquí si cambia la versión o la fecha.
 {\small\bfseries\color{AzulDRN} INTEGRANTES DEL EQUIPO\par}
-\vspace{0.25cm}
+\vspace{0.2cm}
 {\large Wilma Martínez Ramírez\par
 Santiago Navarro Pulido\par
 Mitul Rebolledo Gallardo\par}
-\vspace{0.65cm}
+\vspace{0.55cm}
 {\color{AzulDRN}\rule{\textwidth}{0.5pt}}\par
-\vspace{0.25cm}
-{\small\textbf{Fecha de emisión:} 22 de noviembre de 2026\par}
+\vspace{0.2cm}
+{\small\textbf{Fecha de emisión:} 11 de diciembre de 2026\par}
 \end{titlepage}
 
-% ==================== CONTROL DE CAMBIOS ==================
 \pagenumbering{arabic}
 \hypersetup{pageanchor=true}
 \section*{Control de cambios}
 \addcontentsline{toc}{section}{Control de cambios}
 
-% Tabla 1: Control de cambios
 {\small
 \begin{longtable}{@{}
-  P{(\textwidth - 6\tabcolsep) * \real{0.15}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.17}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.56}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.12}}@{}}
-\caption{Control de cambios}\label{tab:1}\\
+  H{0.20\textwidth - 1.5\tabcolsep}
+  P{0.13\textwidth - 1.5\tabcolsep}
+  P{0.54\textwidth - 1.5\tabcolsep}
+  P{0.13\textwidth - 1.5\tabcolsep}@{}}
+\caption{Control de cambios}\label{tab:control-cambios}\\
 \toprule
 \rowcolor{AzulClaro}
-\textbf{Nombre} & \textbf{Fecha} & \textbf{Motivo del cambio} & \textbf{Versión}  \\
+\textbf{Responsable} & \textbf{Fecha} & \textbf{Motivo del cambio} & \textbf{Versión}  \\
 \midrule
 \endfirsthead
 \caption[]{Control de cambios (continuación)}\\
 \toprule
 \rowcolor{AzulClaro}
-\textbf{Nombre} & \textbf{Fecha} & \textbf{Motivo del cambio} & \textbf{Versión}  \\
+\textbf{Responsable} & \textbf{Fecha} & \textbf{Motivo del cambio} & \textbf{Versión}  \\
 \midrule
 \endhead
 \midrule
@@ -124,131 +139,424 @@ Mitul Rebolledo Gallardo\par}
 \endfoot
 \bottomrule
 \endlastfoot
-Equipo 12 & 25/10/2026 & PY-03, borrador de visión. & v0.1 \\
-Equipo 12 & 26/10/2026 & PY-04, propuestas identificadas & v0.2 \\
-Equipo 12 & 02/11/2026 & Cotejo de entrevistas y fuentes. & v0.3 \\
-Equipo 12 & 02/11/2026 & Versión de referencia para esta corrección: objetivos, AL-01--AL-04, interesados y anexos. & v0.4 \\
-Equipo 12 & 11/11/2026 & Adaptación a plantilla; alcance por versiones; diagramas y trazabilidad corregidos. & v0.5 \\
-Equipo 12 & 21/11/2026 & Validación con la UAT, revisión de trazabilidad Incorporación de hallazgos de la sesión con la UAT (VAL-01 a VAL-25), exclusión de cancelación de solicitudes (VAL-20), tabla de estado post-validación de AA y revisión de trazabilidad. & v0.6 \\
-Equipo 12 & 07/12/2026 & Migración a LaTeX y revisión de la trazabilidad con la primer sesión de validación con la UAT & v1.0 \\
-Equipo 12 & 08/12/2026 & Modificación de estados con base a la revisión de trazabilidad & v1.0 \\
-Equipo 12 & 10/12/2026 & Ampliación del objetivo de negocio OB-02 para contemplar la comunicación con solicitantes y docentes, y actualización de su trazabilidad con M-02, AL-03 y los requisitos de usuario derivados. & v1.0 \\
+Wilma Martínez Ramírez & 25/10/2026 & PY-03, borrador de visión. & v0.1 \\ \hline
+Mitul Rebolledo Gallardo & 26/10/2026 & PY-04, propuestas identificadas. & v0.2 \\ \hline
+Santiago Navarro Pulido & 02/11/2026 & Cotejo de entrevistas y fuentes. & v0.3 \\ \hline
+Santiago Navarro Pulido & 02/11/2026 & Versión de referencia para esta corrección: objetivos, AL-01--AL-04, interesados y anexos. & v0.4 \\ \hline
+Mitul Rebolledo Gallardo & 11/11/2026 & Adaptación a la plantilla; alcance por versiones; diagramas y trazabilidad corregidos. & v0.5 \\ \hline
+Wilma Martínez Ramírez & 21/11/2026 & Validación con la UAT; incorporación de VAL-01 a VAL-25, exclusión de cancelación (VAL-20) y revisión de \mbox{trazabilidad}. & v0.6 \\ \hline
+Wilma Martínez Ramírez & 07/12/2026 & Estructuración formal del documento y revisión post-validación con la UAT. & v0.7 \\ \hline
+Wilma Martínez Ramírez & 11/12/2026 & Reestructuración formal, integración normativa, consolidación de asuntos abiertos y depuración editorial. & v1.0 \\ \hline
 \end{longtable}
 }
 
+\vspace{4pt}
+{\small\textbf{Estado formal de la versión:} \versiondoc{} --- \estadoversion.\par}
+\par\vspace{6pt}
+{\small\itshape La numeración v0.1--v0.7 documenta la evolución académica del entregable. La versión v1.0 consolida el entregable para la entrega final y no sustituye la ratificación institucional descrita en el asunto abierto AA-01.\par}
+
 \clearpage
 \tableofcontents
-
 \clearpage
-\section{Requisitos del Negocio}\label{requisitos-del-negocio}
 
-\subsection{Antecedentes}\label{antecedentes}
+\section*{Nota de lectura}
+\addcontentsline{toc}{section}{Nota de lectura}
 
-La Unidad de Accesibilidad Tecnológica (UAT) recibe solicitudes de apoyo por medios como el correo institucional, las redes sociales y la atención presencial; quien presenta la solicitud no necesariamente coincide con la persona beneficiaria [RC-P03-01; E2-02; VAL-02]. Su participación comprende servicios de accesibilidad tecnológica, adaptación de formatos, evaluación de herramientas, asesoría y capacitación, de acuerdo con la naturaleza de cada necesidad. [RC-P03-01; E2-08; VAL-08; E2-23; VAL-23].
+Las fichas y tablas emplean tres etiquetas de estado. \textbf{[Propuesta]} identifica un planteamiento del equipo pendiente de ratificación institucional; \textbf{[Supuesto]} señala una condición operativa asumida como cierta mientras se confirma; \textbf{[TBD]} indica un dato o umbral pendiente de definir por la instancia competente.
 
-La atención técnica prestada por la UAT debe distinguirse del procedimiento institucional de ajustes razonables curriculares. El Reglamento de Inclusión y el Protocolo de 2024 establecen responsabilidades y actuaciones institucionales, pero la segunda entrevista señala que estas no se desarrollan de manera articulada en todas las situaciones descritas. [DOC-31; DOC-46; E2-05; VAL-05; E2-07; VAL-07].
 
-\subsection{Oportunidades del negocio}\label{oportunidades-del-negocio}
+\section{Requisitos del Negocio}\label{sec:requisitos-negocio}
 
-Durante la segunda sesión de entrevista, el personal de la UAT señaló que la comunicación entre las instancias responsables no ocurre de manera sistemática y que, en ocasiones, el profesorado conoce las necesidades de apoyo cuando las actividades académicas están próximas a realizarse o ya han comenzado. También se indicó que el seguimiento de los servicios prestados por la UAT se realiza principalmente dentro de la propia unidad y que no existe una articulación generalizada con otras dependencias. Estas situaciones refuerzan la necesidad de estudiar mecanismos de coordinación, comunicación y continuidad de los apoyos. [E2-04; VAL-04; E2-05; VAL-05; E2-18; VAL-18].
+\subsection{Antecedentes}\label{sec:antecedentes}
 
-El Reglamento de Inclusión establece responsabilidades para CENDHIU, coordinaciones del PUEI y entidades académicas; el Protocolo de ingreso, permanencia y egreso describe rutas y actuaciones. No se deduce que tales normas se ejecuten mediante un sistema informático concreto. [DOC-31, arts. 2, 9--18; DOC-46, Secciones 4--5].
+La Unidad de Accesibilidad Tecnológica (UAT) recibe solicitudes de apoyo por correo institucional, redes sociales y atención presencial. Quien presenta la solicitud no necesariamente coincide con la persona beneficiaria. La unidad atiende servicios de accesibilidad tecnológica, adaptación de formatos, evaluación de herramientas, asesoría y capacitación, según la naturaleza de cada necesidad.
 
-Los acuerdos CTAIE (Comisión Técnico Académica de Ingreso y Escolaridad) de 2023 regulan únicamente casos específicos de escolaridad y permanencia; para ellos, el H. Consejo Técnico resuelve las solicitudes conforme a su procedimiento. Esta regla no se aplica a toda solicitud de ajuste curricular. [DOC-45, acuerdos I--IV y ``Procedimiento de aplicación''].
+Los servicios técnicos de accesibilidad que opera la UAT se distinguen del procedimiento institucional de ajustes razonables curriculares. Este último involucra a las autoridades de las entidades académicas, la Dirección, el H. Consejo Técnico, la Tutoría, el Enlace PUEI y el CENDHIU, conforme al Reglamento de Inclusión, al Protocolo de 2024 y al Reglamento Interno de la FEI. La UAT aporta insumos técnicos y evalúa la factibilidad operativa de lo que se le solicita; la decisión y el seguimiento académico corresponden a las instancias competentes.
 
-La atención cotidiana incluye evaluación interna de cada solicitud [RC-P04-01; RC-P04-02] y, cuando hace falta comunicación con otras áreas, se realiza por correo o teléfono [RC-P04-03].
+La operación cotidiana permite distinguir dos tipos de solicitud. La \textbf{Solicitud de Material o Servicio Técnico} es una atención discreta y finita: impresión Braille, elaboración de modelos 3D, revisión de accesibilidad, adaptación de documentos o asesoría sobre una herramienta. La \textbf{Solicitud de Ajuste Razonable Curricular} exige una gestión longitudinal del caso académico de una persona a lo largo de su trayectoria, con actuaciones de distintas instancias y continuidad entre períodos, experiencias educativas y docentes.
 
-La persona beneficiaria expresa sus necesidades y puede solicitar el acercamiento de docentes para adaptar materiales [RC-P08-02]. El área informa que presta mayor atención a las necesidades que a la recopilación de datos personales y menciona un aviso de privacidad y consentimiento para fotografías o videos [RC-P09-01; RC-P09-02; E2-12; VAL-12]. Estas declaraciones no autorizan campos de datos ni permisos del futuro producto [AA-10].
+La comunicación entre las instancias responsables no ocurre de manera sistemática. En ocasiones, el profesorado conoce las necesidades de apoyo cuando las actividades académicas están próximas a realizarse o ya han comenzado. El seguimiento de los servicios prestados se realiza principalmente dentro de la UAT y no existe una articulación generalizada con otras dependencias. La atención cotidiana incluye una evaluación interna de cada solicitud y, cuando hace falta comunicación con otras áreas, esta se realiza por correo o teléfono.
 
-Los registros actuales permanecen en canales de atención; se recomienda contestar una encuesta de satisfacción al finalizar un producto o servicio [RC-P10-01; E2-19; VAL-19; AA-17]. También se mencionan documentos Word como medio de trabajo [RC-R01-02], y priorización operativa por urgencia al concurrir solicitudes de distinta naturaleza [RC-R02-03]. Ninguna de estas prácticas prueba la existencia de un módulo digital único ni define políticas generales del nuevo sistema [AA-05].
+Los registros actuales permanecen en los canales de atención. Se recomienda contestar una encuesta de satisfacción al finalizar un producto o servicio, se emplean documentos de trabajo en formatos convencionales y se prioriza por urgencia cuando concurren solicitudes de distinta naturaleza. La persona beneficiaria expresa sus necesidades y puede solicitar el acercamiento de docentes para adaptar materiales. La UAT presta mayor atención a las necesidades que a la recopilación de datos personales y dispone de aviso de privacidad y consentimiento para fotografías o videos.
 
-\subsection{Objetivos del negocio}\label{objetivos-del-negocio}
+\subsection{Problema u oportunidad del negocio}\label{sec:problema-oportunidad}
 
-\textbf{\textcolor{AzulDRN}{OB-01}} [Propuesta]. Incrementar la proporción de casos de apoyo con continuidad documentada cuando cambie el período, el docente o la entidad académica. Indicador: M-01 [RC-R03-01/02; E2-04; VAL-04].
+\textbf{Situación.} La UAT es un punto operativo de recepción y atención de solicitudes de accesibilidad; su actuación se limita a los servicios técnicos y a la evaluación de factibilidad operativa. Las solicitudes llegan por correo, redes sociales y atención presencial; pueden provenir de la persona beneficiaria o de un tercero; y pueden corresponder a un servicio técnico finito o a un caso académico de seguimiento prolongado. El procedimiento institucional existe en el marco normativo, pero su operación no está articulada de forma sistemática en todas las situaciones descritas.
 
-\textbf{\textcolor{AzulDRN}{OB-02}} [Propuesta]. Incrementar la proporción de casos de comunicación oportuna con los solicitantes y docentes, limitando la información comunicada a la necesaria para la atención de apoyos. Indicador: M-02 [RC-P05-02; E2-04; VAL-04; E2-09; E2-15; VAL-15].
+\textbf{Problema.} No existe un registro único y autorizado que vincule la solicitud, la evaluación de factibilidad operativa, la comunicación con el personal docente, el apoyo entregado y la retroalimentación de la persona beneficiaria. Esa dispersión impide distinguir con claridad una solicitud de material o servicio técnico de una solicitud de ajuste razonable curricular, dificulta la continuidad cuando cambia el período, el docente o la entidad académica y deja el seguimiento sujeto a esfuerzos individuales y canales informales.
 
-\textbf{\textcolor{AzulDRN}{OB-03}} [Propuesta]. Incrementar la proporción de apoyos que cuentan con retroalimentación documentada de la persona beneficiaria. Indicador: M-03 [RC-P03-02; RC-R01-01; E2-03; VAL-03; E2-06; VAL-06; E2-10; VAL-10].
+\textbf{Implicación.} La falta de trazabilidad puede producir pérdida de apoyos ya acordados, comunicación tardía al profesorado, decisiones sin antecedentes documentados, duplicidad de esfuerzos y exposición innecesaria de datos personales. También impide medir la oportunidad de la comunicación, la continuidad de los casos y la utilidad de los apoyos, y limita la capacidad institucional para rendir cuentas y sostener decisiones de mejora.
 
-\subsection{Métricas de éxito}\label{muxe9tricas-de-uxe9xito}
+\textbf{Beneficio.} Un registro centralizado, con consulta autorizada y reglas de privacidad, permitiría conservar la historia pertinente de cada caso, distinguir los dos tipos de solicitud, documentar la factibilidad operativa, avisar oportunamente al personal docente con la información mínima necesaria y recoger la retroalimentación de la persona beneficiaria sobre la utilidad del apoyo. El beneficio es dar soporte documental y continuidad operativa a las decisiones académicas.
 
-\textbf{\textcolor{AzulDRN}{M-01}} = casos elegibles con revisión de continuidad documentada / total de casos elegibles observados $\times 100$. Objetivo asociado: OB-01. Evidencia: [RC-R03-01; RC-R03-02; VAL-04]. Línea base, población elegible, período, fuentes de medición y meta: pendientes de determinar [AA-02; AA-03; AA-07].
+\textbf{Visión.} Un sistema de información que documenta y hace consultables las actuaciones del procedimiento, con capacidades diferenciadas para los servicios técnicos y para el seguimiento de los casos académicos.
 
-\textbf{\textcolor{AzulDRN}{M-02}} =casos elegibles con comunicación oportuna y pertinente documentada con los destinatarios correspondientes / total de casos elegibles que requieren comunicación con solicitantes o docentes $\times 100$.
-Objetivo asociado: OB-02.
-Evidencia: [RC-P03-01; RC-P05-02; RC-P09-01;
-VAL-04; VAL-09; VAL-12; VAL-15; VAL-23].
-Criterios de oportunidad, pertinencia, destinatarios,
-población elegible, línea base, período, fuentes de
-medición y meta: pendientes de determinar
-[AA-03; AA-07; AA-10].
+\subsection{Objetivos del negocio}\label{sec:objetivos-negocio}
 
-\textbf{\textcolor{AzulDRN}{M-03}} = apoyos elegibles con retroalimentación documentada de la persona beneficiaria sobre su utilidad / total de apoyos elegibles que requieren comprobación de utilidad $\times 100$. Objetivo asociado: OB-03. Evidencia: [RC-P03-02; RC-R01-01; VAL-03; VAL-06; VAL-10; VAL-11; VAL-12]. Línea base, población elegible, período, fuentes de medición y meta: pendientes de determinar [AA-03; AA-07; AA-08; AA-17]. No equiparar la retroalimentación sobre la utilidad del apoyo con la encuesta general de satisfacción [RC-P10-01; VAL-19].
-\subsection{Declaración de la visión}\label{declaraciuxf3n-de-la-visiuxf3n}
+\textbf{\textcolor{AzulDRN}{OB-01}} [Propuesta]. Incrementar al [TBD]~\% la proporción de casos de apoyo con continuidad documentada cuando cambie el período académico, el personal docente o la entidad académica. Indicador: M-01.
 
-[Propuesta] Para las personas y áreas que la autoridad universitaria determine como participantes del procedimiento de ajustes razonables curriculares, que necesitan coordinación y seguimiento de necesidades y apoyos académicos, el Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares  sería un sistema de información orientado al registro y consulta autorizada de solicitudes, acuerdos, comunicaciones, seguimiento y retroalimentación sobre apoyos. A diferencia del uso de canales y registros separados descrito por la UAT, buscaría proporcionar trazabilidad sin reemplazar las decisiones de las instancias competentes. [Base del problema y evidencia: RC-P03-01; RC-R01-02; RC-R03-01; DOC-31; VAL-04; VAL-07; VAL-18. Funciones propuestas NO aprobadas: AA-01; AA-05; AA-06].
+\textbf{\textcolor{AzulDRN}{OB-02}} [Propuesta]. Incrementar al [TBD]~\% la proporción de casos con comunicación oportuna y pertinente al personal docente para la preparación de apoyos, con protección de la privacidad y minimización de datos. Indicador: M-02.
 
-\subsection{Riesgos del negocio}\label{riesgos-del-negocio}
-\noindent Los riesgos de negocio identificados se presentan como propuestas derivadas del análisis de la evidencia disponible. Su probabilidad de ocurrencia, magnitud del impacto y acciones de mitigación se encuentran pendientes.
+\textbf{\textcolor{AzulDRN}{OB-03}} [Propuesta]. Incrementar al [TBD]~\% la proporción de apoyos entregados que cuentan con retroalimentación documentada de la persona beneficiaria sobre su utilidad. Indicador: M-03.
 
-\textbf{\textcolor{AzulDRN}{RG-01}}. La construcción anticipada del sistema podría atribuir funciones de aprobación a unidades sin competencia [DOC-31 arts. 9--18; DOC-45, Procedimiento de Aplicación; [AA-01, VAL-05, VAL-08]].
+\textbf{\textcolor{AzulDRN}{OB-04}} [Propuesta]. Eliminar la dispersión de registros en canales informales y asegurar la evaluación documentada de factibilidad operativa en el [TBD]~\% de las solicitudes recibidas por la UAT, diferenciando las de material o servicio técnico de las de ajuste razonable curricular. Indicador: M-04.
 
-\textbf{\textcolor{AzulDRN}{RG-02}}. La implementación de un registro digital sin definir previamente las condiciones de tratamiento, acceso y resguardo de los datos personales podría ocasionar el tratamiento inadecuado o no autorizado de información personal sensible, comprometiendo la privacidad de las personas beneficiarias y el cumplimiento de las obligaciones institucionales en materia de protección de datos. [DOC-11 arts. 3 fracción X, 7, 10--20, 25--27; DOC-46 Anexo 6; RC-P09-01; RC-P09-02; AA-06; AA-10; VAL-09; VAL-12].
+\subsection{Métricas de éxito}\label{sec:metricas-exito}
 
-\textbf{\textcolor{AzulDRN}{RG-03}}. Diseñar sin participación de la población usuaria podría reproducir barreras de accesibilidad. [RC-P03-02; AA-11; VAL-03; VAL-06; VAL-25].
+Las métricas se expresan con la misma notación: una razón entre casos o apoyos elegibles, multiplicada por 100. Cada ficha distingue la unidad de análisis, el numerador, el denominador, la fuente y el momento de medición. Los umbrales, líneas base, períodos y metas se marcan como [TBD].
 
-\subsection{Supuestos y Dependencias del negocio}\label{supuestos-y-dependencias-del-negocio}
+\Needspace{8\baselineskip}
+\textbf{\textcolor{AzulDRN}{M-01}} = (casos elegibles con revisión de continuidad documentada / total de casos elegibles observados) $\times 100$. Objetivo asociado: OB-01.
+\begin{itemize}
+\item \textit{Definición operativa.} Un caso elegible cuenta con revisión de continuidad cuando existe al menos un registro autorizado que documenta la verificación de necesidades y apoyos ante un cambio de período, docente o entidad académica. La unidad de análisis es el caso de apoyo, no la solicitud aislada.
+\item \textit{Fuente y momento.} Registro central del sistema y registros institucionales autorizados; corte al cierre del período o en la fecha que se defina [TBD].
+\item \textit{Pendientes.} Población elegible, línea base, período, fuente definitiva y meta: [TBD].
+\end{itemize}
 
-\textbf{\textcolor{AzulDRN}{SUP-01}}. [Propuesto] La propuesta se limitaría a documentar y consultar actuaciones; no conferiría atribuciones para decidir ajustes curriculares [DOC-31; DOC-45; AA-01; AA-05; VAL-05; VAL-07; VAL-08].
+\Needspace{8\baselineskip}
+\textbf{\textcolor{AzulDRN}{M-02}} = (casos elegibles con comunicación oportuna y pertinente documentada con el personal docente / total de casos elegibles que requieren comunicación con el personal docente) $\times 100$. Objetivo asociado: OB-02.
+\begin{itemize}
+\item \textit{Definición operativa.} La comunicación es oportuna cuando se registra antes del inicio de la actividad académica o dentro del plazo que institucionalmente se acuerde [TBD]. Es pertinente cuando se limita a la información necesaria para preparar el apoyo y no revela datos personales innecesarios. La unidad de análisis es el caso que requiere comunicación docente.
+\item \textit{Fuente y momento.} Constancia de notificación del sistema y registros de comunicación autorizados; corte al cierre de la actividad o del período [TBD].
+\item \textit{Pendientes.} Anticipación mínima, criterios de pertinencia, población elegible, línea base, período y meta: [TBD].
+\end{itemize}
 
-\textbf{\textcolor{AzulDRN}{DEP-01}}. El procedimiento, patrocinador, responsables y permisos deben establecerse antes de aprobar el alcance del software [AA-01; AA-05; AA-06; VAL-05; VAL-07].
-
-\textbf{\textcolor{AzulDRN}{DEP-02}}. La definición de datos, usuarios, permisos, estados y criterios de cierre, base jurídica, métricas y aceptación depende de la revisión institucional y de participantes [AA-03; AA-06; AA-07; AA-08; AA-10; AA-11; AA-13; AA-17].
+\Needspace{8\baselineskip}
+\textbf{\textcolor{AzulDRN}{M-03}} = (apoyos elegibles con retroalimentación documentada de la persona beneficiaria sobre su utilidad / total de apoyos elegibles que requieren comprobación de utilidad) $\times 100$. Objetivo asociado: OB-03.
+\begin{itemize}
+\item \textit{Definición operativa.} La retroalimentación documentada registra la valoración de la persona beneficiaria sobre la utilidad del apoyo recibido. No se equipara con la encuesta general de satisfacción ni con la aprobación institucional de un ajuste curricular. La unidad de análisis es el apoyo entregado que requiere comprobación.
+\item \textit{Fuente y momento.} Registro de validación del sistema; momento de cierre del apoyo o corte definido [TBD].
+\item \textit{Pendientes.} Población elegible, línea base, período, fuente y meta: [TBD].
+\end{itemize}
 
 \Needspace{9\baselineskip}
-\section{Alcance y limitaciones}\label{alcance-y-limitaciones}
+\textbf{\textcolor{AzulDRN}{M-04}} = (solicitudes registradas en el registro central con evaluación de factibilidad operativa documentada / total de solicitudes recibidas por la UAT en el período) $\times 100$. Objetivo asociado: OB-04.
+\begin{itemize}
+\item \textit{Definición operativa.} El numerador incluye las solicitudes de material o servicio técnico y las solicitudes de ajuste razonable curricular que fueron registradas y evaluadas en cuanto a su factibilidad operativa. El denominador incluye todas las solicitudes recibidas por los canales institucionales en el período, con exclusión motivada de duplicados o solicitudes nulas. La unidad de análisis es la solicitud.
+\item \textit{Fuente y momento.} Registro central del sistema; corte mensual o por período académico [TBD].
+\item \textit{Pendientes.} Definición de solicitud recibida, tratamiento de duplicados, línea base, período y meta: [TBD].
+\end{itemize}
 
-\subsection{Características principales}\label{caracteruxedsticas-principales}
+\subsection{Declaración de la visión}\label{sec:vision}
 
-Características candidatas asociadas a los tres objetivos. Las cajas representan capacidades propuestas por el Equipo 12, no software aprobado [AA-01; AA-05].
+[Propuesta] Para las personas y áreas que la autoridad universitaria determine como participantes del procedimiento de ajustes razonables curriculares, que necesitan coordinación y seguimiento de necesidades y apoyos académicos, el Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares es un sistema de información orientado al registro y consulta autorizada de solicitudes, acuerdos, comunicaciones, seguimiento y retroalimentación sobre apoyos. Proporciona trazabilidad de las actuaciones y distingue las solicitudes de material o servicio técnico de las solicitudes de ajuste razonable curricular. Conserva la historia pertinente de cada caso y hace consultable su estado por las personas autorizadas. Documenta y ordena las actuaciones para que las instancias competentes cuenten con información oportuna y completa.
+
+\subsection{Riesgos del negocio}\label{sec:riesgos-negocio}
+
+Los riesgos se presentan con una valoración preliminar de probabilidad e impacto y con una acción de mitigación propuesta. La valoración es una hipótesis de trabajo que debe ratificarse con el patrocinador y los responsables institucionales.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  P{0.09\textwidth - 2\tabcolsep}
+  P{0.26\textwidth - 2\tabcolsep}
+  P{0.10\textwidth - 2\tabcolsep}
+  P{0.10\textwidth - 2\tabcolsep}
+  P{0.29\textwidth - 2\tabcolsep}
+  P{0.16\textwidth - 2\tabcolsep}@{}}
+\caption{Matriz de riesgos del negocio con valoración preliminar [Propuesta]}\label{tab:riesgos}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Riesgo} & \textbf{Prob.} & \textbf{Impacto} & \textbf{Mitigación propuesta} & \textbf{Evidencia /}\newline\textbf{Trazabilidad} \\
+\midrule
+\endfirsthead
+\caption[]{Matriz de riesgos del negocio con valoración preliminar [Propuesta] (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Riesgo} & \textbf{Prob.} & \textbf{Impacto} & \textbf{Mitigación propuesta} & \textbf{Evidencia /}\newline\textbf{Trazabilidad} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{RG-01} &
+Atribuir al sistema, a la UAT o a otro participante funciones de aprobación de ajustes curriculares que no les corresponden, con afectación a la legitimidad del procedimiento y a la seguridad jurídica de las decisiones. &
+Media &
+Alto &
+Mantener la frontera entre servicios técnicos y procedimiento institucional; mapear competencias con las autoridades; validar la delimitación; excluir la aprobación automática. &
+DOC-31, arts. 9--18; DOC-45; VAL-05; VAL-07; VAL-08; AA-01. \\ \hline
+\textbf{RG-02} &
+Implementar un registro digital sin definir previamente las condiciones de tratamiento, acceso y resguardo de datos personales, con posible tratamiento inadecuado o no autorizado de información sensible. &
+Alta &
+Alto &
+Elaborar una evaluación de impacto en protección de datos; definir base jurídica, finalidades, categorías, acceso por rol, resguardo y retención; revisar el aviso de privacidad y el consentimiento; someter el diseño a la CUTAI. &
+DOC-11, arts. 3, 7, 10--20 y 25--27; DOC-46, Anexo 6; RC-P09-01; RC-P09-02; VAL-09; VAL-12; AA-10. \\ \hline
+\textbf{RG-03} &
+Diseñar el producto sin participación de las personas beneficiarias, con lo que se reproducirían barreras de accesibilidad y se reduciría la utilidad real del apoyo. &
+Media &
+Alto &
+Validación participativa con personas beneficiarias y Product Champions; pruebas de accesibilidad con personas usuarias representativas; revisión de hallazgos y ajustes antes de la aceptación. &
+RC-P03-02; VAL-03; VAL-06; VAL-25; AA-11. \\ \hline
+\end{longtable}
+}
+
+\noindent\textit{Nota sobre la transición normativa en protección de datos.} El decreto de reforma constitucional en materia de transparencia y la transferencia de atribuciones del INAI a la Secretaría Anticorrupción y Buen Gobierno modifican el arreglo institucional de coordinación. La CUTAI debe confirmar el marco aplicable, los criterios de coordinación y el impacto en el tratamiento de datos del proyecto. Esta nota no afirma que la CUTAI haya emitido una opinión sobre el producto y se registra como condición de revisión en AA-10.
+
+\subsection{Supuestos y dependencias del negocio}\label{sec:supuestos-dependencias}
+
+Los supuestos son condiciones operativas que se presume que se cumplirán; las dependencias son decisiones, autorizaciones o recursos externos que deben resolverse para que el alcance sea viable.
+
+\textbf{\textcolor{AzulDRN}{SUP-01}} [Supuesto]. La UAT y las entidades académicas participantes disponen de conectividad y equipo de cómputo suficientes para acceder al sistema durante el período académico.
+
+\textbf{\textcolor{AzulDRN}{SUP-02}} [Supuesto]. El inicio de una solicitud de apoyo no exige certificados médicos ni documentos de identificación de forma obligatoria; la persona solicitante registra los datos mínimos necesarios y cualquier documentación clínica se gestiona por separado en el CENDHIU.
+
+\textbf{\textcolor{AzulDRN}{SUP-03}} [Supuesto]. El personal de la UAT adopta el sistema como registro único de recepción y seguimiento operativo de solicitudes desde su puesta en marcha.
+
+\textbf{\textcolor{AzulDRN}{SUP-04}} [Supuesto]. La opinión normativa de la CUTAI sobre protección de datos personales se emite antes de operar el sistema con datos reales.
+
+\textbf{\textcolor{AzulDRN}{DEP-01}} [Dependencia]. \textbf{Infraestructura y servicios tecnológicos (DGTI).} El alojamiento, almacenamiento, respaldo, disponibilidad y eventual autenticación institucional del sistema dependen de la infraestructura y soporte técnico de la DGTI.
+
+\textbf{\textcolor{AzulDRN}{DEP-02}} [Dependencia]. \textbf{Validación jurídica de privacidad (CUTAI).} La habilitación del tratamiento de datos personales sensibles en producción depende de la aprobación previa del aviso de privacidad, finalidades y reglas de resguardo por parte de la CUTAI.
+
+\textbf{\textcolor{AzulDRN}{DEP-03}} [Dependencia]. \textbf{Resoluciones académicas externas (Entidades Académicas, Tutoría, Enlace PUEI y CENDHIU).} Dado que el sistema solo brinda soporte operativo y documental, el cumplimiento efectivo de los ajustes razonables curriculares depende de que las instancias académicas competentes emitan y ejecuten sus acuerdos por los canales normativos correspondientes.
+
+\textbf{\textcolor{AzulDRN}{DEP-04}} [Dependencia]. \textbf{Registros históricos autorizados.} El establecimiento de líneas base y metas para las métricas M-01 a M-04 depende de contar con acceso autorizado a registros históricos anonimizados de la UAT y las coordinaciones PUEI.
+
+\section{Alcance y limitaciones}\label{sec:alcance}
+
+\subsection{Características principales}\label{sec:caracteristicas}
+
+Las capacidades candidatas se sustentan en los objetivos de negocio y en la evidencia de entrevistas y validación. Son propuestas del Equipo 12 sujetas a ratificación institucional.
+
+\begin{itemize}
+\item \textbf{AL-01. Registro central y evaluación de factibilidad operativa.} Registra las solicitudes y documenta su evaluación de factibilidad operativa, diferenciando material o servicio técnico de ajuste razonable curricular.
+\item \textbf{AL-02. Consulta autorizada del estado y antecedentes.} Permite consultar el estado y los antecedentes documentados de una solicitud o apoyo, con permisos diferenciados y sin exponer datos innecesarios.
+\item \textbf{AL-03. Constancia de notificación oportuna y pertinente al personal docente.} Documenta la comunicación oportuna y pertinente al personal docente responsable, con minimización de datos.
+\item \textbf{AL-04. Validación del apoyo y retroalimentación de utilidad.} Registra la revisión del apoyo y la retroalimentación de la persona beneficiaria sobre su utilidad.
+\item \textbf{AL-05. Bitácora electrónica de servicios y reportes estadísticos agregados.} Documenta atenciones, tiempos de respuesta y métricas agregadas de demanda y utilidad para la UAT y las coordinaciones PUEI, con datos anonimizados.
+\item \textbf{AL-06 [Propuesta]. Seguimiento longitudinal ante cambios de período, \mbox{experiencia} \mbox{educativa} o docente.} Registra acuerdos y actuaciones para favorecer la continuidad ante cambios de período, experiencia educativa o docente.
+\item \textbf{AL-07 [Propuesta]. Catálogo informativo de servicios y guías de accesibilidad.} Ofrece consulta abierta sobre los servicios técnicos disponibles y pautas básicas para elaborar materiales accesibles.
+\item \textbf{AL-08 [Propuesta]. Alertas preventivas de continuidad académica al inicio de cada período escolar.} Recuerda internamente a la UAT, al inicio de cada período escolar, la revisión de casos activos que requieren continuidad.
+\end{itemize}
 
 \begin{figure}[H]
     \centering
-    % IMAGEN: Árbol de características. Cambia el nombre del archivo si es necesario.
     \IfFileExists{arbol_caracteristicas.png}{%
         \includegraphics[width=0.82\linewidth,height=0.42\textheight,keepaspectratio]{arbol_caracteristicas.png}%
     }{%
-        % Espacio reservado mientras no exista la imagen.
         \fbox{\parbox[c][5cm][c]{0.80\linewidth}{\centering
             \color{GrisTexto}\textit{Espacio reservado: Árbol de características}\par
             \small Agregar imagen: \texttt{arbol\_caracteristicas.png}
         }}%
     }
-    \caption{Árbol de características del sistema propuesto (AL-01 a AL-05).}
+    \caption{Árbol de características del sistema propuesto (AL-01 a AL-08).}
     \label{fig:arbol_caracteristicas}
 \end{figure}
 
+\subsection{Concepto de operación y ciclo de vida de la solicitud}\label{sec:concepto-operacion}
 
+El sistema organiza la atención en dos flujos diferenciados por la naturaleza de la solicitud. Ambos comparten el registro central, la evaluación de factibilidad operativa y la validación de utilidad, pero difieren en el alcance del seguimiento académico.
 
-\subsection{Alcance de la versión inicial y las posteriores}\label{alcance-de-la-versiuxf3n-inicial-y-las-posteriores}
+\textbf{Flujo A --- Solicitud de Material o Servicio Técnico.}
+\begin{enumerate}
+\item Registro de la solicitud sin barreras documentales, con los datos mínimos para la atención.
+\item Evaluación de factibilidad operativa por la UAT.
+\item Atención o elaboración del material o servicio.
+\item Entrega del apoyo.
+\item Validación de utilidad por la persona beneficiaria.
+\item Registro en la bitácora electrónica y cierre del caso.
+\end{enumerate}
 
-% Tabla 2: Elementos de alcance y evidencia
-{\small
-\begin{longtable}{@{}
-  P{(\textwidth - 6\tabcolsep) * \real{0.1}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.3}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.16}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.44}}@{}}
-\caption{Elementos de alcance y evidencia}\label{tab:2}\\
+\textbf{Flujo B --- Solicitud de Ajuste Razonable Curricular.}
+\begin{enumerate}
+\item Registro de la necesidad académica y de los antecedentes pertinentes.
+\item Valoración operativa de la UAT y registro de la articulación con las instancias académicas competentes: Tutoría, Enlace PUEI y Dirección o Consejo Técnico.
+\item Notificación oportuna y pertinente al personal docente, con los datos mínimos necesarios.
+\item Seguimiento de continuidad y retroalimentación de utilidad por la persona beneficiaria.
+\end{enumerate}
+
+Cuando la atención corresponde a otra instancia, el sistema registra la actuación y el estado que la instancia competente determina por sus propios medios. La UAT conserva la responsabilidad sobre la factibilidad operativa de los servicios técnicos y sobre la documentación de las actuaciones que le corresponden.
+
+\Needspace{0.30\textheight}
+{\footnotesize
+\renewcommand{\arraystretch}{1.10}
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.38\textwidth - 2\tabcolsep}P{0.38\textwidth - 2\tabcolsep}@{}}
+\caption{Ciclo de vida y estados de la solicitud}\label{tab:estados}\\
 \toprule
 \rowcolor{AzulClaro}
-\emph{\textbf{ID}} & \textbf{Elemento de alcance} & \textbf{Objetivo que lo justificaría} & \textbf{Estado y evidencia}  \\
+\textbf{Estado} & \textbf{Descripción} & \textbf{Transición o criterio} \\
 \midrule
 \endfirsthead
-\caption[]{Elementos de alcance y evidencia (continuación)}\\
+\caption[]{Ciclo de vida y estados de la solicitud (continuación)}\\
 \toprule
 \rowcolor{AzulClaro}
-\emph{\textbf{ID}} & \textbf{Posible elemento de alcance} & \textbf{Objetivo que lo justificaría} & \textbf{Estado y evidencia}  \\
+\textbf{Estado} & \textbf{Descripción} & \textbf{Transición o criterio} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Registrada} & La solicitud quedó asentada con los datos mínimos y el tipo de atención. & Pasa a valoración operativa cuando la UAT la recibe formalmente. \\ \hline
+\textbf{En valoración operativa} & La UAT analiza la naturaleza, los recursos y las condiciones de atención. & Pasa a atención o coordinación académica; puede declararse no viable con fundamento. \\ \hline
+\textbf{En atención / En coordinación académica} & El servicio técnico se encuentra en elaboración o el caso académico se articula con la instancia competente. & Pasa a entregada cuando existe un apoyo entregado o una actuación documentada. \\ \hline
+\textbf{Entregada} & El material, servicio o actuación fue puesto a disposición de la persona beneficiaria. & Pasa a validación de utilidad. \\ \hline
+\textbf{Validada por persona beneficiaria} & La persona beneficiaria registró su valoración sobre la utilidad del apoyo. & Pasa a cerrada cuando se completa el registro y no hay acciones pendientes. \\ \hline
+\textbf{Cerrada} & El caso concluyó con la documentación y la retroalimentación correspondientes. & Estado terminal. \\ \hline
+\textbf{No viable operativamente} & La UAT determina una imposibilidad técnica u operativa fundamentada. & Estado terminal alternativo; no implica cancelación unilateral. \\ \hline
+\textbf{Desistida por solicitante} & La persona solicitante decide no continuar con el trámite. & Estado terminal alternativo; se registra la fecha y el motivo, si se proporciona. \\ \hline
+\end{longtable}
+}
+
+\noindent\textit{Nota de estados.} No existe un estado de canalización externa ni de cancelación unilateral por la UAT. La no viabilidad operativa y el desistimiento son estados terminales alternativos, documentados con su fundamento y fecha. La intervención de otra instancia se registra como actuación externa, no como transferencia de la solicitud.
+
+\subsection{Alcance de la versión inicial y las posteriores}\label{sec:alcance-versiones}
+
+La clasificación por versiones atiende al valor para el negocio, la dependencia institucional y el riesgo de privacidad. La versión inicial concentra las capacidades que permiten registrar, consultar, notificar, retroalimentar y reportar sin sustituir decisiones académicas; las capacidades de seguimiento longitudinal, catálogo abierto y alertas requieren acuerdos y datos que aún no están confirmados.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.02}
+\begin{longtable}{@{}
+  H{0.08\textwidth - 2\tabcolsep}
+  P{0.23\textwidth - 2\tabcolsep}
+  P{0.10\textwidth - 2\tabcolsep}
+  H{0.09\textwidth - 2\tabcolsep}
+  P{0.29\textwidth - 2\tabcolsep}
+  P{0.21\textwidth - 2\tabcolsep}@{}}
+\caption{Elementos de alcance, clasificación por versión y evidencia}\label{tab:alcance}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Elemento de alcance} & \textbf{Objetivo} & \textbf{Versión} & \textbf{Justificación} & \textbf{Evidencia /}\newline\textbf{Trazabilidad} \\
+\midrule
+\endfirsthead
+\caption[]{Elementos de alcance, clasificación por versión y evidencia (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Elemento de alcance} & \textbf{Objetivo} & \textbf{Versión} & \textbf{Justificación} & \textbf{Evidencia /}\newline\textbf{Trazabilidad} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{AL-01} &
+Registro central y evaluación de factibilidad operativa de las solicitudes, diferenciando material o servicio técnico de ajuste razonable curricular. &
+OB-04; OB-01 &
+\textbf{v1.0 --- MVP} &
+Es la puerta de entrada del alcance: sin un registro común no se puede medir la demanda ni distinguir los dos tipos de solicitud. &
+RC-P03-01; RC-P04-01; RC-P04-02; VAL-02; VAL-08; VAL-17; VAL-23; VAL-24; AA-05; AA-13. \\ \hline
+\textbf{AL-02} &
+Consulta autorizada del estado y los antecedentes documentados de una solicitud o apoyo. &
+OB-01 &
+\textbf{v1.0 --- MVP} &
+Da continuidad documental y evita depender de archivos locales; los permisos se delimitan en la especificación de requisitos de usuario. &
+RC-P03-01; RC-R01-02; RC-R03-01; AA-05; AA-06; VAL-04. \\ \hline
+\textbf{AL-03} &
+Constancia de notificación oportuna y pertinente al personal docente, con minimización de datos. &
+OB-02 &
+\textbf{v1.0 --- MVP} &
+Atiende la comunicación tardía identificada y exige información mínima; las reglas de contenido dependen de AA-06, AA-07 y AA-10. &
+E-14; RC-P04-03; RC-P05-02; RC-P09-01; VAL-04; VAL-09; VAL-12; VAL-15. \\ \hline
+\textbf{AL-04} &
+Registro de la validación del apoyo y de la retroalimentación de la persona beneficiaria sobre su utilidad. &
+OB-03 &
+\textbf{v1.0 --- MVP} &
+Cierra el ciclo de utilidad y distingue la retroalimentación sobre el apoyo de la encuesta general de satisfacción. &
+RC-P03-02; RC-R01-01; VAL-03; VAL-06; VAL-10; VAL-11; VAL-12. \\ \hline
+\textbf{AL-05} &
+Bitácora electrónica de servicios y reportes estadísticos agregados, con datos anonimizados de demanda, tiempos de respuesta y utilidad. &
+OB-01; OB-02; OB-03; OB-04 &
+\textbf{v1.0 --- MVP} &
+Sostiene la medición de los cuatro objetivos y permite informar a la UAT y a las coordinaciones PUEI sin exponer datos personales. &
+DOC-47, Secciones 8.1 y 8.2; RC-P10-01; VAL-14; VAL-19; VAL-21. \\ \hline
+\textbf{AL-06} &
+Seguimiento longitudinal ante cambios de período, experiencia educativa o docente. &
+OB-01 &
+\textbf{v2.0+} &
+Requiere gobernanza institucional, datos longitudinales y reglas de continuidad que aún no están acordadas. &
+RC-R03-01; RC-R03-02; RC-R01-01; VAL-04; AA-01; AA-02; AA-06; AA-08. \\ \hline
+\textbf{AL-07} &
+Catálogo informativo de servicios y guías de accesibilidad, de consulta abierta para estudiantes y docentes. &
+OB-02; OB-04 &
+\textbf{v2.0+} &
+Amplía la orientación y reduce la dependencia de consultas informales; su publicación requiere validación de contenido y accesibilidad. &
+DOC-47, Secciones 1 y 6--8; VAL-25; AA-06; AA-10. \\ \hline
+\textbf{AL-08} &
+Alertas preventivas de continuidad académica al inicio de cada período escolar. &
+OB-01 &
+\textbf{v2.0+} &
+Depende de un seguimiento longitudinal consolidado y de reglas de notificación interna que aún no se definen. &
+RC-R03-01; VAL-04; AA-02; AA-08; AA-09. \\ \hline
+\end{longtable}
+}
+
+\noindent\textit{Nota de secuencia.} AL-01, AL-02, AL-03, AL-04 y AL-05 forman el MVP porque permiten registrar, consultar, notificar, retroalimentar y reportar con un riesgo institucional acotado. AL-06, AL-07 y AL-08 se difieren a v2.0+ porque exigen gobernanza, datos longitudinales o validación de contenidos que todavía no están confirmados. En v2.0+ también se evaluarán notificaciones automáticas por eventos temporales, sin que ello implique aprobar integraciones automáticas.
+
+\subsection{Limitaciones y exclusiones}\label{sec:limitaciones}
+
+El producto documenta y da soporte operativo al procedimiento; no sustituye la decisión de las instancias académicas competentes. Esta frontera se concreta en las siguientes exclusiones.
+
+{\small
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}H{0.30\textwidth - 2\tabcolsep}P{0.50\textwidth - 2\tabcolsep}P{0.20\textwidth - 2\tabcolsep}@{}}
+\caption{Limitaciones y exclusiones del producto}\label{tab:limitaciones}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Exclusión} & \textbf{Decisión} & \textbf{Evidencia /}\newline\textbf{Trazabilidad} \\
+\midrule
+\endfirsthead
+\caption[]{Limitaciones y exclusiones del producto (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Exclusión} & \textbf{Decisión} & \textbf{Evidencia /}\newline\textbf{Trazabilidad} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Aprobación automática de ajustes curriculares &
+El sistema no aprueba, rechaza ni modifica ajustes curriculares; documenta actuaciones y las pone a disposición de las instancias competentes. &
+DOC-31; DOC-45; AA-01; VAL-08; RG-01. \\ \hline
+Diagnósticos clínicos o exigencia de certificados médicos &
+El sistema no emite diagnósticos ni certifica discapacidad. El registro inicial no exige certificado médico ni credencial de discapacidad. &
+DOC-46; RC-P09-01; VAL-09; VAL-12; AA-10; SUP-02. \\ \hline
+Automatización de la producción física o técnica &
+El sistema no elabora, adapta ni produce materiales, no mantiene equipos y no evalúa por sí mismo la accesibilidad de plataformas. &
+RC-P01-01; RC-R02-01; VAL-08; VAL-17; VAL-25; AA-05. \\ \hline
+Integraciones automáticas en la versión inicial &
+No se incluyen integraciones automáticas con DGAE, DGTI, CENDHIU ni otras aplicaciones. Su necesidad y viabilidad se reevalúan en versiones posteriores. &
+AA-06; AA-09; VAL-07; VAL-18. \\ \hline
+Cancelación unilateral por la UAT &
+La UAT no cancela solicitudes por decisión unilateral. El desistimiento y la no viabilidad operativa se documentan como estados terminales alternativos. &
+VAL-20; AA-05; AA-08. \\ \hline
+Canalización o derivación directa a otras dependencias &
+El sistema no canaliza, deriva ni turna solicitudes a USBI, CENDHIU u otras áreas. Registra la actuación que la instancia competente realiza por sus propios medios. &
+VAL-02; VAL-07; VAL-18; AA-06. \\ \hline
+\end{longtable}
+}
+
+\section{Contexto del Negocio}\label{sec:contexto-negocio}
+
+\subsection{Perfiles de los interesados}\label{sec:interesados}
+
+Los interesados del negocio y las clases de usuarios del sistema se describen con sus necesidades, beneficios y límites de autoridad. La tabla también identifica a los Product Champions propuestos para la validación y la aceptación.
+
+Se proponen como Product Champions —representantes clave para la validación y la aceptación— la Coordinación de la UAT (perfil operativo), una persona representante del estudiantado con discapacidad (perfil de experiencia), una persona del personal docente (perfil de adopción académica) y el CENDHIU o las coordinaciones PUEI (perfil de validación institucional) [Propuesta]. Estos roles no confieren autoridad de aprobación; su designación se confirma en AA-01 y AA-11.
+
+\Needspace{0.55\textheight}
+{\footnotesize
+\renewcommand{\arraystretch}{1.03}
+\begin{longtable}{@{}
+  H{0.18\textwidth - 1.5\tabcolsep}
+  P{0.30\textwidth - 1.5\tabcolsep}
+  P{0.26\textwidth - 1.5\tabcolsep}
+  P{0.26\textwidth - 1.5\tabcolsep}@{}}
+\caption{Perfiles de los interesados del negocio y clases de usuarios}\label{tab:interesados}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Interesado o}\newline\textbf{clase} & \textbf{Participación y}\newline\textbf{beneficio esperado} & \textbf{Límites de autoridad}\newline\textbf{y restricciones} & \textbf{Rol en el}\newline\textbf{ciclo de vida} \\
+\midrule
+\endfirsthead
+\caption[]{Perfiles de los interesados del negocio y clases de usuarios (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Interesado o}\newline\textbf{clase} & \textbf{Participación y}\newline\textbf{beneficio esperado} & \textbf{Límites de autoridad}\newline\textbf{y restricciones} & \textbf{Rol en el}\newline\textbf{ciclo de vida} \\
 \midrule
 \endhead
 \midrule
@@ -256,451 +564,93 @@ Características candidatas asociadas a los tres objetivos. Las cajas representa
 \endfoot
 \bottomrule
 \endlastfoot
-\emph{\textbf{AL-01}} & [Propuesta] Consulta autorizada del estado y los antecedentes documentados de una solicitud o apoyo. & OB-01 & La UAT informa cuando el material está listo [RC-P03-01]; implementación digital [RC-P03-01; RC-R01-02; RC-R03-01; AA-05; VAL-04]. \\-
-\emph{\textbf{AL-02}} & [Propuesta] Registro de la revisión del apoyo y de la retroalimentación de la persona beneficiaria sobre su utilidad. & OB-03 & Práctica de validación documentada [RC-P03-02; RC-R01-01]; campos y autoridad [AA-05, AA-06; AA-08; AA-10].
-
-[VAL-03, VAL-06, VAL-10, VAL-11, VAL-12]. \\
-\emph{\textbf{AL-03}} & [Propuesta] Registro y consulta autorizada de las comunicaciones pertinentes relacionadas con las solicitudes de apoyo, para favorecer la comunicación oportuna con los solicitantes y docentes. & OB-02 & Necesidad de aviso previo; reglas, contenidos, permisos [E-14; RC-P04-03; RC-P05-02; RC-P09-01; AA-05; AA-06; AA-07; AA-10; VAL-04; VAL-09; VAL-12; VAL-15]. \\
-\emph{\textbf{AL-04}} & [Propuesta] Registro de acuerdos y actuaciones de
-seguimiento para favorecer la continuidad de los
-apoyos ante cambios de período académico, experiencia
-educativa o docente. & OB-01 & Seguimiento no formal descrito; responsabilidades y reglas [RC-R03-01/02; RC-R01-01; AA-01; AA-02; AA-06; AA-08; AA-05; VAL-04]. \\
-\emph{\textbf{Al-05}} & [Propuesto] Registro de solicitudes de apoyo y documentación de su evaluación de factibilidad operativa. & OB-01 & Práctica documentada [RC-P03-01; RC-P04-01/02; AA-06; AA-10; AA-15]; implementación digital y criterios pendientes [AA-05; AA-08; VAL-02; VAL-08; VAL-12; VAL-17; VAL-23; VAL-24]. \\
+\textbf{Estudiantado con discapacidad / Persona beneficiaria} &
+Define sus necesidades, participa en la validación de los apoyos y proporciona retroalimentación sobre su utilidad. \textbf{Beneficio esperado:} continuidad de los apoyos, consulta de información pertinente y retroalimentación documentada. &
+La persona beneficiaria no necesariamente coincide con quien presenta la solicitud. Los permisos de acceso y las condiciones para proporcionar retroalimentación están pendientes de confirmación. &
+Clase de usuario principal. Product Champion de experiencia [Propuesta]. \\ \hline
+\textbf{Solicitante} &
+Presenta la solicitud, aporta los datos mínimos para la atención y puede representar a la persona beneficiaria. \textbf{Beneficio esperado:} un canal claro, estado consultable y respuesta oportuna. &
+Solo accede a la información autorizada. La representación, identidad y datos de contacto se definen en AA-06; no se exige documentación de identificación obligatoria para iniciar. &
+Clase de usuario. \\ \hline
+\textbf{Personal docente} &
+Solicita apoyos, participa en la preparación de actividades académicas y colabora en la adaptación de materiales. \textbf{Beneficio esperado:} comunicación pertinente y oportuna para la preparación y el seguimiento. &
+Sus responsabilidades y permisos se limitan a las actuaciones e información pertinentes a su participación, respetando la privacidad de la persona beneficiaria. &
+Clase de usuario. Product Champion académico [Propuesta]. \\ \hline
+\textbf{Personal de la UAT --- Coordinación, Administración y Servicio Social} &
+Recibe solicitudes, evalúa su factibilidad operativa, presta servicios técnicos, da seguimiento y, en el caso del servicio social, colabora en la adaptación de materiales y actividades delegadas. \textbf{Beneficio esperado:} organización y \mbox{trazabilidad} de solicitudes y actuaciones. &
+Su competencia se limita a la factibilidad operativa y a los servicios técnicos; no tiene autoridad para aprobar el alcance del producto. El servicio social tiene permisos restringidos de inserción y consulta. &
+Clase de usuario operativa. Product Champion operativo [Propuesta]. \\ \hline
+\textbf{CENDHIU y coordinaciones PUEI} &
+Desempeñan funciones institucionales de coordinación, acompañamiento, seguimiento y registro. \textbf{Beneficio esperado:} disponibilidad de antecedentes pertinentes para la coordinación y continuidad. &
+No se ha confirmado su participación como patrocinador ni su autoridad para aprobar el producto. &
+Interesado del negocio. Product Champion institucional [Propuesta]; no se contempla como clase de usuario en el alcance propuesto. \\ \hline
+\textbf{Autoridades de las entidades académicas, Tutoría y H. Consejo Técnico} &
+Participan en la coordinación institucional de los ajustes curriculares y, en los casos excepcionales de escolaridad y permanencia, el H. Consejo Técnico resuelve la procedencia conforme a la normativa. \textbf{Beneficio esperado:} coordinación y continuidad documentada de los apoyos. &
+Sus atribuciones institucionales no implican autorización para aprobar el producto. Su participación específica permanece pendiente. &
+Interesado del negocio; no se contempla como clase de usuario en el alcance propuesto. \\ \hline
+\textbf{DGAE} &
+Realiza valoraciones escolares en los casos específicos previstos por la normativa. \textbf{Beneficio esperado:} [TBD]. &
+Sus competencias se limitan a los casos establecidos y no deben generalizarse a todos los ajustes curriculares. &
+Interesado del negocio; no se contempla integración automática en v1.0. \\ \hline
+\textbf{DGTI / responsables de otras plataformas} &
+Participan en la implementación de ajustes surgidos de evaluaciones de accesibilidad de plataformas institucionales. \textbf{Beneficio esperado:} [TBD]. &
+No se ha confirmado su responsabilidad en el desarrollo, administración o integración del producto. &
+Interesado del negocio y tecnológico; no se contempla integración automática en v1.0. \\ \hline
+\textbf{Responsables institucionales de protección de datos personales (CUTAI)} &
+[Propuesta] Revisan las condiciones de tratamiento y protección de datos personales. \textbf{Beneficio esperado:} cumplimiento de las obligaciones institucionales en materia de datos personales. &
+Su participación específica y sus responsabilidades respecto del producto permanecen pendientes de confirmación. &
+Interesado candidato del negocio; no se contempla como clase de usuario en el alcance propuesto. \\ \hline
 \end{longtable}
 }
 
-\subsection{Limitaciones y Exclusiones}\label{limitaciones-y-exclusiones}
-
-% Tabla 3: Limitaciones y exclusiones
-{\small
-\begin{longtable}{@{}
-  P{(\textwidth - 2\tabcolsep) * \real{0.39}}
-  P{(\textwidth - 2\tabcolsep) * \real{0.61}}@{}}
-\caption{Limitaciones y exclusiones}\label{tab:3}\\
-\toprule
-\rowcolor{AzulClaro}
-\emph{\textbf{Tema}} & \textbf{Decisión}  \\
-\midrule
-\endfirsthead
-\caption[]{Limitaciones y exclusiones (continuación)}\\
-\toprule
-\rowcolor{AzulClaro}
-\emph{\textbf{Tema}} & \textbf{Decisión}  \\
-\midrule
-\endhead
-\midrule
-\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
-\endfoot
-\bottomrule
-\endlastfoot
-\emph{Aprobar automáticamente ajustes curriculares} & Fuera de toda capacidad acreditada; no se incluye sin identificar competencia y aprobación [DOC-31; DOC-45; AA-01; VAL-08; SUP-01; RG-01]. \\
-\emph{Diagnósticos clínicos o certificación de discapacidad} & No se acredita capacidad del software; tratamiento separado en DOC-46 y CENDHIU [AA-05; AA-10]. \\
-\emph{Automatización de procesos técnicos de la UAT} & El sistema no automatizará los procesos técnicos de elaboración, adaptación o producción de apoyos, ni el mantenimiento de equipos o la evaluación de accesibilidad de plataformas. Su alcance se limitará al registro, consulta y seguimiento de las solicitudes y actuaciones relacionadas con dichos servicios, conforme al alcance propuesto [RC-P01-01; RC-R02-01; VAL-08; VAL-17; VAL-25; AA-05; AA-15; AL-05]. \\
-\emph{Integraciones automáticas con DGAE, DGTI, CENDHIU u otras aplicaciones} & No registradas ni acordadas [AA-06; AA-09]. [VAL-07; VAL-18] \\
-\emph{Lanzamientos y fechas} & Sin evidencia de algún plan, presupuesto, fecha o criterio de aceptación [AA-04; AA-13]. \\
-\emph{Cancelación de solicitudes por parte de la UAT} & La cancelación de solicitudes queda excluida del alcance propuesto, conforme a la práctica descrita por la UAT [VAL-20; AA-05; AA-08]. \\
-\end{longtable}
-}
-
-\subsection{Perfiles de los Interesados}
-\label{perfiles-de-los-interesados}
-
-Se distingue entre los interesados del negocio y los actores
-del software. Como decisión de diseño del equipo, se han
-definido cuatro actores: solicitante, encargado de la UAT,
-docente y servicio social.
-
-Esta definición no implica la aprobación institucional de
-sus atribuciones, responsabilidades y permisos de acceso,
-los cuales permanecen sujetos a validación
-[AA-01; AA-06; AA-10].
-
-Los beneficios y elementos de alcance de interés se presentan
-como propuestas derivadas de la evidencia disponible. Las
-actitudes hacia el producto y la representación de los
-interesados permanecen pendientes de confirmación [AA-11].
-
-La participación institucional documentada no implica
-autoridad para aprobar el producto. La UAT presta servicios
-técnicos de accesibilidad que no constituyen por sí solos
-el procedimiento institucional de ajustes razonables
-curriculares
-[RC-P03-01; DOC-31; DOC-46; VAL-07; VAL-08; AA-01].
-
-% Tabla 4: Perfiles de los interesados
-{\small
-\begin{longtable}{@{}
-  P{(\textwidth - 6\tabcolsep) * \real{0.19}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.32}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.24}}
-  P{(\textwidth - 6\tabcolsep) * \real{0.25}}@{}}
-
-\caption{Perfiles de los interesados}\label{tab:4}\\
-\toprule
-\rowcolor{AzulClaro}
-\emph{\textbf{Interesado o clase}} &
-\textbf{Participación y beneficio esperado} &
-\textbf{Límites de autoridad y restricciones} &
-\textbf{Relación con el software} \\
-\midrule
-\endfirsthead
-
-\caption[]{Perfiles de los interesados (continuación)}\\
-\toprule
-\rowcolor{AzulClaro}
-\emph{\textbf{Interesado o clase}} &
-\textbf{Participación y beneficio esperado} &
-\textbf{Límites de autoridad y restricciones} &
-\textbf{Relación con el software} \\
-\midrule
-\endhead
-
-\midrule
-\multicolumn{4}{r}{\footnotesize\itshape
-Continúa en la siguiente página} \\
-\endfoot
-
-\bottomrule
-\endlastfoot
-
-% Estudiantado
-\emph{Estudiantado con discapacidad} &
-Define sus necesidades y participa en la validación
-de los apoyos recibidos
-[RC-P03-02; RC-P08-02; VAL-03; VAL-06].
-
-\textbf{Beneficio esperado:} continuidad de los apoyos,
-consulta de información pertinente y comunicación de
-retroalimentación sobre su utilidad
-[AL-01; AL-02; AL-04; AL-05]. &
-La persona beneficiaria no necesariamente coincide
-con quien presenta la solicitud. Los permisos de
-acceso y las condiciones para proporcionar
-retroalimentación están pendientes de confirmación
-[AA-06; AA-10; AA-11]. &
-\textbf{AC-01 -- SOLICITANTE}, cuando presenta
-directamente una solicitud de apoyo. Su interacción
-como persona beneficiaria deberá delimitarse en
-el DRU y DRS. \\
-
-% Personal docente
-\emph{Personal docente} &
-Solicita apoyos, participa en la preparación de
-actividades académicas y colabora en la adaptación
-de materiales
-[RC-P01-02; RC-P05-02; VAL-02; VAL-04; VAL-15; VAL-24].
-
-\textbf{Beneficio esperado:} comunicación pertinente
-y oportuna para la preparación y seguimiento de
-los apoyos académicos [AL-03; AL-04; AL-05]. &
-Sus responsabilidades y permisos deberán limitarse
-a las actuaciones e información pertinentes a su
-participación, respetando la privacidad de la
-persona beneficiaria
-[AA-06; AA-10; VAL-09; VAL-12]. &
-\textbf{AC-03 -- DOCENTE}.
-
-Participación en solicitudes, comunicaciones y
-seguimiento de apoyos académicos, conforme a los
-permisos que se establezcan. \\
-
-% UAT
-\emph{UAT / personal responsable} &
-Recibe solicitudes, evalúa su factibilidad operativa,
-presta servicios técnicos y da seguimiento a los apoyos
-[RC-P03-01; RC-P04-01; RC-P04-02;
-RC-R01-01; VAL-08].
-
-\textbf{Beneficio esperado:} organización y trazabilidad
-de las solicitudes y actuaciones realizadas
-[AL-01--AL-05]. &
-No se acredita competencia general para aprobar
-ajustes razonables curriculares ni autoridad para
-aprobar el alcance del producto
-[AA-01; VAL-07; VAL-08]. &
-\textbf{AC-02 -- ENCARGADO DE LA UAT}.
-
-Gestión operativa y documentación de las actuaciones
-relacionadas con la atención de solicitudes, conforme
-a sus atribuciones y permisos. \\
-
-% CENDHIU y PUEI
-\emph{CENDHIU y coordinaciones PUEI} &
-Desempeñan funciones institucionales de coordinación,
-acompañamiento, seguimiento y registro
-[DOC-31 arts. 9--18; DOC-46 apartado 5.1].
-
-\textbf{Beneficio esperado:} disponibilidad de antecedentes
-pertinentes para favorecer la coordinación y continuidad
-de los apoyos [AL-01; AL-04]. &
-No se ha confirmado su participación como patrocinador
-ni su autoridad para aprobar el producto
-[AA-01; VAL-05; VAL-07]. &
-Interesados del negocio.
-
-No se contempla un actor específico del software
-para estas instancias en el alcance propuesto. \\
-
-% Autoridades de entidades académicas
-\emph{Autoridades de las entidades académicas} &
-Participan en la coordinación institucional de los
-ajustes razonables curriculares, conforme a sus
-atribuciones
-[DOC-31 arts. 17--18; DOC-46 apartado 5.1].
-
-\textbf{Beneficio esperado:} favorecer la coordinación
-y continuidad documentada de los apoyos
-[AL-03; AL-04]. &
-Sus atribuciones institucionales no implican
-autorización para aprobar el producto. Su
-participación específica permanece pendiente
-de confirmación [AA-01; AA-06]. &
-Interesados del negocio.
-
-No se contempla un actor específico del software
-para estas autoridades en el alcance propuesto. \\
-
-% DGAE y Consejo Técnico
-\emph{DGAE y H. Consejo Técnico} &
-DGAE realiza valoraciones escolares y el H. Consejo
-Técnico resuelve la procedencia de las solicitudes
-correspondientes a los acuerdos excepcionales de
-escolaridad y permanencia
-[DOC-45, Procedimiento de aplicación; DOC-46].
-
-\textbf{Beneficio esperado:} pendiente de determinar. &
-Las competencias descritas corresponden a los casos
-específicos establecidos por la normativa y no deben
-generalizarse a todos los ajustes curriculares
-[AA-01]. &
-Interesados del negocio.
-
-No se contempla un actor específico ni integración
-automática con sus sistemas en el alcance propuesto. \\
-
-% Servicio Social
-\emph{Personal de Servicio Social} &
-Colabora en la adaptación de materiales accesibles
-y en la ejecución de actividades delegadas por
-el personal responsable de la UAT
-[RC-P08-01; RC-R02-03].
-
-\textbf{Beneficio esperado:} facilitar la documentación
-y consulta de información necesaria para las
-actividades asignadas. &
-Dispondrá de permisos restringidos de inserción
-y consulta de información, conforme a las
-actividades delegadas y a las disposiciones de
-protección de datos personales.
-
-La delimitación específica de estos permisos
-permanece pendiente [AA-06; AA-10]. &
-\textbf{AC-04 -- SERVICIO SOCIAL}.
-
-Actor con funcionalidades restringidas respecto
-al encargado de la UAT, conforme a las actividades
-que le sean autorizadas. \\
-
-% DGTI
-\emph{DGTI / responsables de otras plataformas} &
-Participan en la implementación de ajustes derivados
-de evaluaciones de accesibilidad de plataformas
-institucionales
-[DOC-46 apartado 4.2.5; VAL-25].
-
-\textbf{Beneficio esperado:} pendiente de determinar. &
-No se ha confirmado su responsabilidad en el
-desarrollo, administración o integración del
-producto propuesto [AA-06; AA-09]. &
-Interesados del negocio.
-
-No se contempla un actor específico ni integración
-automática con sus sistemas en el alcance propuesto. \\
-
-% Protección de datos personales
-\emph{Responsables institucionales de protección
-de datos personales (CUTAI)} &
-[Propuesta] Interesado relevante para la revisión
-de las condiciones de tratamiento y protección
-de datos personales
-[DOC-11 arts. 10--20, 25--27;
-DOC-46 Anexo 6; RG-02].
-
-\textbf{Beneficio esperado:} favorecer el cumplimiento
-de las obligaciones institucionales en materia
-de protección de datos personales. &
-Su participación específica y responsabilidades
-respecto al producto permanecen pendientes
-de confirmación [AA-10]. &
-Interesado candidato del negocio.
-
-No se contempla un actor específico del software
-para esta instancia en el alcance propuesto. \\
-
-\end{longtable}
-}
 \Needspace{0.43\textheight}
-Diagrama de contexto propuesto. Cada flecha conecta un actor con el sistema y expresa un posible flujo de datos; las líneas discontinuas señalan interfaces no aprobadas [AA-06].
-
 \begin{figure}[H]
     \centering
-    % IMAGEN: Diagrama de contexto. Cambia el nombre del archivo si es necesario.
     \IfFileExists{diagrama_contexto.png}{%
         \includegraphics[width=0.82\linewidth,height=0.42\textheight,keepaspectratio]{diagrama_contexto.png}%
     }{%
-        % Espacio reservado mientras no exista la imagen.
         \fbox{\parbox[c][5cm][c]{0.80\linewidth}{\centering
             \color{GrisTexto}\textit{Espacio reservado: Diagrama de contexto}\par
             \small Agregar imagen: \texttt{diagrama\_contexto.png}
         }}%
     }
-    \caption{Frontera del sistema y flujos actor--sistema.}
+    \caption{Frontera del sistema y flujos entre participantes y sistema. Cada flecha expresa un posible flujo de datos; las líneas discontinuas señalan interfaces no aprobadas.}
     \label{fig:diagrama_contexto}
 \end{figure}
 
 \Needspace{0.45\textheight}
-Mapa del ecosistema. Solo aparecen productos o sistemas de información; ninguna línea implica que exista integración aprobada [SIS-01; RC-P03-01; AA-06].
-
 \begin{figure}[H]
     \centering
-    % IMAGEN: Mapa del ecosistema. Cambia el nombre del archivo si es necesario.
     \IfFileExists{mapa_ecosistema.png}{%
         \includegraphics[width=0.82\linewidth,height=0.42\textheight,keepaspectratio]{mapa_ecosistema.png}%
     }{%
-        % Espacio reservado mientras no exista la imagen.
         \fbox{\parbox[c][5cm][c]{0.80\linewidth}{\centering
             \color{GrisTexto}\textit{Espacio reservado: Mapa del ecosistema}\par
             \small Agregar imagen: \texttt{mapa\_ecosistema.png}
         }}%
     }
-    \caption{Ecosistema de sistemas y posibles interfaces por confirmar. Se excluyen personas, dependencias y normas.}
+    \caption{Ecosistema de sistemas y posibles interfaces por confirmar. Solo aparecen productos o sistemas de información; ninguna línea implica una integración aprobada. Se excluyen personas, dependencias y normas.}
     \label{fig:mapa_ecosistema}
 \end{figure}
 
-\subsection{Prioridades del Proyecto}
-\label{prioridades-del-proyecto}
+\subsection{Prioridades del proyecto}\label{sec:prioridades}
 
-Las siguientes prioridades constituyen una propuesta del
-equipo de análisis, derivada de los objetivos de negocio,
-el alcance y los riesgos identificados. La clasificación
-definitiva de las restricciones, directrices y grados de
-libertad deberá acordarse con el patrocinador y los
-interesados correspondientes [AA-01; AA-04].
+Las prioridades constituyen una propuesta derivada de los objetivos, el alcance y los riesgos. Una \textbf{restricción} es un límite no negociable; una \textbf{directriz} orienta las decisiones sin imponer una solución única; un \textbf{grado de libertad} puede negociarse con el patrocinador. La clasificación definitiva debe ratificarse con el patrocinador y los interesados.
 
-{\small
-\begin{longtable}{@{}
-  P{(\textwidth - 4\tabcolsep) * \real{0.20}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.23}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.57}}@{}}
-
-\caption{Prioridades propuestas del proyecto}
-\label{tab:prioridades-proyecto}\\
+\Needspace{0.45\textheight}
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}H{0.18\textwidth - 2\tabcolsep}H{0.22\textwidth - 2\tabcolsep}P{0.60\textwidth - 2\tabcolsep}@{}}
+\caption{Prioridades del proyecto: clasificación tentativa [Propuesta]}\label{tab:prioridades}\\
 \toprule
 \rowcolor{AzulClaro}
-\textbf{Dimensión} &
-\textbf{Clasificación propuesta} &
-\textbf{Justificación} \\
+\textbf{Dimensión} & \textbf{Clasificación}\newline\textbf{propuesta} & \textbf{Justificación} \\
 \midrule
 \endfirsthead
-
+\caption[]{Prioridades del proyecto: clasificación tentativa [Propuesta] (continuación)}\\
 \toprule
 \rowcolor{AzulClaro}
-\textbf{Dimensión} &
-\textbf{Clasificación propuesta} &
-\textbf{Justificación} \\
-\midrule
-\endhead
-\bottomrule
-\endlastfoot
-
-\emph{Funcionalidades} &
-Directriz &
-Priorizar las capacidades que contribuyan a la continuidad
-de los apoyos, la comunicación pertinente y la
-retroalimentación de las personas beneficiarias
-[OB-01--OB-03; AL-01--AL-05]. \\
-
-\emph{Calidad} &
-Directriz &
-Priorizar la accesibilidad del producto y la protección
-de la información personal, respetando las disposiciones
-normativas aplicables
-[RG-02; RG-03; DOC-11; DOC-46; AA-10; AA-11]. \\
-
-\emph{Calendario} &
-Pendiente &
-No se dispone de un calendario institucional confirmado
-para el desarrollo y despliegue del producto [AA-04]. \\
-
-\emph{Costo} &
-Pendiente &
-El presupuesto y los recursos económicos disponibles
-para el proyecto permanecen pendientes de determinación
-[AA-04]. \\
-
-\emph{Personal} &
-Pendiente &
-La disponibilidad y asignación de personal para el
-desarrollo, despliegue y operación del producto
-deberán acordarse con los responsables correspondientes
-[AA-01; AA-04]. \\
-
-\end{longtable}
-}
-\subsection{Consideraciones para el despliegue}
-\label{consideraciones-para-el-despliegue}
-
-El eventual despliegue del producto estará sujeto a la
-confirmación del alcance institucional, la identificación
-de los responsables de su aprobación y operación, así
-como a la definición de los criterios de aceptación
-[AA-01; AA-05; AA-13; DEP-01].
-
-Deberán establecerse las condiciones de acceso y los
-permisos correspondientes a los actores definidos:
-solicitante, encargado de la UAT, docente y servicio
-social, considerando las restricciones de inserción
-y consulta de información, la protección de datos
-personales y las responsabilidades institucionales
-[AA-06; AA-10; RG-02; DEP-02].
-
-Se deberá evaluar la accesibilidad del producto con
-la participación voluntaria de personas usuarias
-representativas y determinar las necesidades de
-capacitación y soporte para los actores del sistema
-[AA-04; AA-11; AA-13; RG-03].
-
-Asimismo, será necesario determinar la infraestructura
-tecnológica, los recursos disponibles, las condiciones
-de almacenamiento y resguardo de la información,
-así como la necesidad y viabilidad de incorporar
-registros existentes [AA-03; AA-04; AA-10].
-
-La incorporación del producto al procedimiento
-institucional deberá respetar las atribuciones de las
-instancias competentes y las limitaciones del alcance
-propuesto, sin sustituir sus decisiones ni presuponer
-integraciones automáticas con otros sistemas
-[SUP-01; RG-01; AA-01; AA-05; AA-06; AA-09].
-
-\subsection{Asuntos Abiertos}\label{asuntos-abiertos}
-
-% Tabla 5: Asuntos abiertos
-{\small
-\begin{longtable}{@{}
-  P{(\textwidth - 4\tabcolsep) * \real{0.11}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.54}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.35}}@{}}
-\caption{Asuntos abiertos}\label{tab:5}\\
-\toprule
-\rowcolor{AzulClaro}
-\emph{\textbf{ID}} & \textbf{Dato o decisión faltante} & \textbf{Destinatario posible (no designación)}  \\
-\midrule
-\endfirsthead
-\caption[]{Asuntos abiertos (continuación)}\\
-\toprule
-\rowcolor{AzulClaro}
-\emph{\textbf{ID}} & \textbf{Dato o decisión faltante} & \textbf{Destinatario posible (no designación)}  \\
+\textbf{Dimensión} & \textbf{Clasificación}\newline\textbf{propuesta} & \textbf{Justificación} \\
 \midrule
 \endhead
 \midrule
@@ -708,156 +658,153 @@ integraciones automáticas con otros sistemas
 \endfoot
 \bottomrule
 \endlastfoot
-\emph{AA-01} & Identificar patrocinador del proyecto y autoridad para aprobar alcance, prioridades, cambios, aceptación y responsabilidades sobre ajustes. & Autoridades universitarias competentes / patrocinador por identificar \\
-\emph{AA-02} & Determinar si, con qué frecuencia y por qué se pierde continuidad en los apoyos. & Representantes de entidades, docentes, estudiantes \\
-\emph{AA-03} & Identificar registros actuales autorizados que permitan medir seguimiento sin revelar datos personales. & UAT / PUEI / responsables de datos \\
-\emph{AA-04} &
-Determinar calendario, presupuesto, personal,
-infraestructura tecnológica y condiciones de despliegue,
-incluyendo las necesidades de capacitación y soporte. &
-Patrocinador por identificar / responsables
-institucionales y tecnológicos \\
-\emph{AA-05} &
-Confirmar el alcance propuesto del producto
-(AL-01--AL-05), su incorporación al procedimiento
-institucional y las funciones que serán autorizadas. &
-Patrocinador / Coordinación UAT /
-responsables institucionales \\
-
-\emph{AA-06} &
-Confirmar la participación de los cuatro actores
-definidos por el equipo, sus responsabilidades,
-permisos, límites de acceso y datos intercambiados,
-considerando las restricciones del servicio social. &
-Patrocinador / responsables del proceso /
-responsables tecnológicos \\
-\emph{AA-07} & Acordar definición de casos y bases de cálculo de M-01--03; obtener línea base y metas. & Patrocinador / responsables de registros \\
-\emph{AA-08} & Definir catálogo de estados, excepciones, criterios de factibilidad, validación y cierre de apoyos. & Responsables del proceso, UAT y personas beneficiarias \\
-\emph{AA-09} &
-Determinar si existen eventos temporales que requieran
-acciones automáticas y si será necesario reconsiderar
-la exclusión de integraciones automáticas en versiones
-posteriores del producto. &
-Responsables del proceso y responsables tecnológicos \\
-
-\emph{AA-10} &
-Definir las categorías de datos personales, finalidades
-y fundamento jurídico de su tratamiento, permisos de
-acceso, condiciones de privacidad y resguardo. &
-Responsables institucionales de protección de datos /
-autoridad del proceso \\
-
-\emph{AA-11} &
-Concretar la representación de las personas usuarias,
-conocer sus actitudes hacia el producto y establecer
-las condiciones de participación voluntaria en la
-validación. &
-Coordinación UAT / PUEI / facilitación docente \\
-\emph{AA-13} & Acordar criterios y responsables de aceptación y validación del producto. & Patrocinador por identificar \\
-\emph{AA-15} & ¿El nuevo producto atenderá exclusivamente ajustes razonables curriculares o incluirá también servicios generales y solicitudes externas de UAT? [RC-P01-01; RC-P08-02] & Patrocinador y responsables institucionales por identificar \\
-\emph{AA-17} &
-Determinar el significado operativo y los datos agregados
-de las encuestas de satisfacción actuales, así como su
-utilidad para establecer líneas base sin revelar datos
-personales [RC-P10-01; VAL-19]. &
-UAT y responsables autorizados de registros \\
+\textbf{Funcionalidades} & Directriz & Priorizar las capacidades que contribuyan a la continuidad, la comunicación pertinente, la retroalimentación de utilidad y la medición agregada. \\ \hline
+\textbf{Calidad} & Restricción & La accesibilidad del producto y la protección de la información personal son límites no negociables. \\ \hline
+\textbf{Calendario} & Grado de libertad & No existe un calendario institucional confirmado; las fechas pueden negociarse y alinearse con los períodos académicos. \\ \hline
+\textbf{Costo} & Restricción & El proyecto se desarrolla en un contexto de recursos públicos limitados; cualquier inversión adicional requiere justificación y autorización. \\ \hline
+\textbf{Personal} & Grado de libertad & La asignación de personal de desarrollo, despliegue y operación puede ajustarse según la disponibilidad institucional. \\ \hline
 \end{longtable}
 }
 
-\subsection{Estado de los Asuntos Abiertos posterior a la sesión de validación con la UAT}\label{estado-de-los-asuntos-abiertos-posterior-a-la-sesiuxf3n-de-validaciuxf3n-con-la-uat}
+\subsection{Consideraciones para el despliegue}\label{sec:despliegue}
 
-% Tabla 6: Estado de los asuntos abiertos posterior a la validación
-{\small
+El despliegue está condicionado a la ratificación institucional del alcance, a la designación de un patrocinador y de los responsables de aprobación, operación y aceptación, y a la definición de los criterios de aceptación. La versión v1.0 es una candidata a línea base: documenta el alcance propuesto, pero no autoriza por sí misma la puesta en operación.
+
+Las condiciones de acceso deben definirse por clase de usuario y por tipo de dato, con el principio de mínima exposición. El personal docente recibe solo la información pertinente para preparar el apoyo; el servicio social mantiene permisos restringidos de inserción y consulta; la persona beneficiaria y el solicitante acceden a su propia información según las reglas que se acuerden. La revisión de categorías, finalidades, base jurídica, resguardo y retención corresponde a la CUTAI y a los responsables institucionales.
+
+La accesibilidad debe evaluarse con personas beneficiarias y con los Product Champions antes de la aceptación, mediante pruebas que incluyan lectores de pantalla, navegación por teclado, contraste y formatos alternativos. Los hallazgos se registran y se corrigen antes de la operación; también se define un plan de capacitación y soporte para el personal de la UAT, el personal docente y las personas solicitantes.
+
+La infraestructura, el almacenamiento, el respaldo y la recuperación deben acordarse con la DGTI y con los responsables tecnológicos. Si se incorporan registros existentes, se requiere una evaluación de calidad, autorización de uso y un procedimiento de incorporación que no revele datos personales innecesarios.
+
+El despliegue se plantea por etapas. La versión inicial comprende AL-01, AL-02, AL-03, AL-04 y AL-05; las versiones posteriores podrán incorporar AL-06, AL-07 y AL-08, sujetas a gobernanza y a una nueva evaluación de riesgos. No se presuponen integraciones automáticas ni sustituciones de las decisiones académicas.
+
+\clearpage
+\appendix
+\section{Matriz consolidada de Asuntos Abiertos}\label{ap:asuntos-abiertos}
+
+La matriz consolida los asuntos pendientes y su avance posterior a la validación con la UAT. El estado ``En progreso'' indica que existe evidencia o una delimitación parcial; ``Abierto'' indica que no se cuenta con avance suficiente para cerrar la decisión.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.03}
 \begin{longtable}{@{}
-  P{(\textwidth - 4\tabcolsep) * \real{0.11}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.27}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.62}}@{}}
-\caption{Estado de los asuntos abiertos posterior a la validación}\label{tab:6}\\
+  H{0.08\textwidth - 2\tabcolsep}
+  P{0.33\textwidth - 2\tabcolsep}
+  P{0.23\textwidth - 2\tabcolsep}
+  H{0.15\textwidth - 2\tabcolsep}
+  P{0.21\textwidth - 2\tabcolsep}@{}}
+\caption{Matriz consolidada de Asuntos Abiertos y avance posterior a la validación con la UAT}\label{tab:asuntos-abiertos}\\
 \toprule
 \rowcolor{AzulClaro}
-\textbf{ID} & \textbf{Nueva evidencia} & \textbf{Qué sigue pendiente} \\
+\textbf{ID} & \textbf{Asunto / decisión pendiente} & \textbf{Evidencia y avance en validación} & \textbf{Estado actual} & \textbf{Destinatario}\newline\textbf{institucional} \\
 \midrule
 \endfirsthead
-\caption[]{Estado de los asuntos abiertos posterior a la validación (continuación)}\\
+\caption[]{Matriz consolidada de Asuntos Abiertos y avance posterior a la validación con la UAT (continuación)}\\
 \toprule
 \rowcolor{AzulClaro}
-\textbf{ID} & \textbf{Nueva evidencia} & \textbf{Qué sigue pendiente} \\
+\textbf{ID} & \textbf{Asunto / decisión pendiente} & \textbf{Evidencia y avance en validación} & \textbf{Estado actual} & \textbf{Destinatario}\newline\textbf{institucional} \\
 \midrule
 \endhead
 \midrule
-\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\multicolumn{5}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
 \endfoot
 \bottomrule
 \endlastfoot
-AA-01 & VAL-05, VAL-07 & Autoridad de aprobación del producto y de su alcance. \\
-AA-02 & VAL-04, VAL-18 & Magnitud y causas de las dificultades de continuidad. \\
-AA-03 & VAL-14, VAL-21 & Registros autorizados para establecer líneas base fiables. \\
-AA-04 &
+\textbf{AA-01} &
+Identificar al patrocinador del proyecto y a la autoridad competente para aprobar alcance, prioridades, cambios, aceptación y responsabilidades sobre los ajustes. &
+VAL-05; VAL-07. Se confirmó la necesidad de delimitar competencias, pero no se designó autoridad. &
+En progreso &
+Autoridades universitarias competentes / patrocinador por identificar. \\ \hline
+\textbf{AA-02} &
+Determinar si existe pérdida de continuidad de los apoyos, con qué frecuencia ocurre y por qué causas. &
+VAL-04; VAL-18. Se identificaron testimonios de discontinuidad; falta medir magnitud y causas. &
+En progreso &
+Representantes de entidades académicas, personal docente y estudiantado. \\ \hline
+\textbf{AA-03} &
+Identificar registros actuales autorizados que permitan medir el seguimiento sin revelar datos personales. &
+VAL-14; VAL-21. Se reconoce la necesidad de fuentes autorizadas; no se han acordado. &
+En progreso &
+UAT / PUEI / responsables de datos. \\ \hline
+\textbf{AA-04} &
+Determinar calendario, presupuesto, personal, infraestructura, condiciones de despliegue, capacitación y soporte. &
 Sin nueva evidencia en la sesión con la UAT. &
-Pendientes calendario, presupuesto, personal,
-infraestructura, condiciones de despliegue,
-capacitación y soporte. \\
-
-AA-05 &
-VAL-07; VAL-16; VAL-20 &
-El equipo ha delimitado cinco elementos de alcance
-(AL-01--AL-05) y ha excluido la cancelación de
-solicitudes. Queda pendiente la confirmación
-institucional del alcance propuesto. \\
-
-AA-06 &
-VAL-02; VAL-09; VAL-23 &
-El equipo ha definido cuatro actores del software:
-solicitante, encargado de la UAT, docente y servicio
-social. Quedan pendientes la confirmación de sus
-responsabilidades y permisos específicos. \\
-AA-07 & VAL-14, VAL-15, VAL-21 & Criterios de elegibilidad, métricas y metas. \\
-AA-08 & VAL-11, VAL-17, VAL-20, VAL-24 & Catálogo de estados, excepciones, criterios de factibilidad y reglas de cierre. \\
-
-AA-09 &
-VAL-07; VAL-18 &
-Las integraciones automáticas quedan excluidas del
-alcance propuesto. Queda pendiente determinar la
-necesidad de acciones automáticas asociadas a eventos
-temporales y la posible reconsideración de las
-integraciones en versiones posteriores. \\
-
-AA-10 &
-VAL-09; VAL-12 &
-Se han identificado consideraciones de privacidad y
-consentimiento. Quedan pendientes las categorías de
-datos, fundamento jurídico y permisos específicos. \\
-
-AA-11 &
-VAL-03; VAL-06; VAL-25 &
-Se reconoce la importancia de la participación de las
-personas beneficiarias. Quedan pendientes su
-representación, actitudes hacia el producto y
-condiciones de validación. \\
-AA-13 & VAL-07 & Quién acepta formalmente los requisitos y el producto. \\
-AA-15 & VAL-16, VAL-17, VAL-22 & Inclusión de servicios externos y modalidades no curriculares. \\
-AA-17 & VAL-14, VAL-19, VAL-21 & Utilización de encuestas e informes para métricas autorizadas. \\
+Abierto &
+Patrocinador por identificar / responsables institucionales y tecnológicos. \\ \hline
+\textbf{AA-05} &
+Confirmar el alcance propuesto (AL-01--AL-08), su incorporación al procedimiento institucional y las funciones que serán autorizadas. &
+VAL-07; VAL-16; VAL-20. Se delimitaron los elementos de alcance y se excluyó la cancelación unilateral; falta la confirmación institucional. &
+En progreso &
+Patrocinador / Coordinación UAT / responsables institucionales. \\ \hline
+\textbf{AA-06} &
+Confirmar la participación de las clases de usuario, sus responsabilidades, permisos, límites de acceso y datos intercambiados, incluidas las restricciones del servicio social. &
+VAL-02; VAL-09; VAL-23. Se definieron clases de usuario; los permisos específicos siguen pendientes. &
+En progreso &
+Patrocinador / responsables del proceso / responsables tecnológicos. \\ \hline
+\textbf{AA-07} &
+Acordar la definición de casos y las bases de cálculo de M-01 a M-04; obtener línea base, período y metas. &
+VAL-14; VAL-15; VAL-21. Se identificaron fuentes potenciales; faltan definiciones, líneas base y metas. &
+En progreso &
+Patrocinador / responsables de registros. \\ \hline
+\textbf{AA-08} &
+Definir el catálogo de estados, excepciones, criterios de factibilidad, validación y cierre de apoyos, incluidos el desistimiento y la no viabilidad técnica. &
+VAL-11; VAL-17; VAL-20; VAL-24. Se acordó excluir la cancelación unilateral; el catálogo de estados sigue pendiente. &
+En progreso &
+Responsables del proceso, UAT y personas beneficiarias. \\ \hline
+\textbf{AA-09} &
+Determinar si existen eventos temporales que requieran acciones automáticas y si se reconsiderarán las integraciones automáticas en versiones posteriores. &
+VAL-07; VAL-18. Las integraciones automáticas quedaron excluidas de v1.0; los eventos temporales no están definidos. &
+En progreso &
+Responsables del proceso y responsables tecnológicos. \\ \hline
+\textbf{AA-10} &
+Definir las categorías de datos personales, finalidades, fundamento jurídico, permisos de acceso, condiciones de privacidad y resguardo. &
+VAL-09; VAL-12. Se identificaron consideraciones de privacidad y consentimiento; faltan categorías, fundamento y permisos. &
+En progreso &
+Responsables institucionales de protección de datos / autoridad del proceso. \\ \hline
+\textbf{AA-11} &
+Concretar la representación de las personas beneficiarias, conocer sus actitudes hacia el producto y establecer las condiciones de participación voluntaria en la validación. &
+VAL-03; VAL-06; VAL-25. Se reconoce la importancia de la participación; faltan representación y condiciones. &
+En progreso &
+Coordinación UAT / PUEI / facilitación docente. \\ \hline
+\textbf{AA-12} &
+Acordar los criterios y responsables de la aceptación y validación del producto. &
+VAL-07. Se identificó la necesidad de una aceptación formal; no se designó responsable. &
+En progreso &
+Patrocinador por identificar. \\ \hline
+\textbf{AA-13} &
+Determinar si el producto atenderá exclusivamente ajustes razonables curriculares o incluirá también servicios generales y solicitudes externas de la UAT. &
+VAL-16; VAL-17; VAL-22. La tipología de solicitudes se incorporó al alcance; la delimitación definitiva sigue abierta. &
+En progreso &
+Patrocinador y responsables institucionales por identificar. \\ \hline
+\textbf{AA-14} &
+Determinar el significado operativo y los datos agregados de las encuestas de satisfacción actuales, así como su utilidad para establecer líneas base sin revelar datos personales. &
+VAL-14; VAL-19; VAL-21. Se reconoció su existencia; falta definir su uso y agregación. &
+En progreso &
+UAT y responsables autorizados de registros. \\ \hline
 \end{longtable}
 }
 
-\subsection{Glosario de términos}\label{tuxe9rminos-normativos}
+\noindent\textit{Nota de lectura.} La matriz no sustituye el registro de evidencias ni el expediente de validación. Cada asunto debe actualizarse con la fecha, la fuente y la decisión correspondiente cuando el destinatario institucional responda. Los asuntos marcados ``Abierto'' no bloquean la formulación del alcance, pero sí condicionan la aprobación del alcance y la puesta en operación.
 
-% Tabla 7: Términos normativos
-{\small
+\clearpage
+\section{Glosario de términos}\label{ap:glosario}
+
+El glosario reúne los términos normativos, institucionales y operativos del dominio del sistema. Cuando un término proviene de una propuesta académica no implementada, se indica expresamente para evitar que se confunda con una obligación institucional.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.03}
 \begin{longtable}{@{}
-  P{(\textwidth - 4\tabcolsep) * \real{0.2}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.48}}
-  P{(\textwidth - 4\tabcolsep) * \real{0.32}}@{}}
-\caption{Glosario de términos y convecines documentales}\label{tab:7}\\
+  H{0.20\textwidth - 2\tabcolsep}
+  P{0.48\textwidth - 2\tabcolsep}
+  P{0.32\textwidth - 2\tabcolsep}@{}}
+\caption{Glosario de términos normativos, institucionales y operativos}\label{tab:glosario}\\
 \toprule
 \rowcolor{AzulClaro}
-\emph{\textbf{Término}} & \textbf{Definición o estado} & \textbf{Fuente}  \\
+\textbf{Término} & \textbf{Definición o estado} & \textbf{Fuente} \\
 \midrule
 \endfirsthead
-\caption[]{Términos normativos (continuación)}\\
+\caption[]{Glosario de términos normativos, institucionales y operativos (continuación)}\\
 \toprule
 \rowcolor{AzulClaro}
-\emph{\textbf{Término}} & \textbf{Definición o estado} & \textbf{Fuente}  \\
+\textbf{Término} & \textbf{Definición o estado} & \textbf{Fuente} \\
 \midrule
 \endhead
 \midrule
@@ -865,87 +812,102 @@ AA-17 & VAL-14, VAL-19, VAL-21 & Utilización de encuestas e informes para métr
 \endfoot
 \bottomrule
 \endlastfoot
-\emph{Ajustes razonables} & Modificaciones y adaptaciones necesarias y adecuadas, sin carga desproporcionada o indebida, en un caso particular. & DOC-31 art. 2 II; DOC-45 nota 1. \\
-\emph{UAT} & Unidad de Accesibilidad Tecnológica; servicios, equipo y asesoría descritos en su guía de uso. & DOC-47, Secciones 1, 6--8; RC-P03-01. \\
-\emph{PUEI} & Programa Universitario de Educación Inclusiva, con coordinaciones y funciones normativas. & DOC-31 arts. 2 IV, 9--18. \\
-\emph{CENDHIU} & Centro para el Desarrollo Humano e Integral de los Universitarios, con funciones expresas dentro del programa. & DOC-31 art. 2 V y arts. 9--11. \\
-\emph{Solicitud de apoyo} & Petición de atención que la UAT recibe por medios electrónicos o presencialmente (término operativo, no solicitud curricular formal automáticamente). & RC-P03-01; PY-04 Sección 3 [interpretación]. \\
-\emph{Validación del apoyo} & Comprobación de la adecuación o utilidad de un material o apoyo considerando a la persona beneficiaria. Puede incorporar retroalimentación y modificaciones posteriores. No equivale a la aprobación institucional de un ajuste curricular. & RC-P03-02; RC-P05-01; [AA-07; AA-08; VAL-03; VAL-06; VAL-10]. \\
-\emph{Seguimiento académico} & Verificación de necesidades y respuestas académicas tras la atención, distinta de seguimiento clínico. & RC-R03-02; PY-04 Sección 3 [interpretación]. \\
-\emph{[TBD]} & Decisión o dato que debe obtenerse del interesado competente. & Convención del corte T1. \\
-\emph{[Supuesto]} &
-Condición que se considera provisionalmente cierta
-en ausencia de evidencia definitiva y que requiere
-confirmación. &
-Convención documental del equipo;
-Wiegers \& Beatty (2013), cap. 5, apartado 1.7. \\
-
-\emph{[Propuesta]} &
-Objetivo, capacidad, requisito o decisión planteada
-por el equipo, pendiente de confirmación o aprobación
-por los interesados correspondientes. &
-Convención documental del equipo. \\
-\emph{CUTAI} & Coordinación Universitaria de Transparencia, Acceso a la Información y Protección de Datos Personales (CUTAI) & \url{https://www.uv.mx/transparencia/} \\
-\emph{CTAIE} & Comisión Técnico-Académica de Ingreso y Escolaridad & DOC-45 \\
-\emph{Solicitante} &
-Persona que presenta una solicitud de apoyo.
-No necesariamente coincide con la persona beneficiaria. &
-RC-P03-01; RC-P08-02; VAL-02. \\
-
-\emph{Persona beneficiaria} &
-Persona a quien está destinado un apoyo y cuyas
-necesidades y retroalimentación permiten valorar
-su utilidad. &
-RC-P03-02; RC-P08-02; VAL-03; VAL-06. \\
-
-\emph{Factibilidad operativa} &
-Valoración de las posibilidades de atención de una
-solicitud considerando su naturaleza, los recursos
-disponibles y las capacidades de la UAT. No equivale
-a la aprobación institucional de un ajuste curricular. &
-RC-P04-01; RC-P04-02; VAL-17; VAL-24.
-Definición operativa del equipo. \\
-
-\emph{Interesado} &
-Persona, grupo u organización que participa en el
-proyecto, puede influir en él o resultar afectado
-por sus resultados. &
-Wiegers \& Beatty (2013), cap. 5, apartado 3.1. \\
-
-\emph{Actor del software} &
-Rol que representa una interacción con el sistema.
-Su identificación no implica autorización irrestricta
-de acceso a la información. &
-Convención de modelado del equipo; AA-06; AA-10. \\
-
-\emph{DGTI} &
+\textbf{Persona con discapacidad} &
+Aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás. &
+\docOne{}, art.~1. \\ \hline
+\textbf{Ajustes razonables} &
+Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar el goce o ejercicio de los derechos humanos y universitarios en condiciones de igualdad. &
+\docOne{}, art.~2; \docThirtyOne{}, art.~2, fracción~II. \\ \hline
+\textbf{Solicitud de Material o Servicio Técnico} &
+Petición de una atención técnica discreta y finita, por ejemplo impresión Braille, modelos 3D, revisión de accesibilidad, adaptación de documentos o asesoría sobre una herramienta. No equivale por sí misma a una solicitud de ajuste razonable curricular. &
+RC-P03-01; RC-P04-01; \docFortySeven{}; definición operativa del equipo. \\ \hline
+\textbf{Solicitud de Ajuste Razonable Curricular} &
+Petición de gestión longitudinal del caso académico de una persona a lo largo de su trayectoria, con actuaciones de distintas instancias y continuidad entre períodos, experiencias educativas y docentes. Su procedencia corresponde a las instancias competentes. &
+\docThirtyOne{}, arts.~2 y 9--18; \docFortySix{}, Secciones 4--5; RC-R03-01; definición operativa del equipo. \\ \hline
+\textbf{Persona beneficiaria} &
+Persona a quien está destinado un apoyo y cuyas necesidades y retroalimentación permiten valorar su utilidad. No necesariamente coincide con quien presenta la solicitud. &
+RC-P03-02; RC-P08-02; VAL-03; VAL-06. \\ \hline
+\textbf{Solicitante} &
+Persona que presenta una solicitud de apoyo. Puede representar a la persona beneficiaria o presentar la solicitud por iniciativa propia; su relación con el caso se delimita en AA-06. &
+RC-P03-01; RC-P08-02; VAL-02. \\ \hline
+\textbf{Validación del apoyo} &
+Comprobación de la adecuación o utilidad de un material o apoyo considerando a la persona beneficiaria. Puede incorporar retroalimentación y modificaciones posteriores. No equivale a la aprobación institucional de un ajuste curricular. &
+RC-P03-02; RC-P05-01; VAL-03; VAL-06; VAL-10; AA-07; AA-08. \\ \hline
+\textbf{Seguimiento académico} &
+Verificación de necesidades y respuestas académicas tras la atención, distinta del seguimiento clínico. &
+RC-R03-02; PY-04, Sección 3 (interpretación). \\ \hline
+\textbf{Factibilidad operativa} &
+Valoración de las posibilidades de atención de una solicitud considerando su naturaleza, los recursos disponibles y las capacidades de la UAT. No equivale a la aprobación institucional de un ajuste curricular. &
+RC-P04-01; RC-P04-02; VAL-17; VAL-24; definición operativa del equipo. \\ \hline
+\textbf{Bitácora electrónica de servicios} &
+Registro cronológico de atenciones, tiempos de respuesta y resultados agregados, con datos anonimizados para la UAT y las coordinaciones PUEI. &
+DOC-47, Secciones 8.1 y 8.2; AL-05; definición operativa del equipo. \\ \hline
+\textbf{Catálogo informativo de servicios} &
+Directorio de servicios técnicos disponibles y guías básicas de accesibilidad, de consulta abierta para estudiantes y docentes. &
+DOC-47, Secciones 1 y 6--8; AL-07; definición operativa del equipo. \\ \hline
+\textbf{Alertas preventivas de continuidad} &
+Recordatorios internos al inicio de cada período escolar para revisar casos activos que requieren continuidad académica. &
+AL-08; AA-02; AA-08; definición operativa del equipo. \\ \hline
+\textbf{Ciclo de vida de la solicitud} &
+Secuencia de estados que documenta el registro, la valoración, la atención, la entrega, la validación, el cierre o los estados terminales alternativos. &
+Sección~\ref{sec:concepto-operacion}; AA-08. \\ \hline
+\textbf{No viable operativamente} &
+Estado terminal alternativo que documenta una imposibilidad técnica u operativa fundamentada por la UAT. No equivale a cancelación unilateral. &
+VAL-20; AA-08. \\ \hline
+\textbf{Desistida por solicitante} &
+Estado terminal alternativo que documenta la decisión de la persona solicitante de no continuar con el trámite. &
+VAL-20; AA-08. \\ \hline
+\textbf{UAT} &
+Unidad de Accesibilidad Tecnológica; servicios, equipo y asesoría descritos en su guía de uso. &
+\docFortySeven{}, Secciones 1 y 6--8; RC-P03-01. \\ \hline
+\textbf{PUEI} &
+Programa Universitario de Educación Inclusiva, con coordinaciones y funciones normativas. &
+\docThirtyOne{}, arts.~2, fracción~IV, y 9--18. \\ \hline
+\textbf{CENDHIU} &
+Centro para el Desarrollo Humano e Integral de los Universitarios; tiene funciones expresas dentro del programa de inclusión. &
+\docThirtyOne{}, art.~2, fracción~V, y arts.~9--11. \\ \hline
+\textbf{CUTAI} &
+Coordinación Universitaria de Transparencia, Acceso a la Información y Protección de Datos Personales; su participación en la revisión de privacidad del proyecto se confirma en AA-10. &
+\href{https://www.uv.mx/transparencia/}{uv.mx/transparencia}; \docEleven{}; AA-10. \\ \hline
+\textbf{CTAIE} &
+Comisión Técnico-Académica de Ingreso y Escolaridad; sus acuerdos regulan casos específicos de escolaridad y permanencia. &
+\docFortyFive{}. \\ \hline
+\textbf{DGTI} &
 Dirección General de Tecnologías de la Información. &
-DOC-46 apartado 4.2.5; VAL-25. \\
-
-\emph{DGAE} &
+\docFortySix{}, apartado~4.2.5; VAL-25. \\ \hline
+\textbf{DGAE} &
 Dirección General de Administración Escolar. &
-DOC-45. \\
+\docFortyFive{}. \\ \hline
+\textbf{DUA} &
+Diseño Universal para el Aprendizaje: enfoque de flexibilidad curricular y accesibilidad universal. Es una referencia conceptual de la tesina de 2023, no una norma ni una obligación del producto. &
+\docFiftyOne{}, pp.~30--31; P15. \\ \hline
+\textbf{PIAR} &
+Plan Individual de Ajustes Razonables: instrumento de planeación individual descrito en la tesina de 2023. Se cita como referencia conceptual de una propuesta académica no implementada; no se adopta como formato obligatorio. &
+\docFiftyOne{}, pp.~30--31; P15. \\ \hline
+\textbf{DIAC} &
+Documento Individual de Adaptación Curricular: instrumento de registro descrito en la tesina de 2023. Se cita como referencia conceptual; no se adoptan sus formatos obligatorios de identificación o diagnóstico del Anexo~5, porque contradicen la política de privacidad y el criterio de no exigir documentación clínica para iniciar una solicitud. &
+\docFiftyOne{}, pp.~30--31 y p.~203; P15; SUP-02. \\ \hline
 \end{longtable}
 }
 
 \clearpage
-\subsection{Índice de fuentes}\label{uxedndice-de-fuentes}
+\section{Índice de fuentes}\label{ap:fuentes}
 
-% Tabla 8: Índice de fuentes
-{\small
-\begin{longtable}{@{}
-  P{(\textwidth - 2\tabcolsep) * \real{0.17}}
-  P{(\textwidth - 2\tabcolsep) * \real{0.83}}@{}}
-\caption{Índice de fuentes}\label{tab:8}\\
+Las claves identifican las fuentes y documentos normativos del expediente. Los documentos se citan por su contenido vigente al momento de la entrega; las páginas y secciones indicadas son las consultadas.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}P{0.16\textwidth - 1\tabcolsep}P{0.84\textwidth - 1\tabcolsep}@{}}
+\caption{Índice de fuentes y su uso}\label{tab:fuentes}\\
 \toprule
 \rowcolor{AzulClaro}
-\emph{\textbf{Clave}} & \textbf{Identificación y uso}  \\
+\textbf{Clave} & \textbf{Identificación y uso} \\
 \midrule
 \endfirsthead
-\caption[]{Índice de fuentes (continuación)}\\
+\caption[]{Índice de fuentes y su uso (continuación)}\\
 \toprule
 \rowcolor{AzulClaro}
-\emph{\textbf{Clave}} & \textbf{Identificación y uso}  \\
+\textbf{Clave} & \textbf{Identificación y uso} \\
 \midrule
 \endhead
 \midrule
@@ -953,19 +915,71 @@ DOC-45. \\
 \endfoot
 \bottomrule
 \endlastfoot
-\emph{RC-\ldots{}} & RS\_RegistroComun\_UAT\_2026-10-21\_plantilla.docx; versión v1, pendiente de validación. Los RC conservan el ID del registro. \\
-\emph{PY-04} & PY-04\_Equipo12 (1).pdf, causa raíz, interesados, glosario; es trabajo de análisis, NO evidencia primaria. \\
-\emph{DOC-11} & Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, archivo del expediente. \\
-\emph{DOC-31} & Reglamento UV para la Inclusión de Personas con Discapacidad, arts. 2 y 9--18. \\
-\emph{DOC-45} & Acuerdos CTAIE sobre escolaridad y permanencia, 04/12/2023; procedimiento específico. \\
-\emph{DOC-46} & Protocolo para Garantizar y Promover el Ingreso, Permanencia y Egreso del Alumnado con Discapacidad, 2024, Secciones 4--5 y VI. \\
-\emph{DOC-47} & Guía de uso de las Unidades de Accesibilidad Tecnológica, 2024,Secciones 6--8. \\
-\emph{SIS-01} & \url{https://www.uv.mx/uat/}; descripción institucional, no evidencia de decisiones del proyecto. \\
-\emph{SIS-02} & \url{https://www.uv.mx/inclusion/lenguaje-incluyente/}; guía institucional de lenguaje respetuoso, no evidencia de requisitos funcionales. \\
-\emph{MARCO} & Wiegers \& Beatty (2013), cap. 5 (visión y alcance); Wiegers \& Hokanson (2023), prácticas 2, 3 y 5 (referencia metodológica del curso). \\
-\emph{E2-01 a E2-25} & Fragmentos identificados de la segunda entrevista a integrantes de la UAT \\
-\emph{VAL-01 a VAL-25} & Observaciones de interesados registradas para PY-09 y relacionadas con elementos candidatos del DRN, DRU y DRS. \\
+\texttt{RC-\ldots{}} & RS\_RegistroComun\_UAT\_2026-10-21\_plantilla.docx; versión v1, pendiente de validación. Los RC conservan el ID del registro. \\ \hline
+\texttt{E-01--E-19} & PY-01 Equipo 12, R8 y cierre, 22/10/2026. Se emplean E-03, E-10, E-13, E-14, E-18 y E-19 cuando procede. \\ \hline
+\texttt{E2-01--E2-25} & Fragmentos identificados de la segunda entrevista a integrantes de la UAT, 2026. \\ \hline
+\texttt{VAL-01--VAL-25} & Observaciones de interesados registradas para PY-09, relacionadas con los elementos candidatos del alcance; incluyen la sesión de validación con la UAT. \\ \hline
+\texttt{PY-03} & Borrador de visión del Equipo 12, 25/10/2026. \\ \hline
+\texttt{PY-04} & PY-04\_Equipo12 (1).pdf; análisis de causa raíz, interesados y glosario. Es trabajo de análisis, no evidencia primaria. \\ \hline
+\texttt{PY-09} & Registro de observaciones de la sesión de validación con la UAT; soporte de los códigos VAL. \\ \hline
+\texttt{P15} & Tesina de Cruz Gómez y Diez Domínguez (2023), identificada como DOC-51; propuesta académica no implementada institucionalmente. Se usa como referencia conceptual y de contraste. \\ \hline
+\docOne{} & Convención sobre los Derechos de las Personas con Discapacidad (ONU, 2006), arts.~1--2. El archivo del expediente se identifica como DOC-01; no debe confundirse con la Ley General para la Inclusión de las Personas con Discapacidad, que es un instrumento distinto. \\ \hline
+\docEleven{} & Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, DOF 20/03/2025, reforma 14/11/2025. Su aplicación al proyecto se revisa en AA-10. \\ \hline
+\docThirtyOne{} & Reglamento de la Universidad Veracruzana para la Inclusión de Personas con Discapacidad, arts.~2 y 9--18. \\ \hline
+\docThirtyTwo{} & Reglamento Interno de la Facultad de Estadística e Informática, CUG 28/05/2021. \\ \hline
+\docThirtyThree{} & Estatuto General de la Universidad Veracruzana, reforma 15/12/2025, compendio 2026. \\ \hline
+\docThirtyFour{} & Estatuto de los Alumnos de la Universidad Veracruzana, 2008, compendio 2025. \\ \hline
+\docThirtySix{} & Reglamento del Sistema Institucional de Tutorías, compendio 2025. \\ \hline
+\docFortyFive{} & Acuerdos CTAIE sobre escolaridad y permanencia, 04/12/2023; procedimiento específico para casos excepcionales. \\ \hline
+\docFortySix{} & Protocolo para Garantizar y Promover el Ingreso, Permanencia y Egreso del Alumnado con Discapacidad, 2024, Secciones 4--5 y Anexo 6. \\ \hline
+\docFortySeven{} & Guía de uso de las Unidades de Accesibilidad Tecnológica, 2024, Secciones 1, 6--8. \\ \hline
+\docFortyEight{} & Lineamientos para la inclusión de estudiantes con discapacidad, 2019. \\ \hline
+\docFiftyOne{} & Tesina de la FEI sobre ajustes razonables curriculares (2023), fragmentos. Nota de alcance: propuesta académica no implementada; no es norma ni evidencia de los interesados. Se usa para vocabulario y contraste, pp.~30--31 (DUA, PIAR y DIAC) y p.~203 (Anexo 5), cuyos requisitos de certificación se descartan por privacidad. \\ \hline
+\texttt{SIS-01} & \url{https://www.uv.mx/uat/}; descripción institucional, no evidencia de decisiones del proyecto. \\ \hline
+\texttt{SIS-02} & \url{https://www.uv.mx/inclusion/lenguaje-incluyente/}; guía institucional de lenguaje respetuoso, no evidencia de requisitos funcionales. \\ \hline
+\texttt{SIS-03} & Portal CENDHIU, Servicio para estudiantes con discapacidad: \url{https://www.uv.mx/cendhiu/servicios/servicio-para-estudiantes-con-discapacidad/}; consultado el 09/11/2026. \\ \hline
+\texttt{SIS-04} & Plan de Apoyos a Población Estudiantil en Condiciones de Vulnerabilidad 2023--2025: \url{https://www.uv.mx/estudiantes/convocatoria-apoyos/}; consultado el 09/11/2026. Sus convocatorias visibles son de 2025 o anteriores. \\ \hline
+\texttt{MARCO} & Wiegers \& Beatty (2013), cap.~5 (visión y alcance); Wiegers \& Hokanson (2023), prácticas 2, 3 y 5 (referencia metodológica del curso). \\ \hline
 \end{longtable}
 }
+
+\clearpage
+\section{Matriz de Trazabilidad}\label{ap:trazabilidad}
+
+La matriz vincula cada objetivo de negocio con su métrica, los elementos de alcance que lo apoyan, los riesgos asociados y la evidencia principal. La trazabilidad detallada por asunto abierto se conserva en el Apéndice A.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}
+  P{0.11\textwidth - 2\tabcolsep}
+  P{0.10\textwidth - 2\tabcolsep}
+  P{0.22\textwidth - 2\tabcolsep}
+  P{0.14\textwidth - 2\tabcolsep}
+  P{0.43\textwidth - 2\tabcolsep}@{}}
+\caption{Matriz de trazabilidad entre objetivos, métricas, alcance, riesgos y evidencia}\label{tab:trazabilidad}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{\mbox{Objetivo}} & \textbf{\mbox{Métrica}} & \textbf{Elementos de alcance} & \textbf{Riesgos} & \textbf{Evidencia principal} \\
+\midrule
+\endfirsthead
+\caption[]{Matriz de trazabilidad entre objetivos, métricas, alcance, riesgos y evidencia (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{\mbox{Objetivo}} & \textbf{\mbox{Métrica}} & \textbf{Elementos de alcance} & \textbf{Riesgos} & \textbf{Evidencia principal} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{OB-01} & M-01 & AL-01; AL-02; AL-05; AL-06; AL-08 & RG-01; RG-03 & RC-R03-01; RC-R03-02; RC-R01-01; VAL-04; VAL-18; DOC-31; DOC-46. \\ \hline
+\textbf{OB-02} & M-02 & AL-01; AL-03; AL-05; AL-07 & RG-01; RG-02 & RC-P05-02; RC-P09-01; VAL-04; VAL-09; VAL-12; VAL-15; DOC-11. \\ \hline
+\textbf{OB-03} & M-03 & AL-01; AL-04; AL-05 & RG-03 & RC-P03-02; RC-R01-01; VAL-03; VAL-06; VAL-10; VAL-11. \\ \hline
+\textbf{OB-04} & M-04 & AL-01; AL-05; AL-07 & RG-01; RG-02 & RC-P03-01; RC-P04-01; RC-P04-02; E2-02; VAL-02; VAL-08; VAL-17; VAL-23; VAL-24. \\ \hline
+\end{longtable}
+}
+
+\noindent\textit{Nota de cobertura.} Los ocho elementos de alcance aparecen al menos una vez en la matriz: AL-01, AL-02, AL-05, AL-06 y AL-08 en OB-01; AL-01, AL-03, AL-05 y AL-07 en OB-02; AL-01, AL-04 y AL-05 en OB-03; AL-01, AL-05 y AL-07 en OB-04.
 
 \end{document}

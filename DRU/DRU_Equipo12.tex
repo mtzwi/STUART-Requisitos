@@ -1,0 +1,2028 @@
+% DRU Equipo 12 - Version v1.0
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{geometry}
+\geometry{top=2.35cm,bottom=2.35cm,left=1.9cm,right=1.9cm,headheight=15pt,headsep=12pt,footskip=24pt}
+\usepackage[table]{xcolor}
+\definecolor{AzulDRN}{HTML}{214F7C}
+\definecolor{AzulClaro}{HTML}{E8EFF6}
+\definecolor{GrisTexto}{HTML}{525B65}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{needspace}
+\usepackage{array,booktabs,longtable,calc}
+\usepackage{ragged2e}
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{xurl}
+\hypersetup{colorlinks=true,linkcolor=AzulDRN,urlcolor=AzulDRN,
+ pdftitle={Documento de Requisitos de Usuario - Equipo 12 - Version v1.0},
+ pdfauthor={Wilma Martinez Ramirez; Santiago Navarro Pulido; Mitul Rebolledo Gallardo}}
+\urlstyle{same}
+
+\newcommand{\docOne}{\href{run:../Documentos/DOC-01_ONU_convencion-derechos-personas-con-discapacidad_2006.pdf}{DOC-01}}
+\newcommand{\docEleven}{\href{run:../Documentos/DOC-11_MX_lgpdppso_dof-2025-03-20_reforma-2025-11-14.pdf}{DOC-11}}
+\newcommand{\docThirtyOne}{\href{run:../Documentos/DOC-31_UV_reglamento-inclusion-personas-con-discapacidad_cug-2021-05-28_compendio-2025.pdf}{DOC-31}}
+\newcommand{\docThirtyTwo}{\href{run:../Documentos/DOC-32_UV-FEI_reglamento-interno_cug-2021-05-28.pdf}{DOC-32}}
+\newcommand{\docThirtyThree}{\href{run:../Documentos/DOC-33_UV_estatuto-general_reforma-2025-12-15_compendio-2026.pdf}{DOC-33}}
+\newcommand{\docThirtyFour}{\href{run:../Documentos/DOC-34_UV_estatuto-de-los-alumnos-2008_compendio-2025-09-19.pdf}{DOC-34}}
+\newcommand{\docThirtySix}{\href{run:../Documentos/DOC-36_UV_reglamento-sistema-institucional-de-tutorias_compendio-2025-11-20.pdf}{DOC-36}}
+\newcommand{\docFortyFive}{\href{run:../Documentos/DOC-45_UV-CTAIE_acuerdos-escolaridad-permanencia-discapacidad_2023-12-04.pdf}{DOC-45}}
+\newcommand{\docFortySix}{\href{run:../Documentos/DOC-46_UV_protocolo-alumnado-con-discapacidad_2024-07.pdf}{DOC-46}}
+\newcommand{\docFortySeven}{\href{run:../Documentos/DOC-47_UV_guia-uso-unidades-accesibilidad-tecnologica_2024-03.pdf}{DOC-47}}
+\newcommand{\docFortyEight}{\href{run:../Documentos/DOC-48_UV_lineamientos-inclusion-estudiantes-discapacidad_2019.pdf}{DOC-48}}
+\newcommand{\docFiftyOne}{\href{run:../Documentos/DOC-51_UV-FEI_tesina-ajustes-razonables-fragmentos_2023-06.pdf}{DOC-51}}
+
+\newcommand{\versiondoc}{v1.0}
+\newcommand{\estadoversion}{Candidata a línea base (Entrega final académica; sujeta a ratificación por patrocinador institucional)}
+\newcommand{\estadoversionportada}{Candidata a línea base (Entrega final académica; sujeta a ratificación\\por patrocinador institucional)}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.0}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{2}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash\hspace{0pt}}p{#1}}
+\newcolumntype{H}[1]{>{\RaggedRight\arraybackslash\hspace{0pt}\hyphenpenalty=10000\exhyphenpenalty=10000}p{#1}}
+\setlength{\tabcolsep}{5pt}
+\setlength{\arrayrulewidth}{0.3pt}
+\renewcommand{\arraystretch}{1.16}
+\setlength{\LTpre}{5pt}
+\setlength{\LTpost}{8pt}
+\setlength{\LTcapwidth}{\textwidth}
+\captionsetup{font=small,labelfont=bf,justification=centering,skip=7pt}
+\addto\captionsspanish{\renewcommand{\tablename}{Tabla}\renewcommand{\contentsname}{Índice}}
+
+\titleformat{\section}{\Large\bfseries\color{AzulDRN}}{\thesection}{0.8em}{}[\vspace{2pt}\titlerule]
+\titleformat{\subsection}{\large\bfseries\color{AzulDRN}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{AzulDRN}}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{12pt}{9pt}
+\titlespacing*{\subsection}{0pt}{12pt}{5pt}
+\titlespacing*{\subsubsection}{0pt}{9pt}{4pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{GrisTexto}DRU --- Ajustes Razonables Curriculares}
+\fancyhead[R]{\footnotesize\color{GrisTexto}Equipo 12 \textbar{} Versión v1.0}
+\fancyfoot[L]{\footnotesize\color{GrisTexto}Versión v1.0 --- Candidata a línea base}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\raggedright
+{\small\bfseries\color{AzulDRN} UNIVERSIDAD VERACRUZANA\par}
+{\small Facultad de Estadística e Informática\par}
+\vspace{0.45cm}
+{\color{AzulDRN}\rule{\textwidth}{1.1pt}}\par
+\vspace{1.75cm}
+{\Large\bfseries\color{AzulDRN} EQUIPO 12 \enspace | \enspace DRU\par}
+\vspace{0.55cm}
+{\fontsize{31}{35}\selectfont\bfseries Documento de\\Requisitos de Usuario\par}
+\vspace{0.45cm}
+{\color{AzulDRN}\rule{3.2cm}{2.2pt}}\par
+\vspace{0.6cm}
+{\Large Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares\par}
+\vspace{0.3cm}
+{\large\color{GrisTexto} Especificación de Usuarios, Necesidades, Casos de Uso y Reglas del Dominio\par}
+\vspace{0.65cm}
+{\setlength{\fboxsep}{8pt}\colorbox{AzulClaro}{\parbox{0.86\textwidth}{\centering
+  {\bfseries\color{AzulDRN} Versión v1.0}\\[3pt]
+  {\small \estadoversionportada}\par}}\par}
+\vfill
+{\small\bfseries\color{AzulDRN} INTEGRANTES DEL EQUIPO\par}
+\vspace{0.2cm}
+{\large Wilma Martínez Ramírez\par
+Santiago Navarro Pulido\par
+Mitul Rebolledo Gallardo\par}
+\vspace{0.55cm}
+{\color{AzulDRN}\rule{\textwidth}{0.5pt}}\par
+\vspace{0.2cm}
+{\small\textbf{Fecha de emisión:} 11 de diciembre de 2026\par}
+\end{titlepage}
+
+\pagenumbering{arabic}
+\hypersetup{pageanchor=true}
+\section*{Control de cambios}
+\addcontentsline{toc}{section}{Control de cambios}
+
+{\small
+\begin{longtable}{@{}
+  H{0.20\textwidth - 1.5\tabcolsep}
+  P{0.13\textwidth - 1.5\tabcolsep}
+  P{0.54\textwidth - 1.5\tabcolsep}
+  P{0.13\textwidth - 1.5\tabcolsep}@{}}
+\caption{Control de cambios}\label{tab:control-cambios}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Responsable} & \textbf{Fecha} & \textbf{Motivo del cambio} & \textbf{Versión} \\
+\midrule
+\endfirsthead
+\caption[]{Control de cambios (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Responsable} & \textbf{Fecha} & \textbf{Motivo del cambio} & \textbf{Versión} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Mitul Rebolledo Gallardo & 02/11/2026 & PY-05, borrador inicial de casos de uso, eventos y preocupaciones de calidad. & v0.4 \\ \hline
+Santiago Navarro Pulido & 05/11/2026 & PY-06, integración de roles, necesidades de usuario (NU), requisitos candidatos (RU) e inventario de información. & v0.5 \\ \hline
+Wilma Martínez Ramírez & 09/11/2026 & Aplicación de retroalimentación académica correspondiente a PY-06. & v0.6 \\ \hline
+Mitul Rebolledo Gallardo & 12/11/2026 & Corrección de formato e incorporación de casos de uso detallados (CU-03 a CU-10). & v0.7 \\ \hline
+Santiago Navarro Pulido & 15/11/2026 & Integración del glosario de dominio y refinamiento de flujos alternativos. & v0.8 \\ \hline
+Wilma Martínez Ramírez & 22/11/2026 & Validación con la UAT (VAL-01--VAL-25), retiro de cancelación (CU-10/EV-11) y revisión de trazabilidad. & v0.9 \\ \hline
+Wilma Martínez Ramírez & 11/12/2026 & Alineación integral con DRN v1.0 (OB-01--OB-04, M-01--M-04, AL-01--AL-08, AA-01--AA-14), corrección de trazabilidad RU-03/RU-08, unificación editorial y consolidación como candidata a línea base. & v1.0 \\ \hline
+\end{longtable}
+}
+
+\vspace{4pt}
+{\small\textbf{Estado formal de la versión:} \versiondoc{} --- \estadoversion.\par}
+\par\vspace{6pt}
+{\small\itshape La numeración v0.4--v0.9 documenta la evolución académica del entregable. La versión v1.0 unifica la versión del documento (resolviendo la discrepancia previa entre portada v0.9 y referencias internas v0.10), alinea toda la trazabilidad con el DRN v1.0 y no sustituye la ratificación institucional descrita en el asunto abierto AA-01.\par}
+
+\clearpage
+\tableofcontents
+\clearpage
+
+\section*{Nota de lectura y convenciones}
+\addcontentsline{toc}{section}{Nota de lectura y convenciones}
+
+Este Documento de Requisitos de Usuario (DRU) especifica las necesidades de las personas interesadas, los actores candidatos, los casos de uso, los escenarios, los eventos del dominio, las reglas de negocio y las preocupaciones de calidad del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}, siguiendo las prácticas de ingeniería de requisitos centradas en el uso (Wiegers y Beatty, 2013; Wiegers y Hokanson, 2023). El documento se mantiene en el nivel de requisitos de usuario: describe qué necesitan lograr las personas con el sistema y sus condiciones observables, sin imponer arquitectura interna, diseño de base de datos ni tecnología de implementación.
+
+\subsection*{Criterio de elaboración y alcance de la versión}
+
+Este DRU identifica necesidades, participantes, información, interacciones y condiciones de calidad desde la evidencia disponible en las entrevistas, el registro común y el marco normativo universitario. No sustituye la Especificación de Requisitos de Software (DRS) ni acredita aprobación institucional de la Unidad de Accesibilidad Tecnológica (UAT) ni de las autoridades académicas.
+
+Las entrevistas describen los servicios técnicos actuales de la UAT y las dificultades de coordinación institucional. Se evita confundir esos servicios operativos con el procedimiento formal de ajustes razonables curriculares regulado por la normativa universitaria. La visión, los cuatro objetivos de negocio (\textbf{OB-01} a \textbf{OB-04}), las métricas (\textbf{M-01} a \textbf{M-04}) y los ocho elementos de alcance (\textbf{AL-01} a \textbf{AL-08}, con \textbf{AL-01} a \textbf{AL-05} en la versión inicial MVP y \textbf{AL-06} a \textbf{AL-08} diferidos a versiones posteriores v2.0+) constituyen planteamientos del Equipo 12 sujetos a ratificación institucional.
+
+\subsection*{Etiquetas de estado e identificadores}
+
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\caption{Convenciones de marcado e identificadores empleados en el DRU}\label{tab:convenciones-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Marca / Prefijo} & \textbf{Significado en este documento} \\
+\midrule
+\endfirsthead
+\caption[]{Convenciones de marcado e identificadores empleados en el DRU (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Marca / Prefijo} & \textbf{Significado en este documento} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{[Propuesta]} & Planteamiento del Equipo 12 pendiente de ratificación institucional. \\ \hline
+\textbf{[Supuesto]} & Hipótesis de solución, rol, interacción o comportamiento asumida mientras se confirma. \\ \hline
+\textbf{[TBD]} & Dato, criterio, catálogo o umbral pendiente de definir por la instancia competente. \\ \hline
+\texttt{OB-01--OB-04} / \texttt{M-01--M-04} & Objetivos de negocio y métricas de éxito definidos en el DRN v1.0. \\ \hline
+\texttt{AL-01--AL-08} & Elementos de alcance del DRN v1.0 (\texttt{AL-01--AL-05} en v1.0 MVP; \texttt{AL-06--AL-08} en v2.0+). \\ \hline
+\texttt{AC-01--AC-02} & Actores candidatos con interacción directa propuesta en el sistema en v1.0. \\ \hline
+\texttt{NU-01--NU-07} & Necesidades de usuario identificadas a partir de la evidencia o derivadas de objetivos. \\ \hline
+\texttt{RU-01--RU-12} & Requisitos de usuario candidatos formulados en términos de resultados observables. \\ \hline
+\texttt{CU-N01--CU-N02} & Casos de uso del negocio que describen prácticas actuales documentadas. \\ \hline
+\texttt{CU-01--CU-09}, \texttt{CU-11--CU-12} & Once casos de uso del sistema activos (\texttt{CU-10} se conserva únicamente como referencia histórica). \\ \hline
+\texttt{ES-01--ES-02} & Escenarios de interacción candidatos para validación de consulta y seguimiento. \\ \hline
+\texttt{EV-01--EV-10}, \texttt{EV-12--EV-13} & Eventos externos del dominio y respuestas esperadas (\texttt{EV-11} es referencia histórica). \\ \hline
+\texttt{RN-01--RN-05} & Reglas de negocio y restricciones normativas que gobiernan el dominio. \\ \hline
+\texttt{QC-01--QC-04} & Preocupaciones de calidad observables y medidas propuestas. \\ \hline
+\texttt{AA-01--AA-14} & Asuntos abiertos consolidados en el Apéndice A del DRN v1.0. \\ \hline
+\texttt{RS-NN-MM} & Requisito funcional de software derivado de \texttt{CU-NN} en el DRS v1.0. \\ \hline
+\texttt{RC-...} / \texttt{E-...} / \texttt{E2-...} / \texttt{VAL-...} & Registros comunes de entrevista, evidencias primarias y observaciones de validación con la UAT. \\ \hline
+\texttt{DOC-...} & Instrumentos normativos e institucionales del expediente de referencia. \\ \hline
+\end{longtable}
+}
+
+\subsection*{Asignación de autoría y revisión por pares}
+
+Para asegurar la calidad interna del artefacto mediante revisión cruzada entre integrantes del equipo (Wiegers y Hokanson, 2023, Práctica 18), cada bloque de análisis contó con un autor responsable y un revisor distinto antes de su consolidación en v1.0.
+
+{\small
+\begin{longtable}{@{}
+  P{0.34\textwidth - 1.5\tabcolsep}
+  P{0.20\textwidth - 1.5\tabcolsep}
+  P{0.20\textwidth - 1.5\tabcolsep}
+  P{0.26\textwidth - 1.5\tabcolsep}@{}}
+\caption{Responsabilidades de elaboración y revisión interna del DRU}\label{tab:responsabilidades-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Actividad / Componente} & \textbf{Responsable} & \textbf{Revisor distinto} & \textbf{Estado en v1.0} \\
+\midrule
+\endfirsthead
+\caption[]{Responsabilidades de elaboración y revisión interna del DRU (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Actividad / Componente} & \textbf{Responsable} & \textbf{Revisor distinto} & \textbf{Estado en v1.0} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+T1.4 Especificación de casos de uso (\texttt{CU-01--CU-09}) & Mitul Rebolledo & Santiago Navarro & Revisado y alineado con DRN v1.0. \\ \hline
+T1.5 Eventos, escenarios y flujo de estados & Santiago Navarro & Wilma Martínez & Revisado; alineado con Tabla 3 del DRN v1.0. \\ \hline
+T1.6 Preocupaciones y preguntas de calidad & Wilma Martínez & Mitul Rebolledo & Revisado; trazado a \texttt{RQ-01--RQ-04}. \\ \hline
+T2.1 Información del dominio y glosario & Mitul Rebolledo & Santiago Navarro & Conciliado con Apéndice B del DRN v1.0. \\ \hline
+T2.2 Modelos conceptuales y distinciones & Santiago Navarro & Wilma Martínez & Revisado; delimitación operativa y normativa. \\ \hline
+T2.3 Fronteras, privacidad e integración & Wilma Martínez & Mitul Rebolledo & Revisado; alineado con \texttt{RG-02} y \texttt{SUP-02}. \\ \hline
+T2.4 Consolidación de trazabilidad y versión v1.0 & Wilma Martínez & Santiago Navarro & Corregidas discrepancias \texttt{RU-03}/\texttt{RU-08} y \texttt{AA}. \\ \hline
+\end{longtable}
+}
+
+\clearpage
+
+\section{Usuarios, roles y clases de usuario}\label{sec:usuarios-roles}
+
+De acuerdo con el DRN v1.0 (Sección 1.5), el producto está orientado a las personas y áreas que la autoridad universitaria determine como participantes del procedimiento de ajustes razonables curriculares y de los servicios técnicos de accesibilidad. El estudiantado con discapacidad es la población beneficiaria central; sin embargo, la evidencia empírica confirma que quien presenta una solicitud no siempre coincide con la persona beneficiaria y que no todas las instancias institucionales operarán directamente la aplicación en su versión inicial (\texttt{RC-P03-01}; \texttt{RC-P03-02}; \texttt{RC-R03-01}; \texttt{AA-06}). Por ello, se distingue rigurosamente entre \textbf{interesado del negocio}, \textbf{clase de usuario candidata (actor del sistema)} y \textbf{persona beneficiaria}.
+
+\subsection{Interesados del negocio y Product Champions}\label{sec:interesados}
+
+La Tabla~\ref{tab:interesados-dru} sintetiza los grupos de interesados identificados en el dominio institucional, su participación documentada, su interacción prevista con el software y la propuesta de \textit{Product Champions} (Wiegers y Beatty, 2013, cap.~6) para representar cada perspectiva clave durante la validación y aceptación, cuya designación formal depende de \texttt{AA-01} y \texttt{AA-11}.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.20\textwidth - 1.5\tabcolsep}
+  P{0.44\textwidth - 1.5\tabcolsep}
+  P{0.36\textwidth - 1.5\tabcolsep}@{}}
+\caption{Interesados del negocio, participación documentada e interacción con el software}\label{tab:interesados-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Rol / Interesado} & \textbf{Necesidad o actividad documentada} & \textbf{Interacción con el software y rol en validación} \\
+\midrule
+\endfirsthead
+\caption[]{Interesados del negocio, participación documentada e interacción con el software (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Rol / Interesado} & \textbf{Necesidad o actividad documentada} & \textbf{Interacción con el software y rol en validación} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Estudiantado con discapacidad / Persona beneficiaria} &
+Expresa sus necesidades académicas o técnicas, participa en la validación de materiales o apoyos y comunica si responden a sus necesidades (\texttt{RC-P03-02}; \texttt{E2-03}; \texttt{VAL-03}; \texttt{E2-06}; \texttt{VAL-06}). No necesariamente coincide con quien inicia la solicitud (\texttt{RC-P03-01}). &
+Clase de usuario principal cuando actúa como solicitante/beneficiaria. Acceso directo y mecanismos de retroalimentación pendientes de confirmar (\texttt{AA-06}). Propuesto como \textbf{Product Champion de experiencia} \textbf{[Propuesta]}. \\ \hline
+\textbf{Persona solicitante} &
+Presenta la petición de apoyo mediante los canales disponibles, aporta los datos mínimos sin barreras documentales (\texttt{SUP-02}) y puede actuar por iniciativa propia o en representación de la persona beneficiaria (\texttt{RC-P03-01}; \texttt{VAL-02}; \texttt{VAL-23}). &
+Clase de usuario candidata (\texttt{AC-01}). Acceso directo para registrar y consultar solicitudes conforme a reglas de identidad y representación (\texttt{AA-05}; \texttt{AA-06}). \\ \hline
+\textbf{Personal docente} &
+Identifica necesidades en el aula, solicita adaptación de materiales, colabora en la preparación de actividades académicas y requiere comunicación oportuna y pertinente con minimización de datos (\texttt{RC-P01-02}; \texttt{E-14}; \texttt{VAL-02}; \texttt{VAL-10}; \texttt{VAL-15}; \texttt{VAL-24}). &
+Clase de usuario en el dominio. Su acceso directo o recepción de notificaciones pertinentes se delimita en \texttt{AA-06} y \texttt{AA-10}. Propuesto como \textbf{Product Champion académico} \textbf{[Propuesta]}. \\ \hline
+\textbf{Personal de la UAT (Coordinación, Administración y Servicio Social)} &
+Recibe solicitudes, evalúa su factibilidad operativa, elabora o adapta materiales técnicos, da seguimiento operativo y comunica resultados (\texttt{RC-P03-01}; \texttt{RC-P04-01}; \docFortySeven{}). El servicio social apoya en actividades delegadas con permisos restringidos. &
+Clase de usuario operativa (\texttt{AC-02}). No posee autoridad para aprobar ajustes curriculares (\texttt{RN-01}; \texttt{AA-01}; \texttt{AA-05}; \texttt{AA-06}). Coordinación propuesta como \textbf{Product Champion operativo} \textbf{[Propuesta]}. \\ \hline
+\textbf{CENDHIU y coordinaciones PUEI} &
+Desempeñan funciones normativas de coordinación institucional, acompañamiento, valoración integral y seguimiento de inclusión (\docThirtyOne{}, arts.~2 y 9--18; \docFortySix{}). &
+Interesado del negocio; no se contempla como clase de usuario operativa directa en v1.0 (\texttt{AA-01}; \texttt{AA-06}). Propuesto como \textbf{Product Champion institucional} \textbf{[Propuesta]}. \\ \hline
+\textbf{Autoridades de entidades académicas, Tutoría y H. Consejo Técnico} &
+Participan en la coordinación académica de los ajustes curriculares y, en casos excepcionales de escolaridad y permanencia, el H. Consejo Técnico resuelve la procedencia (\docThirtyOne{}; \docThirtyTwo{}; \docThirtySix{}; \docFortyFive{}). &
+Interesados del negocio; sus resoluciones se registran como actuaciones externas sin transferirles la solicitud mediante el software (\texttt{AA-01}; \texttt{AA-06}). \\ \hline
+\textbf{DGAE} &
+Realiza valoraciones escolares en casos específicos previstos por los acuerdos CTAIE (\docFortyFive{}). Sus competencias no se generalizan a todos los ajustes curriculares. &
+Interesado del negocio; sin integración automática en v1.0 (\texttt{AA-09}). \\ \hline
+\textbf{DGTI / responsables de otras plataformas} &
+Brindan infraestructura tecnológica (\texttt{DEP-01}) e implementan mejoras derivadas de evaluaciones de accesibilidad de plataformas institucionales (\texttt{E-01--E-04}; \docFortySix{}, apartado~4.2.5; \texttt{VAL-25}). &
+Interesado tecnológico y del negocio; sin integración automática aprobada en v1.0 (\texttt{AA-04}; \texttt{AA-06}; \texttt{AA-09}). \\ \hline
+\textbf{CUTAI (Protección de Datos Personales)} &
+Revisa el aviso de privacidad, las categorías de datos personales, finalidades, base jurídica y reglas de resguardo (\docEleven{}; \texttt{RG-02}; \texttt{DEP-02}). &
+Interesado candidato de cumplimiento normativo; no opera directamente el sistema en v1.0 (\texttt{AA-10}). \\ \hline
+\end{longtable}
+}
+
+\noindent\textit{Nota de delimitación.} No se presupone que el personal de servicio social, la DGTI o integrantes de la UAT tengan autoridad para aprobar ajustes razonables curriculares. La mención a la DGTI en las entrevistas obedece a la accesibilidad de plataformas institucionales externas (\texttt{E-01--E-04}) y a su rol de infraestructura (\texttt{DEP-01}), no a una integración automática acreditada con este producto.
+
+\subsection{Actores candidatos del sistema}\label{sec:actores-candidatos}
+
+Para la versión inicial (\textbf{v1.0 --- MVP}), el modelo de interacción del sistema se concentra en dos actores candidatos principales con permisos diferenciados, sujetos a ratificación institucional en \texttt{AA-06} y \texttt{AA-10}.
+
+{\small
+\renewcommand{\arraystretch}{1.06}
+\begin{longtable}{@{}
+  H{0.18\textwidth - 1.5\tabcolsep}
+  P{0.34\textwidth - 1.5\tabcolsep}
+  P{0.22\textwidth - 1.5\tabcolsep}
+  P{0.26\textwidth - 1.5\tabcolsep}@{}}
+\caption{Actores candidatos del sistema en la versión inicial (v1.0)}\label{tab:actores-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Actor} & \textbf{Descripción y responsabilidades propuestas} & \textbf{Casos de uso relacionados} & \textbf{Estado y pendientes} \\
+\midrule
+\endfirsthead
+\caption[]{Actores candidatos del sistema en la versión inicial (v1.0) (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Actor} & \textbf{Descripción y responsabilidades propuestas} & \textbf{Casos de uso relacionados} & \textbf{Estado y pendientes} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{AC-01}\newline\textbf{SOLICITANTE} &
+Persona candidata a registrar solicitudes de apoyo (distinguiendo material/servicio técnico o ajuste razonable curricular), consultar el estado y responsables autorizados de sus solicitudes, revisar comunicaciones pertinentes y registrar retroalimentación sobre la utilidad de un apoyo recibido (esto último cuando coincide con la persona beneficiaria o cuenta con habilitación expresa). &
+\texttt{CU-01}, \texttt{CU-03}, \texttt{CU-04}, \texttt{CU-08} y \texttt{CU-09} (condicionado a vinculación con persona beneficiaria). &
+\textbf{[Supuesto]}. Acceso directo, identificación sin barreras (\texttt{SUP-02}), representación de terceros y permisos pendientes (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-10}; \texttt{VAL-02}; \texttt{VAL-03}). \\ \hline
+\textbf{AC-02}\newline\textbf{ENCARGADO DE LA UAT} &
+Personal operativo de la UAT responsable de revisar las solicitudes recibidas, dictaminar y documentar su factibilidad operativa, registrar actuaciones de seguimiento y articulación institucional, consultar el expediente de antecedentes y documentar constancias de comunicación pertinente con el personal docente y otras áreas. &
+\texttt{CU-02}, \texttt{CU-04}, \texttt{CU-05}, \texttt{CU-06}, \texttt{CU-07} y \texttt{CU-08}. &
+\textbf{[Supuesto]}. Facultades operativas confirmadas en la práctica, pero perfiles internos (coordinación vs. servicio social) y permisos pendientes (\texttt{AA-01}; \texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\end{longtable}
+}
+
+\section{Objetivos de negocio, necesidades y requisitos de usuario}\label{sec:objetivos-necesidades}
+
+Los objetivos de negocio \textbf{OB-01} a \textbf{OB-04}, sus métricas \textbf{M-01} a \textbf{M-04} y los elementos de alcance \textbf{AL-01} a \textbf{AL-08} proceden del DRN v1.0. Las necesidades de usuario (\textbf{NU}) distinguen entre prácticas documentadas del negocio actual y capacidades propuestas para el software (\texttt{AA-05}; \texttt{AA-06}).
+
+\subsection{Necesidades de usuario identificadas}\label{sec:necesidades-usuario}
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.21\textwidth - 1.5\tabcolsep}
+  P{0.41\textwidth - 1.5\tabcolsep}
+  P{0.38\textwidth - 1.5\tabcolsep}@{}}
+\caption{Necesidades de usuario identificadas y su vinculación con objetivos del DRN v1.0}\label{tab:necesidades-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Interesado} & \textbf{Necesidad expresada o candidata} & \textbf{Objetivo, alcance y evidencia} \\
+\midrule
+\endfirsthead
+\caption[]{Necesidades de usuario identificadas y su vinculación con objetivos del DRN v1.0 (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Interesado} & \textbf{Necesidad expresada o candidata} & \textbf{Objetivo, alcance y evidencia} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{NU-01}\newline Personal autorizado / Solicitante \textbf{[Supuesto]} &
+Conocer el estado documentado de una solicitud y la persona o función responsable de las actuaciones pertinentes. &
+\texttt{OB-01} / \texttt{M-01} (continuidad y trazabilidad); \texttt{AL-02}; \texttt{VAL-04}; \texttt{VAL-18}; \texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}. \\ \hline
+\textbf{NU-02}\newline Instancias participantes \textbf{[Supuesto]} &
+Conocer acuerdos, actuaciones relevantes, comunicaciones pertinentes y responsabilidades que corresponden a su participación en el caso. &
+\texttt{OB-02} / \texttt{M-02} (coordinación oportuna); \texttt{AL-03}; \texttt{RC-P04-03}; \texttt{RC-P05-02}; \texttt{VAL-04}; \texttt{VAL-09}. \\ \hline
+\textbf{NU-03}\newline Persona beneficiaria \textbf{[Negocio actual]} &
+Expresar su necesidad de apoyo sin barreras documentales, ser consultada antes de dar por adecuado un material o apoyo y comunicar modificaciones cuando sean necesarias. &
+\texttt{OB-03} / \texttt{M-03} (utilidad documentada) y \texttt{OB-04} / \texttt{M-04} (captura central); \texttt{AL-01}; \texttt{AL-04}; \texttt{RC-P03-01/02}; \texttt{RC-P08-02}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}. \\ \hline
+\textbf{NU-04}\newline Instancias responsables / UAT \textbf{[Supuesto]} &
+Registrar y consultar antecedentes pertinentes de seguimiento para dar continuidad a los casos a lo largo de la trayectoria académica y ante cambios de período, experiencia educativa o docente. &
+\texttt{OB-01} / \texttt{M-01} (continuidad documentada); \texttt{AL-02} (v1.0) y \texttt{AL-06} (v2.0+); \texttt{RC-R03-01/02}; \texttt{VAL-04}; \texttt{VAL-18}. \\ \hline
+\textbf{NU-05}\newline Personal docente \textbf{[Negocio actual]} &
+Disponer oportunamente de información académica pertinente y mínima necesaria para preparar apoyos de enseñanza y adaptar materiales sin exponer datos personales sensibles. &
+\texttt{OB-02} / \texttt{M-02} (comunicación oportuna y pertinente); \texttt{AL-03}; \texttt{E-14}; \texttt{RC-P05-02}; \texttt{VAL-04}; \texttt{VAL-09}; \texttt{VAL-15}; \texttt{AA-10}. \\ \hline
+\textbf{NU-06}\newline Encargado de la UAT \textbf{[Negocio actual; registro digital Supuesto]} &
+Diferenciar solicitudes de material o servicio técnico de solicitudes de ajuste razonable curricular, evaluar su factibilidad operativa y conservar constancia documentada del resultado. &
+\texttt{OB-04} / \texttt{M-04} (registro central y factibilidad) y \texttt{OB-01}; \texttt{AL-01}; \texttt{RC-P04-01/02}; \texttt{VAL-08}; \texttt{VAL-17}; \texttt{VAL-24}; \texttt{AA-05}; \texttt{AA-08}. \\ \hline
+\textbf{NU-07}\newline Coordinación UAT y PUEI \textbf{[Propuesta]} &
+Disponer de una bitácora electrónica de servicios y reportes estadísticos agregados con datos anonimizados sobre demanda, tiempos de respuesta y utilidad de los apoyos. &
+\texttt{OB-01}--\texttt{OB-04} / \texttt{M-01}--\texttt{M-04}; \texttt{AL-05}; \docFortySeven{}, Secciones 8.1--8.2; \texttt{RC-P10-01}; \texttt{VAL-14}; \texttt{VAL-19}; \texttt{VAL-21}; \texttt{AA-03}; \texttt{AA-07}; \texttt{AA-14}. \\ \hline
+\end{longtable}
+}
+
+\subsection{Requisitos de usuario candidatos y su límite}\label{sec:requisitos-usuario}
+
+Los requisitos de usuario (\textbf{RU-01} a \textbf{RU-12}) describen resultados observables buscados por cada clase de usuario, sin prescribir pantallas, controles ni soluciones técnicas prematuras (Wiegers y Hokanson, 2023, Prácticas 6 y 14). Ninguno constituye un requisito aprobado hasta confirmar actores, datos, reglas y alcance en \texttt{AA-01}, \texttt{AA-05}, \texttt{AA-06}, \texttt{AA-08} y \texttt{AA-10}.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.09\textwidth - 1.5\tabcolsep}
+  P{0.47\textwidth - 1.5\tabcolsep}
+  P{0.12\textwidth - 1.5\tabcolsep}
+  P{0.32\textwidth - 1.5\tabcolsep}@{}}
+\caption{Requisitos de usuario candidatos, prioridad sugerida y trazabilidad de origen}\label{tab:requisitos-usuario}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Enunciado candidato} & \textbf{Prioridad}\newline\textbf{[Propuesta]} & \textbf{Necesidad origen, casos de uso y estado} \\
+\midrule
+\endfirsthead
+\caption[]{Requisitos de usuario candidatos, prioridad sugerida y trazabilidad de origen (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Enunciado candidato} & \textbf{Prioridad}\newline\textbf{[Propuesta]} & \textbf{Necesidad origen, casos de uso y estado} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{RU-01} &
+El personal autorizado y el solicitante deben poder consultar el estado documentado de las solicitudes y la persona o función responsable de su atención. &
+Alta &
+\texttt{NU-01}; \texttt{CU-03}, \texttt{CU-04}; \texttt{OB-01} / \texttt{M-01}; \texttt{AL-02}; \texttt{VAL-04}; \texttt{VAL-18}. Por confirmar catálogo de estados y permisos (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{RU-02} &
+Las instancias o actores participantes autorizados deben poder consultar las situaciones y responsabilidades que requieren coordinación o seguimiento en su ámbito. &
+Media &
+\texttt{NU-02}; \texttt{CU-04}, \texttt{CU-08}; \texttt{OB-02} / \texttt{M-02}; \texttt{AL-03} (parcial); \texttt{VAL-04}; \texttt{VAL-09}. Por confirmar participantes y permisos (\texttt{AA-01}; \texttt{AA-06}). \\ \hline
+\textbf{RU-03} &
+El encargado de la UAT y las personas responsables autorizadas deben poder consultar los antecedentes pertinentes documentados en el expediente para dar continuidad al seguimiento de una solicitud o caso académico. &
+Alta &
+\texttt{NU-04}; \texttt{CU-06}; \texttt{OB-01} / \texttt{M-01}; \texttt{AL-02}; \texttt{RC-R03-01/02}; \texttt{VAL-11}; \texttt{VAL-18}. (Corrige referencia previa de v0.9). Pendiente alcance de conservación (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{RU-04} &
+La persona beneficiaria (o solicitante habilitado cuando coincida) debe poder comunicar su valoración y observaciones sobre si el apoyo recibido responde a sus necesidades o requiere modificaciones. &
+Alta &
+\texttt{NU-03}; \texttt{CU-09}; \texttt{OB-03} / \texttt{M-03}; \texttt{AL-04}; \texttt{RC-P03-02}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}. Canal digital \textbf{[Supuesto]} (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-08}). \\ \hline
+\textbf{RU-05} &
+El encargado de la UAT debe poder documentar las actuaciones de seguimiento y articulación institucional realizadas en relación con una solicitud de apoyo. &
+Alta &
+\texttt{NU-04}; \texttt{CU-05}; \texttt{OB-01} / \texttt{M-01}; \texttt{AL-02}; \texttt{RC-R03-01/02}; \texttt{VAL-04}; \texttt{VAL-18}. \textbf{[Supuesto]}; por definir catálogo de actuaciones (\texttt{AA-06}; \texttt{AA-08}). \\ \hline
+\textbf{RU-06} &
+El encargado de la UAT debe poder documentar las constancias de comunicaciones pertinentes realizadas con el personal docente u otras áreas en relación con una solicitud. &
+Alta &
+\texttt{NU-02}; \texttt{CU-07}; \texttt{OB-02} / \texttt{M-02}; \texttt{AL-03}; \texttt{RC-P04-03}; \texttt{VAL-04}; \texttt{VAL-09}; \texttt{VAL-23}. \textbf{[Supuesto]}; por confirmar campos y privacidad (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{RU-07} &
+Los actores autorizados deben poder consultar únicamente las comunicaciones pertinentes relacionadas con las solicitudes en las que participan, conforme a sus permisos de acceso. &
+Media &
+\texttt{NU-02}, \texttt{NU-05}; \texttt{CU-08}; \texttt{OB-02} / \texttt{M-02}; \texttt{AL-03}; \texttt{VAL-09}; \texttt{VAL-12}. \textbf{[Supuesto]}; por definir matriz de visibilidad (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{RU-08} &
+El solicitante debe poder registrar una solicitud de apoyo proporcionando los datos mínimos necesarios para expresar su necesidad y distinguir si corresponde a un servicio técnico o a un ajuste razonable curricular. &
+Alta &
+\texttt{NU-03} (parcial); \texttt{CU-01}; \texttt{OB-04} / \texttt{M-04}; \texttt{OB-01}; \texttt{AL-01}; \texttt{RC-P03-01}; \texttt{VAL-02}; \texttt{VAL-12}; \texttt{VAL-23}; \texttt{SUP-02}. Registro digital \textbf{[Supuesto]} (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{RU-09} &
+El encargado de la UAT debe poder consultar las solicitudes pendientes de revisión y documentar el resultado confirmado de su evaluación de factibilidad operativa (incluyendo la justificación en caso de no viabilidad). &
+Alta &
+\texttt{NU-06}; \texttt{CU-02}; \texttt{OB-04} / \texttt{M-04}; \texttt{OB-01}; \texttt{AL-01}; \texttt{RC-P04-01/02}; \texttt{VAL-08}; \texttt{VAL-17}; \texttt{VAL-24}. Práctica documentada; registro digital \textbf{[Supuesto]} (\texttt{AA-01}; \texttt{AA-05}; \texttt{AA-08}). \\ \hline
+\textbf{RU-10} &
+La coordinación de la UAT y las instancias institucionales autorizadas deben poder consultar la bitácora electrónica de servicios y reportes estadísticos agregados con datos anonimizados sobre demanda, tiempos y utilidad. &
+Media &
+\texttt{NU-07}; \texttt{OB-01}--\texttt{OB-04} / \texttt{M-01}--\texttt{M-04}; \texttt{AL-05}; \docFortySeven{}, Secciones 8.1--8.2; \texttt{VAL-14}; \texttt{VAL-19}; \texttt{VAL-21}. \textbf{[Propuesta]} del DRN v1.0 (\texttt{AA-03}; \texttt{AA-07}; \texttt{AA-14}). \\ \hline
+\textbf{RU-11} &
+La persona solicitante debe poder desistir expresamente de una solicitud propia que aún no haya concluido, conservándose el expediente y sus antecedentes íntegros. &
+Alta &
+\texttt{CU-11}; \texttt{RN-04}; \texttt{RN-05}; \texttt{AL-01}; \texttt{AL-02}. \\ \hline
+\textbf{RU-12} &
+El encargado de la UAT debe poder cerrar formalmente un expediente cuando se encuentre en un estado habilitado y no tenga acciones de seguimiento pendientes. &
+Alta &
+\texttt{CU-12}; \texttt{RN-03}; \texttt{RN-05}; \texttt{OB-01}; \texttt{AL-02}. \\ \hline
+\end{longtable}
+}
+
+\section{Casos de uso e interacciones con el sistema}\label{sec:casos-uso}
+
+Siguiendo la plantilla estructural de casos de uso de Wiegers y Beatty (2013, cap.~8) y Wiegers y Hokanson (2023, Práctica 6, Fig.~3.2), esta sección documenta primero los casos de uso del negocio que reflejan las prácticas actuales (\texttt{CU-N01} y \texttt{CU-N02}) y posteriormente los once casos de uso activos del sistema (\texttt{CU-01} a \texttt{CU-09}, \texttt{CU-11} y \texttt{CU-12}), agrupados en cuatro paquetes funcionales. El identificador \texttt{CU-10} (cancelación de solicitud) fue retirado de la propuesta vigente tras el análisis de \texttt{VAL-20} y se conserva únicamente como referencia histórica en la Sección~\ref{sec:consistencia-drn}.
+
+\subsection{Casos de uso del negocio documentados}\label{sec:casos-uso-negocio}
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.14\textwidth - 1.5\tabcolsep}
+  P{0.26\textwidth - 1.5\tabcolsep}
+  P{0.60\textwidth - 1.5\tabcolsep}@{}}
+\caption{Casos de uso del negocio documentados en la operación actual de la UAT}\label{tab:casos-uso-negocio}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Nombre} & \textbf{Descripción de la práctica documentada y evidencia} \\
+\midrule
+\endfirsthead
+\caption[]{Casos de uso del negocio documentados en la operación actual de la UAT (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Nombre} & \textbf{Descripción de la práctica documentada y evidencia} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{CU-N01} &
+Recepción y atención operativa de solicitudes en la UAT &
+La UAT recibe peticiones por correo institucional, redes sociales o atención presencial, provenientes de estudiantes o docentes. Se indaga la necesidad concreta sin exigir certificados médicos (\texttt{SUP-02}), se valora la factibilidad técnica con los recursos disponibles y se elabora el material o se brinda asesoría. Si involucra un ajuste razonable curricular, la decisión académica corresponde a las instancias competentes (\texttt{RC-P03-01}; \texttt{RC-P04-01}; \texttt{E2-02}; \texttt{VAL-02}; \texttt{VAL-08}). \\ \hline
+\textbf{CU-N02} &
+Revisión participativa y validación de utilidad del apoyo con la persona beneficiaria &
+Una vez elaborado o adaptado un material o apoyo técnico, la UAT consulta directamente a la persona beneficiaria para comprobar si el recurso resulta funcional y accesible en su contexto real. Si se requieren ajustes, se realiza una revisión iterativa (en ocasiones junto con el profesorado) hasta alcanzar adecuación funcional. Esta revisión es operativa y no equivale a aprobación curricular ni a la encuesta general de satisfacción (\texttt{RC-P03-02}; \texttt{RC-P05-01}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}). \\ \hline
+\end{longtable}
+}
+
+\subsection{Resumen de casos de uso candidatos del sistema}\label{sec:tabla-casos-uso}
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.09\textwidth - 1.5\tabcolsep}
+  P{0.24\textwidth - 1.5\tabcolsep}
+  P{0.43\textwidth - 1.5\tabcolsep}
+  P{0.24\textwidth - 1.5\tabcolsep}@{}}
+\caption{Catálogo de casos de uso candidatos del sistema (v1.0 --- MVP)}\label{tab:casos-uso-resumen}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Nombre del caso de uso} & \textbf{Descripción funcional resumida} & \textbf{Actor(es) principal(es)} \\
+\midrule
+\endfirsthead
+\caption[]{Catálogo de casos de uso candidatos del sistema (v1.0 --- MVP) (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Nombre del caso de uso} & \textbf{Descripción funcional resumida} & \textbf{Actor(es) principal(es)} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{4}{l}{\textbf{Paquete 1: Recepción, Dictamen y Desistimiento (\texttt{OB-01}, \texttt{AL-01}, \texttt{AL-02})}}\\
+\midrule
+\textbf{CU-01} &
+Solicitar apoyo &
+El solicitante proporciona los datos mínimos necesarios para registrar una solicitud de apoyo en el sistema, identificando si se trata de material/servicio técnico o ajuste razonable curricular. &
+\texttt{AC-01} Solicitante \\ \hline
+\textbf{CU-02} &
+Dictaminar solicitud &
+El encargado de la UAT consulta una solicitud pendiente, evalúa su factibilidad operativa de atención y documenta el resultado confirmado (factible o no viable operativamente con justificación). &
+\texttt{AC-02} Encargado de la UAT \\ \hline
+\textbf{CU-03} &
+Consultar estado de solicitud &
+El solicitante consulta si su solicitud fue revisada y conoce el resultado de factibilidad operativa documentado por la UAT, cuando dicho resultado está disponible. &
+\texttt{AC-01} Solicitante \\ \hline
+\textbf{CU-11} &
+Desistir de solicitud &
+El solicitante titular registra su voluntad de no continuar con una solicitud no terminal; el expediente conserva su historial. &
+\texttt{AC-01} Solicitante \\ \hline
+\multicolumn{4}{l}{\textbf{Paquete 2: Seguimiento Operativo y Cierre (\texttt{OB-01}, \texttt{OB-03}, \texttt{AL-02}, \texttt{AL-04})}}\\
+\midrule
+\textbf{CU-04} &
+Consultar estado y responsables de una solicitud &
+Un actor autorizado consulta el estado general documentado de una solicitud en su ciclo de vida, la persona o función responsable y la información de seguimiento permitida. &
+\texttt{AC-01} Solicitante; \texttt{AC-02} Encargado de la UAT (otros por definir) \\ \hline
+\textbf{CU-05} &
+Registrar actuación de seguimiento &
+El encargado de la UAT registra avances operativos, la entrega efectiva del apoyo o una constancia de articulación institucional y los vincula con la solicitud registrada. &
+\texttt{AC-02} Encargado de la UAT \\ \hline
+\textbf{CU-06} &
+Consultar expediente &
+El encargado de la UAT consulta los antecedentes y actuaciones previamente documentados de una solicitud para dar continuidad a su atención. &
+\texttt{AC-02} Encargado de la UAT \\ \hline
+\textbf{CU-12} &
+Cerrar expediente de solicitud &
+El encargado formaliza el cierre administrativo de un expediente habilitado y sin acciones de seguimiento pendientes. &
+\texttt{AC-02} Encargado de la UAT \\ \hline
+\multicolumn{4}{l}{\textbf{Paquete 3: Articulación y Comunicaciones Institucionales (\texttt{OB-02}, \texttt{AL-03})}}\\
+\midrule
+\textbf{CU-07} &
+Documentar comunicación sobre una solicitud &
+El encargado de la UAT registra una constancia de comunicación pertinente (por ejemplo, aviso oportuno al personal docente con minimización de datos) y la vincula con la solicitud. &
+\texttt{AC-02} Encargado de la UAT \\ \hline
+\textbf{CU-08} &
+Consultar comunicaciones de una solicitud &
+Un actor autorizado consulta las constancias de comunicación registradas relacionadas con una solicitud, estrictamente dentro de sus permisos de visibilidad. &
+\texttt{AC-01} Solicitante; \texttt{AC-02} Encargado de la UAT \\ \hline
+\multicolumn{4}{l}{\textbf{Paquete 4: Retroalimentación y Bitácora Agregada (\texttt{OB-03}, \texttt{AL-05})}}\\
+\midrule
+\textbf{CU-09} &
+Registrar retroalimentación sobre un apoyo &
+El solicitante (cuando coincide con la persona beneficiaria o cuenta con habilitación) registra su valoración y observaciones sobre si un apoyo recibido responde a sus necesidades. &
+\texttt{AC-01} Solicitante (persona beneficiaria) \\ \hline
+\end{longtable}
+}
+
+\begin{figure}[H]
+    \centering
+    \IfFileExists{uc01_recepcion_solicitudes.png}{%
+        \includegraphics[width=0.82\linewidth,height=0.38\textheight,keepaspectratio]{uc01_recepcion_solicitudes.png}%
+    }{%
+        \fbox{\parbox[c][4.2cm][c]{0.82\linewidth}{\centering
+            \color{GrisTexto}\textit{Diagrama de casos de uso: Paquete 1 --- Recepción, dictamen y desistimiento (\texttt{CU-01} a \texttt{CU-03}, \texttt{CU-11})}\par
+            \small Actores: \texttt{AC-01 Solicitante}, \texttt{AC-02 Encargado de la UAT}.\\
+            Imagen opcional: \texttt{uc01\_recepcion\_solicitudes.png}
+        }}%
+    }
+    \caption{Paquete 1: recepción, dictamen y desistimiento (\texttt{CU-01} a \texttt{CU-03}, \texttt{CU-11}).}
+    \label{fig:uc01_recepcion}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \IfFileExists{uc02_expediente_estudiante.png}{%
+        \includegraphics[width=0.82\linewidth,height=0.38\textheight,keepaspectratio]{uc02_expediente_estudiante.png}%
+    }{%
+        \fbox{\parbox[c][4.2cm][c]{0.82\linewidth}{\centering
+            \color{GrisTexto}\textit{Diagrama de casos de uso: Paquete 2 --- Seguimiento operativo y cierre (\texttt{CU-04} a \texttt{CU-06}, \texttt{CU-12})}\par
+            \small Actores: \texttt{AC-02 Encargado de la UAT}, \texttt{AC-01 Solicitante (beneficiario)}.\\
+            Imagen opcional: \texttt{uc02\_expediente\_estudiante.png}
+        }}%
+    }
+    \caption{Paquete 2: seguimiento operativo y cierre (\texttt{CU-04} a \texttt{CU-06}, \texttt{CU-12}).}
+    \label{fig:uc02_expediente}
+\end{figure}
+
+% --- CU-01 ---
+\subsection{Paquete 1: Recepción, Dictamen y Desistimiento}\label{sec:paquete-1-dru}
+\Needspace{14\baselineskip}
+\subsubsection{CU-01 --- Solicitar apoyo}\label{cu:01}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-01} --- Solicitar apoyo. \\ \hline
+\textbf{Autoría y fecha} & Wilma Martínez Ramírez (02/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-01} SOLICITANTE (\texttt{RC-P03-01}; \texttt{AA-06}). \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & \textbf{[Supuesto]} Caso de uso del sistema candidato, pendiente de validación. \textbf{Objetivo:} Permitir que el SOLICITANTE registre una solicitud de apoyo proporcionando los datos mínimos necesarios para expresar su necesidad y distinguir si corresponde a un material o servicio técnico (Flujo A) o a un ajuste razonable curricular (Flujo B), sin exigir certificados médicos ni barreras documentales (\texttt{SUP-02}). \\ \hline
+\textbf{Disparador} & El SOLICITANTE inicia en el SISTEMA el registro de una nueva solicitud de apoyo. \\ \hline
+\textbf{Precondiciones} & Las condiciones de acceso, identificación, representación de terceros y autorización para utilizar el sistema están pendientes de definición institucional (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Postcondiciones} & \textbf{Postcondición de éxito:} La solicitud queda registrada en el SISTEMA en estado \textit{Registrada} con la información proporcionada y validada \textbf{[Supuesto]}. \textbf{Garantía de éxito:} El SISTEMA conserva la información de la solicitud que cumple las condiciones de registro y comunica al SOLICITANTE que la operación se realizó correctamente \textbf{[Supuesto]}. \\ \hline
+\textbf{Garantía mínima} & El SISTEMA no registra solicitudes incompletas o que incumplan las condiciones mínimas de validación y privacidad (\texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El SISTEMA solicita al SOLICITANTE la información mínima necesaria para registrar una solicitud de apoyo (incluyendo la naturaleza de la solicitud y la descripción de la necesidad).
+\item El SOLICITANTE proporciona los datos solicitados y describe la necesidad por la cual requiere el apoyo.
+\item El SISTEMA valida que la información proporcionada cumpla con las condiciones de formato y los datos obligatorios definidos \textbf{[TBD: catálogo de campos y reglas $\rightarrow$ AA-08; AA-10]}. \texttt{[FA-01]} \texttt{[FA-02]}
+\item El SISTEMA presenta un resumen de la información de la solicitud para que el SOLICITANTE pueda revisarla antes de completar el registro.
+\item El SOLICITANTE verifica la información proporcionada y confirma que desea registrar la solicitud.
+\item El SISTEMA registra la solicitud en estado \textit{Registrada} y comunica al SOLICITANTE la confirmación de registro.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- La información proporcionada no cumple con el formato o datos requeridos.} \textit{Paso de origen:} 3. \textit{Condición:} El SISTEMA identifica que los datos proporcionados por el SOLICITANTE incumplen las condiciones de validación establecidas.
+\begin{enumerate}
+\item El SISTEMA informa al SOLICITANTE qué datos necesitan corregirse y señala las condiciones incumplidas.
+\item El SOLICITANTE corrige la información indicada.
+\item El flujo regresa al paso 3 del flujo normal para validar nuevamente la información.
+\end{enumerate}
+\textit{Estado:} El formato, los datos obligatorios y las reglas de validación están pendientes de definición (\texttt{AA-08}; \texttt{AA-10}).
+\textbf{FA-02 --- Subsanar o complementar datos de solicitud antes del dictamen.} \textit{Paso de origen:} 3. \textit{Condición:} La solicitud permanece en estado \textit{Registrada} o \textit{En valoración operativa} y aún no existe dictamen confirmado.
+\begin{enumerate}
+\item El SISTEMA identifica los datos faltantes o susceptibles de complemento y permite al SOLICITANTE titular corregirlos.
+\item El SOLICITANTE actualiza o complementa la información.
+\item El SISTEMA valida los datos, conserva el folio original y registra la actualización en la bitácora sin sobrescribir destructivamente el historial (\texttt{RN-05}).
+\item El flujo regresa al paso 3 del flujo normal.
+\end{enumerate}
+\\ \hline
+\textbf{Excepciones} & No se documentaron excepciones de fallo técnico separadas en esta versión (\texttt{AA-08}). \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de ratificación por la autoridad responsable (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02} (minimización y protección de datos personales; sin certificados médicos obligatorios según \texttt{SUP-02}); \texttt{RN-05} (correcciones conservan la historia mediante registro cronológico). \\ \hline
+\textbf{Supuestos y origen} & \textbf{Origen:} \texttt{RU-08}; \texttt{NU-03} (parcial); \texttt{OB-04} / \texttt{M-04}; \texttt{OB-01}; \texttt{AL-01}; \texttt{RC-P03-01}; \texttt{E2-02}; \texttt{VAL-02}; \texttt{E2-12}; \texttt{VAL-12}; \texttt{E2-23}; \texttt{VAL-23}. Registro digital candidato sujeto a validación (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\end{longtable}
+}
+
+% --- CU-02 ---
+\Needspace{14\baselineskip}
+\subsubsection{CU-02 --- Dictaminar solicitud}\label{cu:02}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-02} --- Dictaminar solicitud. \\ \hline
+\textbf{Autoría y fecha} & Santiago Navarro Pulido (02/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-02} ENCARGADO DE LA UAT (\texttt{AA-01}; \texttt{AA-06}). \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & \textbf{[Supuesto]} Caso de uso del sistema candidato, pendiente de validación. \textbf{Objetivo:} Permitir que el ENCARGADO DE LA UAT consulte una solicitud registrada, evalúe su factibilidad operativa de atención según los recursos y capacidades de la unidad, y documente el resultado confirmado en el sistema (sin constituir aprobación curricular conforme a \texttt{RN-01}). \\ \hline
+\textbf{Disparador} & El ENCARGADO DE LA UAT solicita al SISTEMA revisar una solicitud previamente registrada. \\ \hline
+\textbf{Precondiciones} & Existe una solicitud registrada en el SISTEMA disponible para valoración operativa. El ENCARGADO DE LA UAT cuenta con autorización verificable para dictaminar solicitudes (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Postcondiciones} & \textbf{Postcondición de éxito:} La solicitud cuenta con un resultado documentado y confirmado de factibilidad operativa y actualiza su estado en el ciclo de vida \textbf{[Supuesto]}. \textbf{Garantía de éxito:} El SISTEMA conserva el resultado confirmado de la revisión (\texttt{AA-08}). \\ \hline
+\textbf{Garantía mínima} & El SISTEMA no registra como confirmado ningún resultado de factibilidad que el ENCARGADO DE LA UAT no haya confirmado expresamente (\texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El SISTEMA presenta al ENCARGADO DE LA UAT las solicitudes disponibles para revisión operativa, conforme a sus permisos autorizados \textbf{[Supuesto]}.
+\item El ENCARGADO DE LA UAT selecciona la solicitud que desea revisar.
+\item El SISTEMA presenta la información registrada de la solicitud pertinente para su valoración.
+\item El ENCARGADO DE LA UAT analiza la naturaleza de la solicitud y determina si puede ser atendida operativamente por la unidad. \texttt{[FA-01]}
+\item El ENCARGADO DE LA UAT indica al SISTEMA que la solicitud se considera factible de atención operativa.
+\item El SISTEMA presenta el resultado de la revisión para su confirmación explícita.
+\item El ENCARGADO DE LA UAT verifica y confirma el resultado.
+\item El SISTEMA registra el resultado de factibilidad y actualiza el estado correspondiente de la solicitud (\textit{En atención / En coordinación académica}).
+\item \textbf{[Supuesto]} El SISTEMA informa al SOLICITANTE el resultado documentado de la revisión mediante el mecanismo que institucionalmente se acuerde (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-09}; \texttt{AA-10}).
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- La solicitud no es viable operativamente.} \textit{Paso de origen:} 4. \textit{Condición:} El ENCARGADO DE LA UAT determina una imposibilidad técnica u operativa fundamentada para atender la solicitud con los medios disponibles.
+\begin{enumerate}
+\item El ENCARGADO DE LA UAT indica al SISTEMA que la solicitud no es viable operativamente.
+\item El SISTEMA solicita documentar el fundamento o razón por la cual no puede atenderse \textbf{[Supuesto]}.
+\item El ENCARGADO DE LA UAT proporciona la justificación de la limitación operativa identificada.
+\item El SISTEMA presenta el resultado de no viabilidad y su fundamento para confirmación.
+\item El ENCARGADO DE LA UAT verifica y confirma el resultado.
+\item El SISTEMA registra el resultado de no viabilidad junto con su justificación y establece el estado terminal alternativo \textit{No viable operativamente} (sin constituir cancelación unilateral conforme a \texttt{RN-04}).
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Excepciones} & No se especificaron excepciones de fallo técnico separadas en esta versión (\texttt{AA-08}). \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de ratificación por la autoridad responsable (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-01} (distinción entre factibilidad operativa y aprobación curricular); \texttt{RN-02}; \texttt{RN-04} (no cancelación unilateral). \\ \hline
+\textbf{Supuestos y origen} & \textbf{Origen:} \texttt{RU-09}; \texttt{NU-06}; \texttt{OB-04} / \texttt{M-04}; \texttt{OB-01}; \texttt{AL-01}; \texttt{RC-P04-01/02}; \texttt{E2-08}; \texttt{VAL-08}; \texttt{E2-17}; \texttt{VAL-17}; \texttt{E2-24}; \texttt{VAL-24}. \\ \hline
+\end{longtable}
+}
+
+% --- CU-03 ---
+\Needspace{14\baselineskip}
+\subsubsection{CU-03 --- Consultar estado de solicitud}\label{cu:03}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-03} --- Consultar estado de solicitud. \\ \hline
+\textbf{Autoría y fecha} & Mitul Rebolledo Gallardo (12/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-01} SOLICITANTE. \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & El SOLICITANTE consulta si su solicitud fue revisada por la UAT y conoce el resultado de factibilidad operativa documentado, cuando este se encuentra disponible y es comunicable. \\ \hline
+\textbf{Disparador} & El SOLICITANTE solicita conocer el resultado de revisión de una solicitud. \\ \hline
+\textbf{Precondiciones} & \textbf{PRE-1.} Existe una solicitud registrada identificable por el SOLICITANTE. \textbf{PRE-2.} Se puede comprobar que el SOLICITANTE está autorizado para consultar esa solicitud (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Postcondiciones} & \textbf{POST-1.} El resultado documentado de factibilidad operativa, si existe y es comunicable, ha sido proporcionado al SOLICITANTE. \textbf{POST-2.} La consulta es de solo lectura y no modifica el estado del sistema. \\ \hline
+\textbf{Garantía mínima} & Si no puede completarse la consulta o carece de autorización, el SISTEMA no divulga resultados de solicitudes ajenas ni modifica la solicitud o su revisión (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El SOLICITANTE identifica la solicitud que desea consultar.
+\item El SISTEMA comprueba la existencia de la solicitud y la autorización del SOLICITANTE para consultarla. \texttt{[EX1]}
+\item El SISTEMA comprueba si existe un resultado de factibilidad operativa documentado y consultable para la solicitud. \texttt{[FA-01]}
+\item El SISTEMA proporciona al SOLICITANTE el resultado de factibilidad que esté autorizado a consultar.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- No existe un resultado de factibilidad documentado o consultable.} \textit{Paso de origen:} 3.
+\begin{enumerate}
+\item El SISTEMA informa al SOLICITANTE que la solicitud aún no cuenta con un resultado de factibilidad disponible para su consulta, sin atribuir un resultado inexistente.
+\item La consulta concluye sin modificar la solicitud.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Excepciones} & \textbf{EX1 --- Solicitud inexistente o no consultable:} Ocurre en el paso 2 si la solicitud no existe o el SOLICITANTE carece de autorización. El SISTEMA rechaza la consulta sin divulgar información. \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de acuerdo con la autoridad responsable (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02} (control de acceso y privacidad). \\ \hline
+\textbf{Supuestos y origen} & \textbf{[Supuesto]} El solicitante accede directamente al sistema y existe un mecanismo autorizado para vincularlo con su solicitud (\texttt{AA-06}). \textbf{Origen:} \texttt{RU-01}; \texttt{NU-01}; \texttt{OB-01} / \texttt{M-01}; \texttt{AL-02}; \texttt{ES-01}; \texttt{VAL-04}; \texttt{VAL-18}. Visibilidad de motivos y catálogo pendientes (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\end{longtable}
+}
+
+% --- CU-11 ---
+\Needspace{14\baselineskip}
+\subsubsection{CU-11 --- Desistir de solicitud}\label{cu:11}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-11} --- Desistir de solicitud. \\ \hline
+\textbf{Autoría y fecha} & Equipo 12 (11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-01} SOLICITANTE, titular de la solicitud. \\ \hline
+\textbf{Actores secundarios} & SISTEMA. \\ \hline
+\textbf{Descripción} & Permite a la persona solicitante registrar formalmente su voluntad de no continuar con el trámite antes de su conclusión administrativa. \\ \hline
+\textbf{Disparador} & La persona solicitante decide voluntariamente no continuar con una solicitud propia. \\ \hline
+\textbf{Precondiciones} & Existe una solicitud en estado no terminal (\textit{Registrada}, \textit{En valoración operativa}, \textit{En atención / En coordinación académica} o \textit{Entregada}) y el usuario está autenticado como titular de esa solicitud. \\ \hline
+\textbf{Postcondiciones} & El estado cambia a \textit{Desistida por solicitante}; se registra fecha y hora y, si se proporciona, el motivo. El expediente conserva íntegro su historial sin borrado físico (\texttt{RN-04}; \texttt{RN-05}). \\ \hline
+\textbf{Garantía mínima} & Si el usuario no es titular o la solicitud está en estado terminal, el SISTEMA no ejecuta el desistimiento ni altera los registros. \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El SOLICITANTE titular identifica una solicitud propia no terminal.
+\item El SISTEMA verifica la titularidad y el estado actual.
+\item El SISTEMA solicita confirmación explícita y ofrece capturar un motivo opcional.
+\item El SOLICITANTE confirma voluntariamente el desistimiento y, si lo desea, proporciona el motivo.
+\item El SISTEMA cambia el estado a \textit{Desistida por solicitante}, registra fecha y hora, conserva íntegro el historial y confirma el resultado.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} & Si el SOLICITANTE no confirma el desistimiento, el SISTEMA conserva el estado y el expediente sin cambios y termina el caso de uso. \\ \hline
+\textbf{Excepciones} & Solicitud no terminal o titularidad no verificable: el SISTEMA impide el desistimiento e informa que la operación no se realizó. \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de ratificación (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02}; \texttt{RN-04}; \texttt{RN-05}. \\ \hline
+\textbf{Supuestos y origen} & \texttt{RU-11}; \texttt{OB-01}; \texttt{AL-01}; \texttt{AL-02}. \\ \hline
+\end{longtable}
+}
+
+% --- CU-04 ---
+\subsection{Paquete 2: Seguimiento Operativo y Cierre}\label{sec:paquete-2-dru}
+\Needspace{14\baselineskip}
+\subsubsection{CU-04 --- Consultar estado y responsables de una solicitud}\label{cu:04}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-04} --- Consultar estado y responsables de una solicitud. \\ \hline
+\textbf{Autoría y fecha} & Wilma Martínez Ramírez (12/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-01} SOLICITANTE y \texttt{AC-02} ENCARGADO DE LA UAT, según la autorización que corresponda (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Actores secundarios} & Otros actores institucionales autorizados por definir (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & Un actor autorizado consulta el estado general documentado de una solicitud dentro de su ciclo de vida (Tabla 3 del DRN v1.0) y la información pertinente sobre la persona o función responsable de su atención o seguimiento. \\ \hline
+\textbf{Disparador} & El actor solicita conocer la situación actual y las responsabilidades documentadas relacionadas con una solicitud. \\ \hline
+\textbf{Precondiciones} & \textbf{PRE-1.} Existe una solicitud registrada. \textbf{PRE-2.} El actor tiene una autorización verificable para consultar esa solicitud (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Postcondiciones} & \textbf{POST-1.} El actor conoce el estado documentado y la información de responsabilidades que está autorizado a consultar. \textbf{POST-2.} No se modifica la solicitud. \\ \hline
+\textbf{Garantía mínima} & El SISTEMA no divulga información sobre estados o responsables sin autorización y no modifica la solicitud (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El actor autorizado identifica la solicitud que desea consultar.
+\item El SISTEMA comprueba la autorización del actor para acceder a la información de esa solicitud. \texttt{[EX1]}
+\item El actor solicita consultar el estado y las responsabilidades registradas.
+\item El SISTEMA obtiene el estado documentado y la información pertinente sobre responsables. \texttt{[FA-01]}
+\item El SISTEMA comunica únicamente los datos que corresponden al perfil del actor autorizado.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- No existe un responsable documentado.} \textit{Paso de origen:} 4.
+\begin{enumerate}
+\item El SISTEMA presenta el estado documentado de la solicitud que el actor está autorizado para consultar.
+\item El SISTEMA informa que no existe una persona o función responsable registrada para dicha solicitud, sin inventar datos de asignación.
+\item Termina el caso de uso sin modificar la solicitud.
+\end{enumerate} \\ \hline
+\textbf{Excepciones} & \textbf{EX1 --- Solicitud inexistente o actor sin autorización:} Ocurre en el paso 2. El SISTEMA no divulga información de estado ni de responsables. \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de acuerdo (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02} (principio de mínima exposición de datos). \\ \hline
+\textbf{Supuestos y origen} & \textbf{[Supuesto]} El sistema dispone de un estado documentado conforme al catálogo institucional y, cuando corresponda, un responsable (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \textbf{Origen:} \texttt{RU-01}, \texttt{RU-02}; \texttt{NU-01}, \texttt{NU-02} (parcial); \texttt{ES-01}; \texttt{OB-01} / \texttt{M-01}; \texttt{AL-02}; \texttt{OB-02} / \texttt{AL-03} (parcial); \texttt{VAL-04}; \texttt{VAL-05}; \texttt{VAL-09}. Es distinto de \texttt{CU-03}: abarca el seguimiento general del ciclo de vida, no exclusivamente el dictamen de factibilidad. \\ \hline
+\end{longtable}
+}
+
+% --- CU-05 ---
+\Needspace{14\baselineskip}
+\subsubsection{CU-05 --- Registrar actuación de seguimiento}\label{cu:05}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-05} --- Registrar actuación de seguimiento. \\ \hline
+\textbf{Autoría y fecha} & Santiago Navarro Pulido (12/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-02} ENCARGADO DE LA UAT. \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & El ENCARGADO DE LA UAT documenta avances operativos o constancias de articulación con instancias académicas competentes y los relaciona con una solicitud. También registra la entrega efectiva del apoyo, que actualiza el estado a \textit{Entregada}; esto no constituye derivación automática ni aprobación curricular. \\ \hline
+\textbf{Disparador} & El ENCARGADO DE LA UAT necesita dejar constancia documental de una actuación de seguimiento sobre una solicitud. \\ \hline
+\textbf{Precondiciones} & \textbf{PRE-1.} La solicitud que requiere seguimiento se encuentra registrada en el SISTEMA. \textbf{PRE-2.} El ENCARGADO DE LA UAT está autorizado para documentar actuaciones relacionadas con esa solicitud (\texttt{AA-06}). \\ \hline
+\textbf{Postcondiciones} & \textbf{POST-1.} Queda documentada cronológicamente una actuación o entrega efectiva asociada a la solicitud. \textbf{POST-2.} Cuando se registra la entrega, el estado cambia a \textit{Entregada}. \textbf{POST-3.} El SISTEMA conserva la relación íntegra entre la actuación y la solicitud. \\ \hline
+\textbf{Garantía mínima} & El SISTEMA no incorpora la actuación como confirmada ni modifica los antecedentes de seguimiento previamente documentados si no se cumplen las condiciones de validación y confirmación (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El ENCARGADO DE LA UAT identifica una solicitud que requiere registro de seguimiento.
+\item El SISTEMA comprueba la existencia de la solicitud y la autorización del encargado. \texttt{[FA-01]} \texttt{[EX1]}
+\item El ENCARGADO DE LA UAT proporciona la información pertinente sobre el avance operativo, la entrega efectiva del apoyo o la resolución externa documentada.
+\item El SISTEMA comprueba las condiciones de registro que se definan \textbf{[TBD: catálogo de actuaciones y datos obligatorios $\rightarrow$ AA-08; AA-10]}.
+\item El ENCARGADO DE LA UAT verifica y confirma la actuación que desea documentar.
+\item El SISTEMA incorpora la constancia al expediente y, si se registró la entrega efectiva, actualiza el estado a \textit{Entregada}; después confirma el resultado.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- Los datos proporcionados no coinciden con ninguna solicitud disponible.} \textit{Paso de origen:} 2.
+\begin{enumerate}
+\item El SISTEMA indica al ENCARGADO DE LA UAT que los datos proporcionados no coinciden con ninguna solicitud disponible y solicita verificar la identificación.
+\item El ENCARGADO DE LA UAT ingresa nuevamente los datos de identificación de la solicitud.
+\item El flujo regresa al paso 2 del flujo normal.
+\end{enumerate}
+\textbf{FA-02 --- Registrar nota aclaratoria vinculada.} \textit{Paso de origen:} 3 o 4. Cuando se requiera aclarar una actuación previamente asentada, el ENCARGADO DE LA UAT registra una nota aclaratoria cronológica que referencia el registro de origen. El SISTEMA conserva intacto el registro original y vincula la nota sin permitir edición destructiva ni borrado (\texttt{RN-05}). \\ \hline
+\textbf{Excepciones} & \textbf{EX1 --- Solicitud inexistente o falta de autorización:} El actor carece de permisos para registrar seguimiento en esa solicitud; el SISTEMA impide el registro. \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de acuerdo (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-01} (actuaciones externas se documentan como constancia, no como transferencia ni aprobación curricular); \texttt{RN-02}; \texttt{RN-05} (inmutabilidad y rectificación mediante nota aclaratoria). \\ \hline
+\textbf{Supuestos y origen} & \textbf{[Supuesto]} Se autorizará un catálogo para actuaciones registrables y sus responsables (\texttt{AA-01}; \texttt{AA-06}; \texttt{AA-08}). \textbf{Origen:} \texttt{RU-05}; \texttt{NU-04}; \texttt{ES-02}; \texttt{OB-01} / \texttt{M-01}; \texttt{AL-02}; \texttt{RC-R03-01/02}; \texttt{E2-04}; \texttt{VAL-04}; \texttt{E2-18}; \texttt{VAL-18}. \\ \hline
+\end{longtable}
+}
+
+% --- CU-06 ---
+\Needspace{14\baselineskip}
+\subsubsection{CU-06 --- Consultar expediente}\label{cu:06}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-06} --- Consultar expediente. \\ \hline
+\textbf{Autoría y fecha} & Mitul Rebolledo Gallardo (12/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-02} ENCARGADO DE LA UAT. \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & El ENCARGADO DE LA UAT consulta los antecedentes y actuaciones pertinentes previamente documentados de una solicitud para dar continuidad a su atención (sin que ello constituya un expediente clínico ni sustituya los archivos institucionales del CENDHIU). \\ \hline
+\textbf{Disparador} & El ENCARGADO DE LA UAT necesita consultar los antecedentes documentados de una solicitud para continuar su atención. \\ \hline
+\textbf{Precondiciones} & \textbf{PRE-1.} Existe una solicitud registrada. \textbf{PRE-2.} El ENCARGADO DE LA UAT está autorizado para consultar antecedentes de esa solicitud (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Postcondiciones} & \textbf{POST-1.} El encargado dispone de los antecedentes documentados y autorizados que resultan pertinentes para la consulta. \textbf{POST-2.} La consulta no modifica ni elimina los antecedentes registrados. \\ \hline
+\textbf{Garantía mínima} & El SISTEMA no divulga antecedentes no autorizados ni altera los registros existentes (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El ENCARGADO DE LA UAT identifica la solicitud cuyos antecedentes necesita consultar.
+\item El SISTEMA comprueba la existencia de la solicitud y la autorización del encargado. \texttt{[EX1]}
+\item El ENCARGADO DE LA UAT solicita conocer las actuaciones y antecedentes previamente documentados.
+\item El SISTEMA recupera los antecedentes disponibles conforme a las restricciones de acceso. \texttt{[FA-01]}
+\item El SISTEMA presenta los antecedentes pertinentes y permitidos en orden cronológico.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- No existen antecedentes consultables.} \textit{Paso de origen:} 4.
+\begin{enumerate}
+\item El SISTEMA comunica que no se encontraron antecedentes de seguimiento consultables para esa solicitud.
+\item La consulta concluye sin crear información ni modificar la solicitud.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Excepciones} & \textbf{EX1 --- Solicitud inexistente o falta de autorización:} Ocurre en el paso 2. El SISTEMA impide divulgar datos del expediente. \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de acuerdo (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02} (protección de datos personales y restricción de acceso por perfil). \\ \hline
+\textbf{Supuestos y origen} & \textbf{[Supuesto]} Se determinarán los antecedentes pertinentes, sus plazos de conservación y las responsabilidades de acceso (\texttt{AA-06}; \texttt{AA-10}). \textbf{Origen:} \texttt{RU-03}; \texttt{NU-04}; \texttt{OB-01} / \texttt{M-01}; \texttt{AL-02}; \texttt{RC-R03-01/02}; \texttt{VAL-11}; \texttt{VAL-18}. Consultar antecedentes es distinto de registrar nuevas actuaciones (\texttt{CU-05}). \\ \hline
+\end{longtable}
+}
+
+% --- CU-12 ---
+\Needspace{14\baselineskip}
+\subsubsection{CU-12 --- Cerrar expediente de solicitud}\label{cu:12}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-12} --- Cerrar expediente de solicitud. \\ \hline
+\textbf{Autoría y fecha} & Equipo 12 (11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-02} ENCARGADO DE LA UAT. \\ \hline
+\textbf{Actores secundarios} & SISTEMA. \\ \hline
+\textbf{Descripción} & Formaliza el cierre administrativo del expediente una vez concluida la atención o validada la utilidad del apoyo (o tras quedar firme un estado terminal alternativo), asegurando que no existan acciones pendientes (\texttt{RN-03}). \\ \hline
+\textbf{Disparador} & El ENCARGADO DE LA UAT verifica que el expediente puede cerrarse administrativamente. \\ \hline
+\textbf{Precondiciones} & La solicitud está en estado \textit{Validada por persona beneficiaria}, \textit{Entregada} (sin pendientes activos), \textit{No viable operativamente} o \textit{Desistida por solicitante}, y no tiene acciones de seguimiento abiertas. \\ \hline
+\textbf{Postcondiciones} & El estado cambia a \textit{Cerrada}; se registra fecha y hora de cierre y el responsable; se bloquean modificaciones posteriores del expediente (\texttt{RN-03}; \texttt{RN-05}). \\ \hline
+\textbf{Garantía mínima} & Si existen acciones pendientes o el estado no habilita el cierre, el SISTEMA no cambia el estado ni bloquea el expediente. \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El ENCARGADO DE LA UAT identifica el expediente que propone cerrar.
+\item El SISTEMA verifica el estado habilitado y que no existan acciones de seguimiento abiertas.
+\item El SISTEMA presenta las condiciones de cierre para confirmación.
+\item El ENCARGADO DE LA UAT confirma el cierre administrativo.
+\item El SISTEMA cambia el estado a \textit{Cerrada}, registra fecha, hora y responsable, bloquea operaciones de creación o edición y conserva el acceso de consulta.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} & Si existen pendientes o el estado no habilita el cierre, el SISTEMA informa la condición incumplida y mantiene el expediente sin cambios. \\ \hline
+\textbf{Excepciones} & Si el ENCARGADO DE LA UAT no cuenta con autorización, el SISTEMA impide el cierre y no modifica el expediente. \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de ratificación (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-01}; \texttt{RN-02}; \texttt{RN-03}; \texttt{RN-05}. \\ \hline
+\textbf{Supuestos y origen} & \texttt{RU-12}; \texttt{OB-01}; \texttt{OB-03}; \texttt{AL-02}; \texttt{AL-04}. \\ \hline
+\end{longtable}
+}
+
+% --- CU-07 ---
+\subsection{Paquete 3: Articulación y Comunicaciones Institucionales}\label{sec:paquete-3-dru}
+\Needspace{14\baselineskip}
+\subsubsection{CU-07 --- Documentar comunicación sobre una solicitud}\label{cu:07}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-07} --- Documentar comunicación sobre una solicitud. \\ \hline
+\textbf{Autoría y fecha} & Wilma Martínez Ramírez (12/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-02} ENCARGADO DE LA UAT. \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & El ENCARGADO DE LA UAT registra una constancia de comunicación pertinente relacionada con una solicitud (en particular el aviso oportuno al personal docente para la preparación de apoyos, bajo criterios de minimización de datos y consentimiento cuando aplique) para apoyar la coordinación y el seguimiento. \\ \hline
+\textbf{Disparador} & El ENCARGADO DE LA UAT necesita dejar constancia documental de una comunicación relacionada con una solicitud. \\ \hline
+\textbf{Precondiciones} & \textbf{PRE-1.} Existe una solicitud registrada con la cual relacionar la comunicación. \textbf{PRE-2.} El ENCARGADO DE LA UAT está autorizado para documentar comunicaciones de esa solicitud (\texttt{AA-06}). \\ \hline
+\textbf{Postcondiciones} & \textbf{POST-1.} Se conserva una constancia de la comunicación relacionada con la solicitud. \textbf{POST-2.} El SISTEMA no presupone que la comunicación haya sido enviada automáticamente mediante el propio software. \\ \hline
+\textbf{Garantía mínima} & El SISTEMA no documenta como confirmada la comunicación ni altera las constancias previamente registradas si no se valida y confirma (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El ENCARGADO DE LA UAT identifica la solicitud con la que se relaciona una comunicación.
+\item El SISTEMA comprueba que la solicitud exista y que el encargado esté autorizado para documentar comunicaciones relacionadas con ella. \texttt{[FA-01]}
+\item El ENCARGADO DE LA UAT proporciona la información pertinente sobre la comunicación realizada (destinatario funcional, fecha, objeto pertinente y verificación de minimización de datos).
+\item El SISTEMA verifica las condiciones de registro aplicables \textbf{[TBD: campos obligatorios y reglas de privacidad $\rightarrow$ AA-06; AA-10]}.
+\item El ENCARGADO DE LA UAT verifica y confirma la información que desea dejar documentada.
+\item El SISTEMA asocia la constancia con la solicitud y confirma que quedó documentada.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- No se encuentra una solicitud que cumpla las condiciones de identificación y acceso.} \textit{Paso de origen:} 2.
+\begin{enumerate}
+\item El SISTEMA informa al ENCARGADO DE LA UAT que no pudo identificar una solicitud disponible para documentar la comunicación.
+\item El SISTEMA no registra ninguna constancia de comunicación.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Excepciones} & No se especificaron excepciones de fallo técnico separadas en esta versión (\texttt{AA-08}). \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de acuerdo (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02} (minimización de datos y consentimiento en comunicaciones con docentes; \texttt{VAL-09}; \texttt{VAL-12}). \\ \hline
+\textbf{Supuestos y origen} & \textbf{[Supuesto]} Se acordará qué comunicaciones deben documentarse, qué datos son pertinentes y quién puede acceder a ellos (\texttt{AA-06}; \texttt{AA-10}). \textbf{Origen:} \texttt{RU-06}; \texttt{NU-02}; \texttt{OB-02} / \texttt{M-02}; \texttt{AL-03}; \texttt{RC-P04-03}; \texttt{VAL-04}; \texttt{VAL-09}; \texttt{VAL-23}. Documentar una constancia no implica envío automático. \\ \hline
+\end{longtable}
+}
+
+% --- CU-08 ---
+\Needspace{14\baselineskip}
+\subsubsection{CU-08 --- Consultar comunicaciones de una solicitud}\label{cu:08}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-08} --- Consultar comunicaciones de una solicitud. \\ \hline
+\textbf{Autoría y fecha} & Santiago Navarro Pulido (12/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-01} SOLICITANTE y \texttt{AC-02} ENCARGADO DE LA UAT. \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & Un actor autorizado consulta las constancias de comunicaciones documentadas que le correspondan en relación con una solicitud, conforme a su perfil de acceso. \\ \hline
+\textbf{Disparador} & El actor solicita conocer las comunicaciones que tiene permitido consultar sobre una solicitud. \\ \hline
+\textbf{Precondiciones} & \textbf{PRE-1.} Existe una solicitud registrada. \textbf{PRE-2.} El actor tiene autorización verificable para consultar determinadas comunicaciones relacionadas con esa solicitud (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Postcondiciones} & \textbf{POST-1.} El actor recibe únicamente las constancias de comunicación documentadas que le están permitidas. \textbf{POST-2.} Ninguna comunicación es modificada como consecuencia de la consulta. \\ \hline
+\textbf{Garantía mínima} & Si la consulta no puede completarse o el actor no está autorizado, el SISTEMA no divulga comunicaciones fuera de los permisos del actor ni altera su contenido (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El actor identifica la solicitud cuyas comunicaciones necesita consultar.
+\item El SISTEMA verifica la relación del actor con la solicitud y sus permisos de consulta. \texttt{[EX1]}
+\item El actor solicita conocer las comunicaciones pertinentes.
+\item El SISTEMA identifica las constancias registradas que pueden ser comunicadas a ese actor. \texttt{[FA-01]}
+\item El SISTEMA proporciona únicamente la información autorizada.
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- No existen comunicaciones consultables para el actor.} \textit{Paso de origen:} 4.
+\begin{enumerate}
+\item El SISTEMA indica que no hay comunicaciones consultables disponibles para ese actor en la solicitud.
+\item Termina el caso de uso sin revelar constancias restringidas.
+\end{enumerate} \\ \hline
+\textbf{Excepciones} & \textbf{EX1 --- Falta de autorización sobre la solicitud:} El actor no tiene relación autorizada con la solicitud; el SISTEMA rechaza la consulta sin divulgar constancias. \\ \hline
+\textbf{Prioridad} & Media \textbf{[Propuesta]}; pendiente de acuerdo (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02} (protección de privacidad y segmentación de visibilidad por rol). \\ \hline
+\textbf{Supuestos y origen} & \textbf{[Supuesto]} Las comunicaciones consultables por el SOLICITANTE pueden ser distintas de las notas internas de coordinación de la UAT (\texttt{AA-06}; \texttt{AA-10}). \textbf{Origen:} \texttt{RU-07}, \texttt{RU-02} (parcial); \texttt{NU-02}/\texttt{NU-05}; \texttt{OB-02} / \texttt{M-02}; \texttt{AL-03}; \texttt{E2-09}; \texttt{VAL-09}; \texttt{E2-12}; \texttt{VAL-12}. No autoriza acceso indiscriminado a comunicaciones institucionales. \\ \hline
+\end{longtable}
+}
+
+% --- CU-09 ---
+\subsection{Paquete 4: Retroalimentación y Bitácora Agregada}\label{sec:paquete-4-dru}
+\Needspace{14\baselineskip}
+\subsubsection{CU-09 --- Registrar retroalimentación sobre un apoyo}\label{cu:09}
+{\small
+\begin{longtable}{@{}H{0.24\textwidth - 2\tabcolsep}P{0.76\textwidth - 2\tabcolsep}@{}}
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Atributo} & \textbf{Especificación} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{Identificación y nombre} & \texttt{CU-09} --- Registrar retroalimentación sobre un apoyo. \\ \hline
+\textbf{Autoría y fecha} & Mitul Rebolledo Gallardo (12/11/2026; revisado v1.0 el 11/12/2026). \\ \hline
+\textbf{Actor principal} & \texttt{AC-01} SOLICITANTE, en el escenario candidato en que coincide con la persona beneficiaria o cuenta con habilitación expresa para registrar su valoración (\texttt{AA-06}). \\ \hline
+\textbf{Actores secundarios} & No se identificaron actores secundarios directos en el DRU; por confirmar (\texttt{AA-06}). \\ \hline
+\textbf{Descripción} & El SOLICITANTE que recibió el apoyo comunica su valoración sobre la utilidad del apoyo entregado y, si corresponde, las observaciones o modificaciones necesarias para responder a sus necesidades. \\ \hline
+\textbf{Disparador} & El SOLICITANTE beneficiario desea comunicar si un apoyo entregado responde a sus necesidades o requiere modificaciones. \\ \hline
+\textbf{Precondiciones} & \textbf{PRE-1.} Existe un apoyo entregado relacionado con una solicitud identificable. \textbf{PRE-2.} La persona que comunica su valoración está habilitada y vinculada como beneficiaria de ese apoyo (\texttt{AA-06}). \\ \hline
+\textbf{Postcondiciones} & \textbf{POST-1.} Queda registrada una valoración u observación vinculada con el apoyo (sustentando la métrica \texttt{M-03}). \textbf{POST-2.} La retroalimentación no se interpreta por sí misma como aprobación curricular ni cierra automáticamente el caso si quedan acciones pendientes. \\ \hline
+\textbf{Garantía mínima} & Si no puede comprobarse la habilitación o no se confirma la valoración, el SISTEMA no considera recibida la retroalimentación, no modifica los registros previos del apoyo ni declara cerrado el caso (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{Flujo normal} &
+\begin{enumerate}
+\item El SOLICITANTE beneficiario identifica el apoyo entregado sobre el que desea proporcionar retroalimentación.
+\item El SISTEMA verifica que la persona esté vinculada y habilitada para registrar observaciones sobre ese apoyo. \texttt{[EX1]}
+\item El SOLICITANTE beneficiario comunica si el apoyo responde adecuadamente a sus necesidades. \texttt{[FA-01]}
+\item El SISTEMA comprueba que la retroalimentación se refiera al apoyo identificado y cumpla los criterios mínimos de registro.
+\item El SOLICITANTE beneficiario verifica y confirma la información que desea comunicar.
+\item El SISTEMA registra la valoración de utilidad, confirma su recepción y actualiza el estado a \textit{Validada por persona beneficiaria} (sin declarar concluida unilateralmente la atención si existen acciones pendientes).
+\item Termina el caso de uso.
+\end{enumerate} \\ \hline
+\textbf{Flujos alternativos} &
+\textbf{FA-01 --- El apoyo requiere modificaciones.} \textit{Paso de origen:} 3.
+\begin{enumerate}
+\item El SOLICITANTE beneficiario comunica las observaciones o modificaciones que considera necesarias para la adecuación del apoyo.
+\item El SISTEMA relaciona dichas observaciones con el apoyo identificado para su revisión iterativa.
+\item El flujo continúa en el paso 5 del flujo normal para confirmar y registrar la retroalimentación.
+\end{enumerate} \\ \hline
+\textbf{Excepciones} & \textbf{EX1 --- Actor no habilitado sobre el apoyo:} Si no puede comprobarse la vinculación de persona beneficiaria, el SISTEMA rechaza el registro. \\ \hline
+\textbf{Prioridad} & Alta \textbf{[Propuesta]}; pendiente de acuerdo (\texttt{AA-01}). \\ \hline
+\textbf{Reglas de negocio} & \texttt{RN-02}; \texttt{RN-03} (distinción entre validación de utilidad de un apoyo, aprobación curricular y encuesta general de satisfacción). \\ \hline
+\textbf{Supuestos y origen} & \textbf{[Supuesto]} Coinciden SOLICITANTE y PERSONA BENEFICIARIA. Si son personas distintas, el mecanismo de habilitación digital requiere definición (\texttt{AA-06}; \texttt{AA-08}). \textbf{Origen:} \texttt{RU-04}; \texttt{NU-03}; \texttt{OB-03} / \texttt{M-03}; \texttt{AL-04}; \texttt{RC-P03-02}; \texttt{RC-P05-01}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}. No debe confundirse con la encuesta de satisfacción (\texttt{AA-14}). \\ \hline
+\end{longtable}
+}
+
+\section{Escenarios candidatos y eventos del sistema}\label{sec:escenarios-eventos}
+
+\subsection{Escenarios candidatos de interacción}\label{sec:escenarios-candidatos}
+
+Los escenarios \texttt{ES-01} y \texttt{ES-02} representan ejemplos concretos de uso para explorar el comportamiento esperado en tareas de consulta y seguimiento. Estos escenarios no suplen flujos completos actor-sistema y se documentan como insumos para validación con los interesados.
+
+{\small
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.18\textwidth - 1.5\tabcolsep}
+  P{0.36\textwidth - 1.5\tabcolsep}
+  P{0.46\textwidth - 1.5\tabcolsep}@{}}
+\caption{Escenarios candidatos de interacción y asuntos pendientes asociados}\label{tab:escenarios-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Escenario / Origen} & \textbf{Acción de usuario deseada [Supuesto]} & \textbf{Respuesta del sistema y asuntos pendientes} \\
+\midrule
+\endfirsthead
+\caption[]{Escenarios candidatos de interacción y asuntos pendientes asociados (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Escenario / Origen} & \textbf{Acción de usuario deseada [Supuesto]} & \textbf{Respuesta del sistema y asuntos pendientes} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{ES-01}\newline Consultar estado y responsable\newline(\texttt{RU-01}; \texttt{CU-04}) &
+Un actor autorizado solicita consultar el estado documentado de una solicitud en su ciclo de vida y la persona o función responsable de su atención. &
+\textbf{[Supuesto]} El SISTEMA presenta el estado y el responsable documentados de la solicitud, conforme a los permisos del actor. \textbf{[TBD: actores autorizados, catálogo de estados, información visible y respuesta ante ausencia de responsable $\rightarrow$ AA-06; AA-08; AA-10]}. \\ \hline
+\textbf{ES-02}\newline Documentar seguimiento\newline(\texttt{RU-05}; \texttt{CU-05}) &
+El ENCARGADO DE LA UAT solicita registrar una actuación de seguimiento o articulación académica relacionada con una solicitud previamente registrada. &
+\textbf{[Supuesto]} El SISTEMA permite documentar la actuación y conservarla asociada cronológicamente con la solicitud correspondiente. \textbf{[TBD: catálogo de actuaciones permitidas, responsable autorizado, datos requeridos y condiciones de registro $\rightarrow$ AA-06; AA-08; AA-10]}. \\ \hline
+\end{longtable}
+}
+
+\subsection{Eventos externos y respuestas esperadas del sistema}\label{sec:eventos-respuestas}
+
+Siguiendo la Práctica 7 de Wiegers y Hokanson (2023), la Tabla~\ref{tab:eventos-dru} clasifica los eventos externos del dominio (eventos de negocio que disparan casos de uso y prácticas documentadas) y especifica la respuesta esperada del sistema. El identificador \texttt{EV-11} (solicitud de cancelación unilateral) fue retirado tras \texttt{VAL-20} y se conserva únicamente como referencia histórica. Los eventos temporales automatizados (como alertas preventivas al inicio de período en \texttt{AL-08}) se difieren a \textbf{v2.0+} sujetos a \texttt{AA-09}.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}
+  H{0.16\textwidth - 1.5\tabcolsep}
+  P{0.38\textwidth - 1.5\tabcolsep}
+  P{0.46\textwidth - 1.5\tabcolsep}@{}}
+\caption{Tabla de eventos externos y respuestas esperadas del sistema}\label{tab:eventos-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Clase de evento} & \textbf{Evento y condición relevante} & \textbf{Respuesta esperada y estado de validación} \\
+\midrule
+\endfirsthead
+\caption[]{Tabla de eventos externos y respuestas esperadas del sistema (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Clase de evento} & \textbf{Evento y condición relevante} & \textbf{Respuesta esperada y estado de validación} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{EV-01}\newline Evento de negocio candidato &
+El SOLICITANTE solicita registrar una nueva solicitud de apoyo mediante el sistema (\texttt{CU-01}; \texttt{RC-P03-01}; \texttt{SUP-02}) \textbf{[Supuesto]}. &
+El SISTEMA valida la información mínima proporcionada y, cuando cumple las condiciones establecidas, registra la solicitud en estado \textit{Registrada} y confirma el resultado. Campos y validaciones pendientes (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-10}; \texttt{VAL-02}; \texttt{VAL-12}; \texttt{VAL-23}). \\ \hline
+\textbf{EV-02}\newline Evento de negocio candidato &
+La PERSONA BENEFICIARIA (o solicitante habilitado) comunica mediante el sistema si el apoyo recibido responde a sus necesidades o requiere modificaciones (\texttt{CU-09}; \texttt{RC-P03-02}; \texttt{RC-P05-01}) \textbf{[Supuesto]}. &
+El SISTEMA registra la retroalimentación y la relaciona con el apoyo correspondiente, actualizando el estado a \textit{Validada por persona beneficiaria} sin cerrar unilateralmente si existen ajustes pendientes. Actores, datos y condiciones por confirmar (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}). \\ \hline
+\textbf{EV-03}\newline Evento de negocio candidato &
+El ENCARGADO DE LA UAT comunica al sistema el resultado confirmado de la evaluación de factibilidad operativa de una solicitud (\texttt{CU-02}; \texttt{RC-P04-01/02}) \textbf{[Supuesto]}. &
+El SISTEMA registra el resultado confirmado y, en caso de no viabilidad operativa, la justificación documentada. No determina por sí mismo la factibilidad ni aprueba ajustes curriculares (\texttt{AA-01}; \texttt{AA-06}; \texttt{AA-08}; \texttt{VAL-08}; \texttt{VAL-24}). \\ \hline
+\textbf{EV-04}\newline Evento del negocio documentado &
+La PERSONA BENEFICIARIA responde una encuesta de satisfacción después de recibir un servicio de la UAT (\texttt{RC-P10-01}). &
+Práctica documentada en la operación actual; no se establece una respuesta automática obligatoria del software ni se equipara con la comprobación de utilidad de \texttt{EV-02} (\texttt{AA-05}; \texttt{AA-14}; \texttt{VAL-19}). \\ \hline
+\textbf{EV-05}\newline Evento de negocio candidato &
+El SOLICITANTE solicita consultar el resultado de la revisión de factibilidad operativa de una solicitud registrada (\texttt{CU-03}) \textbf{[Supuesto]}. &
+El SISTEMA presenta el resultado documentado que el solicitante tenga permitido consultar. Si todavía no existe un resultado disponible, informa esa situación sin inventar una decisión (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{EV-06}\newline Evento de negocio candidato &
+Un ACTOR AUTORIZADO solicita consultar el estado documentado y los responsables relacionados con una solicitud registrada (\texttt{CU-04}) \textbf{[Supuesto]}. &
+El SISTEMA presenta el estado en el ciclo de vida y la información de responsables permitida para ese actor. Estados y permisos pendientes de definición (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{EV-07}\newline Evento de negocio candidato &
+El ENCARGADO DE LA UAT solicita registrar una actuación de seguimiento o articulación institucional relacionada con una solicitud (\texttt{CU-05}; \texttt{RC-R03-01/02}) \textbf{[Supuesto]}. &
+El SISTEMA registra la actuación confirmada y la vincula cronológicamente con la solicitud correspondiente, cuando se cumplen las condiciones de registro (\texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}; \texttt{VAL-04}; \texttt{VAL-18}). \\ \hline
+\textbf{EV-08}\newline Evento de negocio candidato &
+El ENCARGADO DE LA UAT solicita consultar los antecedentes de seguimiento de una solicitud (\texttt{CU-06}; \texttt{RC-R03-01/02}) \textbf{[Supuesto]}. &
+El SISTEMA presenta los antecedentes registrados que el encargado está autorizado a consultar, sin alterar su contenido (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{EV-09}\newline Evento de negocio candidato &
+El ENCARGADO DE LA UAT solicita documentar una constancia de comunicación pertinente relacionada con una solicitud (\texttt{CU-07}; \texttt{RC-P04-03}) \textbf{[Supuesto]}. &
+El SISTEMA registra la constancia de comunicación y la relaciona con la solicitud, verificando minimización de datos. Datos requeridos y condiciones pendientes (\texttt{AA-06}; \texttt{AA-10}; \texttt{VAL-09}; \texttt{VAL-23}). \\ \hline
+\textbf{EV-10}\newline Evento de negocio candidato &
+Un ACTOR AUTORIZADO solicita consultar las comunicaciones registradas de una solicitud (\texttt{CU-08}) \textbf{[Supuesto]}. &
+El SISTEMA presenta exclusivamente las constancias de comunicación que correspondan a sus permisos de consulta (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{EV-12}\newline Evento de negocio candidato &
+El SOLICITANTE titular registra expresamente el desistimiento voluntario de una solicitud propia no terminal (\texttt{CU-11}). &
+El SISTEMA verifica titularidad y estado, cambia la solicitud a \textit{Desistida por solicitante}, registra fecha y hora y conserva íntegros los registros previos (\texttt{RN-04}; \texttt{RN-05}). \\ \hline
+\textbf{EV-13}\newline Evento de negocio candidato &
+El ENCARGADO DE LA UAT formaliza el cierre de un expediente habilitado y sin acciones de seguimiento pendientes (\texttt{CU-12}). &
+El SISTEMA cambia el estado a \textit{Cerrada}, registra fecha, hora y responsable, bloquea nuevas modificaciones y conserva el acceso de consulta (\texttt{RN-03}; \texttt{RN-05}). \\ \hline
+\end{longtable}
+}
+
+\section{Análisis de representaciones, información y reglas de negocio}\label{sec:analisis-informacion-reglas}
+
+\subsection{Pregunta y hallazgo de cada representación de análisis}\label{sec:pregunta-hallazgo}
+
+De acuerdo con Wiegers y Hokanson (2023, Práctica 11), cada modelo o representación de requisitos debe responder a una pregunta analítica específica y producir hallazgos accionables para evitar diagramas meramente decorativos.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}
+  H{0.18\textwidth - 1.5\tabcolsep}
+  P{0.27\textwidth - 1.5\tabcolsep}
+  P{0.55\textwidth - 1.5\tabcolsep}@{}}
+\caption{Pregunta analítica y hallazgo de cada representación empleada en el DRU}\label{tab:pregunta-hallazgo}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Representación} & \textbf{Pregunta que responde} & \textbf{Hallazgo y decisión para la especificación} \\
+\midrule
+\endfirsthead
+\caption[]{Pregunta analítica y hallazgo de cada representación empleada en el DRU (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Representación} & \textbf{Pregunta que responde} & \textbf{Hallazgo y decisión para la especificación} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{CU-N01}\newline (Negocio) &
+¿Cómo se recibe y atiende actualmente una solicitud de apoyo en la UAT? &
+La UAT recibe peticiones por canales diversos y atiende necesidades según su naturaleza. Quien solicita no siempre es la persona beneficiaria. Debe distinguirse la \textit{Solicitud de Material o Servicio Técnico} (Flujo A) de la \textit{Solicitud de Ajuste Razonable Curricular} (Flujo B). El registro digital sigue siendo candidato (\texttt{RC-P03-01}; \texttt{VAL-02}; \texttt{VAL-12}; \texttt{VAL-23}; \texttt{AA-05}; \texttt{AA-13}). \\ \hline
+\textbf{CU-N02}\newline (Negocio) &
+¿Cómo revisa la persona beneficiaria un apoyo recibido? &
+La evidencia respalda la participación directa de la persona beneficiaria para comprobar la utilidad real del apoyo, mediante revisión iterativa con la UAT y el profesorado. Esta retroalimentación no equivale a aprobación curricular ni a cierre automático (\texttt{RC-P03-02}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}; \texttt{RN-03}; \texttt{AA-08}). \\ \hline
+\textbf{CU-01}\newline (Sistema candidato) &
+¿Cómo podría el SOLICITANTE registrar una solicitud mediante el software sin barreras documentales? &
+Propone captura de datos mínimos, validación, vista previa y confirmación (\texttt{SUP-02}). La entrevista respalda la recepción multicanal y la identificación de necesidades, pero no aprueba aún el canal digital. Deben concretarse campos obligatorios y reglas de representación (\texttt{RU-08}; \texttt{OB-04}; \texttt{AL-01}; \texttt{AA-05}; \texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{CU-02}\newline (Sistema candidato) &
+¿Cómo podría el ENCARGADO DE LA UAT documentar la evaluación de factibilidad operativa? &
+La UAT analiza posibilidades técnicas y ofrece alternativas; el caso de uso formaliza el dictamen confirmado y el motivo fundamentado de no viabilidad (\texttt{FA-01}). Delimita estrictamente la factibilidad operativa frente a la aprobación curricular (\texttt{RU-09}; \texttt{OB-04}; \texttt{AL-01}; \texttt{RN-01}; \texttt{VAL-08}; \texttt{VAL-17}; \texttt{VAL-24}). \\ \hline
+\textbf{CU-03}\newline (Propuesta) &
+¿Cómo podría el SOLICITANTE conocer el resultado documentado de factibilidad operativa? &
+Flujo de consulta de solo lectura sobre el dictamen de factibilidad. Requiere confirmar mecanismos de identificación del solicitante y visibilidad de motivos (\texttt{RU-01}; \texttt{OB-01}; \texttt{AL-02}; \texttt{VAL-04}; \texttt{VAL-18}; \texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{CU-04, CU-05, CU-06 y ES-01/ES-02} &
+¿Qué consultas y registros se requieren para dar seguimiento y continuidad entre períodos? &
+\texttt{CU-04} consulta estado general y responsables (distinto de \texttt{CU-03}); \texttt{CU-05} registra actuaciones de seguimiento y articulación externa; \texttt{CU-06} consulta el historial cronológico. Atienden la dispersión documental, sujetos a catálogo de estados (\texttt{OB-01}; \texttt{AL-02}; \texttt{VAL-04}; \texttt{VAL-18}; \texttt{AA-08}). \\ \hline
+\textbf{CU-07 y CU-08}\newline (Sistema candidato) &
+¿Cómo documentar y consultar comunicaciones oportunas sin vulnerar la privacidad? &
+\texttt{CU-07} registra constancias de aviso pertinente (sin obligar envío automático desde el software) y \texttt{CU-08} restringe su lectura por rol, aplicando minimización de datos y consentimiento (\texttt{OB-02}; \texttt{AL-03}; \texttt{RN-02}; \texttt{VAL-04}; \texttt{VAL-09}; \texttt{VAL-12}). \\ \hline
+\textbf{CU-09}\newline (Sistema candidato) &
+¿Cómo registrar la valoración de utilidad de la persona beneficiaria? &
+Permite registrar conformidad o solicitud de modificaciones sobre un apoyo entregado, vinculándolo a \texttt{OB-03} / \texttt{M-03} y \texttt{AL-04}. Requiere confirmar la vinculación actor-beneficiario cuando un tercero presentó la solicitud (\texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{AA-06}). \\ \hline
+\textbf{Eventos EV-01--EV-10, EV-12--EV-13} &
+¿Qué acontecimientos del dominio disparan respuestas del sistema? &
+Distingue eventos de negocio digitales candidatos (\texttt{EV-01--EV-03}, \texttt{EV-05--EV-10}, \texttt{EV-12--EV-13}) de prácticas documentadas no automatizadas (\texttt{EV-04} encuesta de satisfacción). Retira \texttt{EV-11} (cancelación) tras \texttt{VAL-20} y difiere eventos temporales (\texttt{AL-08}) a v2.0+ (\texttt{AA-09}). \\ \hline
+\textbf{Inventario conceptual T2.1} &
+¿Qué significan los conceptos clave del dominio y qué atributos permanecen abiertos? &
+Establece fronteras semánticas claras entre solicitud técnica, solicitud curricular, factibilidad operativa, estado en el ciclo de vida, actuación de seguimiento y validación de utilidad, evitando inventar reglas no aprobadas (\texttt{AA-01}; \texttt{AA-05}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{QC-01--QC-04} &
+¿Qué atributos de calidad son observables y verificables? &
+Delimita accesibilidad y autonomía (\texttt{QC-01}), facilidad de uso (\texttt{QC-02}) y privacidad/control de acceso (\texttt{QC-04}) como requisitos de calidad del producto, manteniendo la oportunidad de atención (\texttt{QC-03}) como atributo del proceso operativo hasta acordar plazos (\texttt{AA-07}; \texttt{AA-10}; \texttt{AA-11}). \\ \hline
+\end{longtable}
+}
+
+\subsection{Inventario conceptual de información del dominio}\label{sec:inventario-informacion}
+
+Siguiendo la Práctica 8 de Wiegers y Hokanson (2023), se identifican los conceptos de información que manipula el dominio sin fijar estructuras físicas de almacenamiento, señalando los atributos pendientes de definición institucional (\texttt{AA-05} a \texttt{AA-10}).
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}
+  H{0.23\textwidth - 1.5\tabcolsep}
+  P{0.31\textwidth - 1.5\tabcolsep}
+  P{0.46\textwidth - 1.5\tabcolsep}@{}}
+\caption{Inventario conceptual de información del dominio}\label{tab:inventario-informacion}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Concepto de información} & \textbf{Uso y relación en casos de uso} & \textbf{Evidencia y decisiones pendientes} \\
+\midrule
+\endfirsthead
+\caption[]{Inventario conceptual de información del dominio (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Concepto de información} & \textbf{Uso y relación en casos de uso} & \textbf{Evidencia y decisiones pendientes} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Solicitud de Material o Servicio Técnico} &
+Entrada de \texttt{CU-N01} y \texttt{CU-01} (\texttt{EV-01}); flujo operativo A (atención discreta y finita). &
+Petición recibida por medios presenciales o electrónicos (\texttt{RC-P03-01}; \docFortySeven{}). No equivale a solicitud curricular (\texttt{VAL-02}; \texttt{VAL-23}; \texttt{AA-13}). \\ \hline
+\textbf{Solicitud de Ajuste Razonable Curricular} &
+Entrada de \texttt{CU-01} y objeto de articulación longitudinal en \texttt{CU-05}/\texttt{CU-06}; flujo operativo B. &
+Sujeta a competencia normativa de entidades académicas, Tutoría, PUEI, CENDHIU y Consejo Técnico (\docThirtyOne{}; \docFortySix{}; \texttt{AA-01}; \texttt{AA-05}). \\ \hline
+\textbf{Solicitud registrada en el sistema [Supuesto]} &
+Objeto central de \texttt{CU-01} a \texttt{CU-08}; insumo agregado para bitácora (\texttt{AL-05}). &
+Definir identificador único, campos mínimos obligatorios, reglas de representación y estados (\texttt{AA-05}; \texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{Necesidad expresada} &
+Descripción proporcionada por el solicitante en \texttt{CU-01}; antecedente en \texttt{CU-N01}. &
+La UAT indaga necesidades concretas sin exigir certificado médico (\texttt{RC-P03-01}; \texttt{SUP-02}). Campos y criterios de minimización pendientes (\texttt{AA-10}; \texttt{VAL-12}). \\ \hline
+\textbf{Resultado de factibilidad operativa [Supuesto]} &
+Salida documentada en \texttt{CU-02} y consultada en \texttt{CU-03}; categoriza viabilidad técnica. &
+Incluye confirmación humana explícita y fundamento obligatorio en caso de no viabilidad (\texttt{FA-01}). Criterios operativos por validar (\texttt{AA-01}; \texttt{AA-08}; \texttt{VAL-17}; \texttt{VAL-24}). \\ \hline
+\textbf{Estado de solicitud en ciclo de vida [Supuesto]} &
+Atributo transversal consultado en \texttt{CU-04} y actualizado en \texttt{CU-02}, \texttt{CU-05} y \texttt{CU-09}. &
+DRN v1.0 propone 8 estados (incluidos \textit{No viable operativamente} y \textit{Desistida por solicitante}). Reglas formales de transición pendientes (\texttt{AA-06}; \texttt{AA-08}). \\ \hline
+\textbf{Actuación de seguimiento / articulación [Supuesto]} &
+Registro cronológico creado en \texttt{CU-05} y consultado en \texttt{CU-06} (\texttt{ES-02}; \texttt{NU-04}; \texttt{RU-03}; \texttt{RU-05}). &
+Documenta acciones técnicas o resoluciones emitidas por instancias académicas competentes (\texttt{RC-R03-01/02}; \texttt{VAL-18}; \texttt{AA-06}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{Constancia de comunicación pertinente [Supuesto]} &
+Registro documental creado en \texttt{CU-07} y consultado en \texttt{CU-08} (\texttt{AL-03}; \texttt{OB-02}). &
+Acredita aviso oportuno al docente con datos mínimos necesarios (\texttt{RC-P04-03}; \texttt{VAL-04}; \texttt{VAL-09}). Destinatarios, contenido y canal por definir (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{Apoyo entregado y retroalimentación de utilidad} &
+Objeto de \texttt{CU-N02} y \texttt{CU-09} (\texttt{EV-02}; \texttt{OB-03} / \texttt{M-03}; \texttt{AL-04}). &
+Valoración de utilidad y observaciones de modificación por la persona beneficiaria (\texttt{RC-P03-02}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{AA-08}). \\ \hline
+\textbf{Registro agregado en bitácora electrónica [Propuesta]} &
+Insumo estadístico anonimizado para medición de \texttt{M-01}--\texttt{M-04} (\texttt{AL-05}; \texttt{RU-10}). &
+Consolida demanda, tiempos y utilidad sin exponer datos personales (\docFortySeven{}, Sec.~8; \texttt{AA-03}; \texttt{AA-07}; \texttt{AA-14}). \\ \hline
+\textbf{Antecedentes y datos personales} &
+Información tratada en los flujos digitales y sujeta a minimización y control de acceso. &
+Categorías, fundamento jurídico, consentimiento, plazos de conservación y supresión sujetos a dictamen de la CUTAI (\docEleven{}; \texttt{RG-02}; \texttt{DEP-02}; \texttt{AA-10}). \\ \hline
+\end{longtable}
+}
+
+\subsection{Catálogo de reglas de negocio}\label{sec:reglas-negocio}
+
+De conformidad con Wiegers y Hokanson (2023, Práctica 16), las reglas de negocio representan políticas institucionales, restricciones normativas y principios operativos del dominio que existen con independencia del software y gobiernan el comportamiento de los casos de uso.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.10\textwidth - 1.5\tabcolsep}
+  P{0.22\textwidth - 1.5\tabcolsep}
+  P{0.46\textwidth - 1.5\tabcolsep}
+  P{0.22\textwidth - 1.5\tabcolsep}@{}}
+\caption{Catálogo de reglas de negocio y restricciones normativas del dominio}\label{tab:reglas-negocio}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Nombre de la regla} & \textbf{Enunciado normativo u operativo} & \textbf{Origen y casos de uso} \\
+\midrule
+\endfirsthead
+\caption[]{Catálogo de reglas de negocio y restricciones normativas del dominio (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Nombre de la regla} & \textbf{Enunciado normativo u operativo} & \textbf{Origen y casos de uso} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{RN-01} &
+Competencia institucional y frontera operativa &
+La evaluación de factibilidad operativa y los servicios técnicos realizados por la UAT no equivalen a la aprobación institucional de un ajuste razonable curricular. Las resoluciones académicas corresponden exclusivamente a las autoridades de las entidades académicas, Tutoría, Enlace PUEI, CENDHIU o H. Consejo Técnico conforme a la normativa universitaria vigente; el sistema no aprueba ni deriva automáticamente solicitudes. &
+\docThirtyOne{}, arts.~2 y 9--18; \docFortyFive{}; \docFortySix{}; \texttt{RG-01}; \texttt{VAL-05}; \texttt{VAL-07}; \texttt{VAL-08}. Aplica a \texttt{CU-02}, \texttt{CU-05}. \\ \hline
+\textbf{RN-02} &
+Protección de datos personales y minimización &
+El tratamiento de información personal debe respetar la legislación aplicable en materia de protección de datos personales en posesión de sujetos obligados y los criterios de la CUTAI. Se aplica el principio de minimización: el registro inicial no exige certificados médicos ni diagnósticos clínicos (\texttt{SUP-02}), y las comunicaciones al personal docente se limitan a los datos pertinentes para preparar el apoyo con consentimiento del estudiantado. &
+\docEleven{}, arts.~3, 7, 10--20 y 25--27; \docFortySix{}, Anexo~6; \texttt{RG-02}; \texttt{SUP-02}; \texttt{VAL-09}; \texttt{VAL-12}. Aplica a \texttt{CU-01}--\texttt{CU-09}. \\ \hline
+\textbf{RN-03} &
+Validación participativa de utilidad vs. cierre o encuesta &
+La retroalimentación proporcionada por la persona beneficiaria permite comprobar si un apoyo responde a sus necesidades o requiere modificaciones iterativas, pero no constituye por sí misma una aprobación curricular institucional, no establece una regla universal de cierre automático del expediente y no se equipara con la encuesta general de satisfacción de la UAT. &
+\texttt{RC-P03-02}; \texttt{RC-P05-01}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}; \texttt{VAL-19}; \texttt{AA-08}; \texttt{AA-14}. Aplica a \texttt{CU-09}. \\ \hline
+\textbf{RN-04} &
+Prohibición de cancelación unilateral por la UAT &
+La UAT no cancela solicitudes por decisión unilateral. Una solicitud únicamente puede concluir de manera alternativa por \textit{No viable operativamente} (cuando la UAT documenta una imposibilidad técnica u operativa fundamentada) o por \textit{Desistida por solicitante} (cuando la persona solicitante manifiesta su decisión de no continuar). &
+DRN v1.0, Sec.~2.2 y 2.4; \texttt{VAL-20}; \texttt{AA-05}; \texttt{AA-08}. Aplica a \texttt{CU-02} y ciclo de vida general. \\ \hline
+\textbf{RN-05} &
+Inmutabilidad de registros y rectificación mediante notas aclaratorias &
+Ningún registro asentado en el expediente (solicitudes, dictámenes, actuaciones, comunicaciones o valoraciones) puede eliminarse ni sobrescribirse destructivamente; toda corrección se documenta como una nota aclaratoria cronológica vinculada al registro de origen para garantizar integridad y auditoría, conforme a la LGPDPPSO. &
+\docEleven{}; integridad y trazabilidad del expediente. Aplica a \texttt{CU-01}, \texttt{CU-05}, \texttt{CU-06}, \texttt{CU-11} y \texttt{CU-12}. \\ \hline
+\end{longtable}
+}
+
+\subsection{Distinciones conceptuales que deben mantenerse}\label{sec:diferencias-mantener}
+
+Para evitar ambigüedades semánticas durante el diseño y la especificación detallada, la Tabla~\ref{tab:diferencias-dru} fija las fronteras conceptuales críticas del dominio.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}H{0.34\textwidth - 2\tabcolsep}P{0.66\textwidth - 2\tabcolsep}@{}}
+\caption{Distinciones conceptuales obligatorias en el análisis del dominio}\label{tab:diferencias-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Par de conceptos a distinguir} & \textbf{Hallazgo y decisión de modelado} \\
+\midrule
+\endfirsthead
+\caption[]{Distinciones conceptuales obligatorias en el análisis del dominio (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Par de conceptos a distinguir} & \textbf{Hallazgo y decisión de modelado} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Servicio técnico UAT} $\neq$ \textbf{Ajuste razonable curricular} &
+La UAT atiende servicios técnicos finitos (Braille, impresión 3D, adaptación de formatos, revisión de accesibilidad); el ajuste razonable curricular exige gestión longitudinal de la trayectoria académica con participación de autoridades educativas y normativas (\texttt{RC-P01-01}; \docThirtyOne{}; \docFortySix{}; DRN v1.0, Sec.~1.1). \\ \hline
+\textbf{Validación de utilidad del apoyo} $\neq$ \textbf{Aprobación curricular} $\neq$ \textbf{Encuesta de satisfacción} &
+La validación con la persona beneficiaria (\texttt{CU-09}; \texttt{M-03}) verifica adecuación funcional y permite ajustes iterativos; la aprobación curricular compete a instancias académicas (\texttt{RN-01}); la encuesta de satisfacción (\texttt{EV-04}) mide percepción general del servicio (\texttt{VAL-03}; \texttt{VAL-19}; \texttt{AA-14}). \\ \hline
+\textbf{Persona beneficiaria} $\neq$ \textbf{Actor solicitante del software} &
+La persona beneficiaria puede recibir apoyos sin operar directamente el sistema cuando un docente o tercero presenta la solicitud en su favor (\texttt{RC-P03-01/02}; \texttt{VAL-02}; \texttt{AA-06}). \\ \hline
+\textbf{Registro de actuación externa} $\neq$ \textbf{Canalización automática} &
+El sistema documenta mediante \texttt{CU-05} las resoluciones emitidas por PUEI, CENDHIU, Tutoría o Consejo Técnico, pero no turna ni deriva automáticamente trámites hacia otras dependencias (\texttt{VAL-07}; \texttt{VAL-18}; DRN v1.0, Sec.~2.4). \\ \hline
+\textbf{No viabilidad operativa} $\neq$ \textbf{Cancelación unilateral} &
+La imposibilidad técnica fundamentada se documenta como estado terminal alternativo \textit{No viable operativamente}; la UAT nunca cancela unilateralmente una petición (\texttt{VAL-20}; \texttt{RN-04}). \\ \hline
+\end{longtable}
+}
+
+\section{Necesidades de calidad observables y preguntas de validación}\label{sec:calidad}
+
+\subsection{Preocupaciones de calidad observables}\label{sec:preocupaciones-calidad}
+
+De acuerdo con Wiegers y Hokanson (2023, Práctica 9), se especifican las preocupaciones de calidad relevantes para el dominio con escalas y métricas propuestas. \texttt{QC-01}, \texttt{QC-02} y \texttt{QC-04} corresponden directamente a atributos de calidad del producto software (\texttt{RQ-01}, \texttt{RQ-02} y \texttt{RQ-04} en el DRS v1.0), mientras que \texttt{QC-03} se conserva como atributo de oportunidad del proceso institucional asociado a \texttt{OB-02} / \texttt{M-02}.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.18\textwidth - 1.5\tabcolsep}
+  P{0.44\textwidth - 1.5\tabcolsep}
+  P{0.38\textwidth - 1.5\tabcolsep}@{}}
+\caption{Preocupaciones de calidad observables, métricas propuestas y evidencia}\label{tab:calidad-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Atributo} & \textbf{Escala y medida propuestas} & \textbf{Umbral pendiente y evidencia} \\
+\midrule
+\endfirsthead
+\caption[]{Preocupaciones de calidad observables, métricas propuestas y evidencia (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID / Atributo} & \textbf{Escala y medida propuestas} & \textbf{Umbral pendiente y evidencia} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{QC-01}\newline Accesibilidad y autonomía \textbf{[Candidata]} &
+\textbf{Escala:} Número de intervenciones de terceros necesarias para completar una tarea esencial del sistema mediante tecnología de asistencia (lectores de pantalla, navegación por teclado). \textbf{Medida:} Prueba observada participativa con personas usuarias y registro de intervenciones (conformidad WCAG). &
+\textbf{[TBD: tareas críticas y máximo de intervenciones aceptable $\rightarrow$ Coordinación UAT y personas beneficiarias; AA-11]}. Evidencia: \texttt{E-03}; \texttt{E-06}; \texttt{E-09}; \texttt{E-10}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-25}; \texttt{RG-03}. \\ \hline
+\textbf{QC-02}\newline Facilidad de uso \textbf{[Candidata]} &
+\textbf{Escala:} Valoración percibida en escala ordinal de 1 a 5 mediante instrumento uniforme del equipo. \textbf{Medida:} Ejecución de tareas representativas de prueba y cuestionario posterior por clase de usuario. &
+\textbf{[TBD: criterio de aceptación, interpretación y perfiles $\rightarrow$ Coordinación UAT y Product Champions; AA-06; AA-11]}. Evidencia: \texttt{E-06}; \texttt{RC-P03-02}; \texttt{VAL-06}; \texttt{VAL-23}. \\ \hline
+\textbf{QC-03}\newline Oportunidad de atención \textbf{[Proceso]} &
+\textbf{Escala:} Horas o días hábiles transcurridos entre la recepción de la solicitud y el aviso pertinente al personal docente o disponibilidad del apoyo. \textbf{Medida:} Contraste de marcas temporales registradas por tipo de solicitud y urgencia. &
+\textbf{[TBD: clasificación de urgencia y plazos aceptables $\rightarrow$ Coordinación operativa UAT e instancias académicas; AA-07]}. Evidencia: \texttt{RC-P05-01}; \texttt{RC-R02-03}; \texttt{VAL-04}; \texttt{VAL-15}; \texttt{OB-02} / \texttt{M-02}. \\ \hline
+\textbf{QC-04}\newline Privacidad y protección de datos personales &
+\textbf{Escala:} Porcentaje de intentos de consulta o modificación no autorizada de datos personales impedidos durante pruebas de control de acceso. \textbf{Medida:} Matriz de pruebas de autorización por rol y verificación de minimización de datos (\texttt{SUP-02}). &
+\textbf{[TBD: perfiles, categorías de datos, matriz de permisos y criterios de prueba $\rightarrow$ CUTAI y Coordinación UAT; AA-06; AA-10]}. Evidencia: \docEleven{}; \texttt{RG-02}; \texttt{VAL-09}; \texttt{VAL-12}. \\ \hline
+\end{longtable}
+}
+
+\subsection{Preguntas de calidad para el próximo contacto institucional}\label{sec:preguntas-calidad}
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.09\textwidth - 1.5\tabcolsep}
+  P{0.57\textwidth - 1.5\tabcolsep}
+  P{0.34\textwidth - 1.5\tabcolsep}@{}}
+\caption{Preguntas de calidad para validación con destinatarios institucionales}\label{tab:preguntas-calidad}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Pregunta de calidad} & \textbf{Destinatario propuesto} \\
+\midrule
+\endfirsthead
+\caption[]{Preguntas de calidad para validación con destinatarios institucionales (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Pregunta de calidad} & \textbf{Destinatario propuesto} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{PQ-01} &
+¿Qué tareas esenciales del producto deberán ejecutarse autónomamente con tecnologías de asistencia (lectores de pantalla, navegación por teclado) y cuál es el umbral aceptable de asistencia de terceros? &
+Coordinación UAT y representantes del estudiantado con discapacidad (\texttt{AA-11}; \texttt{RG-03}). \\ \hline
+\textbf{PQ-02} &
+¿Qué tareas representativas e indicadores de facilidad de uso se emplearán para evaluar la adopción del sistema por solicitantes, docentes y personal de la UAT? &
+Product Champions propuestos y coordinación del proyecto (\texttt{AA-06}; \texttt{AA-11}). \\ \hline
+\textbf{PQ-03} &
+¿Qué criterios operativos definen la urgencia de una solicitud y qué plazos mínimos de anticipación resultan aceptables para notificar al personal docente (\texttt{M-02})? &
+Coordinación operativa UAT e instancias académicas competentes (\texttt{AA-07}). \\ \hline
+\textbf{PQ-04} &
+¿Qué perfiles operarán directamente el software en v1.0 (solicitantes, estudiantado beneficiario, personal de la UAT, servicio social) y qué operaciones podrá realizar cada perfil? &
+Autoridad responsable del proceso, Coordinación UAT y representantes beneficiarios (\texttt{AA-06}). \\ \hline
+\textbf{PQ-05} &
+¿Qué datos mínimos por solicitud son estrictamente necesarios bajo el principio de minimización, qué permisos de consulta aplican a cada rol y cómo se auditará el rechazo a accesos no autorizados? &
+CUTAI, responsables institucionales de datos y Coordinación UAT (\texttt{AA-06}; \texttt{AA-10}; \texttt{RG-02}). \\ \hline
+\end{longtable}
+}
+
+\section{Gestión de requisitos, asuntos abiertos y trazabilidad}\label{sec:trazabilidad-asuntos}
+
+\subsection{Cadena de trazabilidad bidireccional DRN -- DRU -- DRS}\label{sec:cadena-trazabilidad}
+
+De conformidad con Wiegers y Beatty (2013, cap.~29) y Wiegers y Hokanson (2023, Práctica 11), la Tabla~\ref{tab:trazabilidad-dru} documenta la cadena completa desde los objetivos de negocio, métricas y elementos de alcance del DRN v1.0 hasta las necesidades de usuario (\texttt{NU}), requisitos de usuario (\texttt{RU}), representaciones del DRU (\texttt{CU}, \texttt{ES}, \texttt{EV}), requisitos de software del DRS v1.0 (\texttt{RS}) y evidencia empírica o normativa.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.03}
+\begin{longtable}{@{}
+  H{0.15\textwidth - 1.6\tabcolsep}
+  H{0.13\textwidth - 1.6\tabcolsep}
+  H{0.15\textwidth - 1.6\tabcolsep}
+  H{0.17\textwidth - 1.6\tabcolsep}
+  P{0.40\textwidth - 1.6\tabcolsep}@{}}
+\caption{Matriz de trazabilidad bidireccional entre DRN v1.0, DRU v1.0 y DRS v1.0}\label{tab:trazabilidad-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{DRN v1.0}\newline\textbf{(OB/M/AL)} & \textbf{Necesidad y}\newline\textbf{Req. Usuario} & \textbf{Represen-}\newline\textbf{tación}\newline\textbf{DRU v1.0} & \textbf{Requisitos}\newline\textbf{DRS v1.0} & \textbf{Evidencia y cobertura} \\
+\midrule
+\endfirsthead
+\caption[]{Matriz de trazabilidad bidireccional entre DRN v1.0, DRU v1.0 y DRS v1.0 (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{DRN v1.0}\newline\textbf{(OB/M/AL)} & \textbf{Necesidad y}\newline\textbf{Req. Usuario} & \textbf{Represen-}\newline\textbf{tación}\newline\textbf{DRU v1.0} & \textbf{Requisitos}\newline\textbf{DRS v1.0} & \textbf{Evidencia y cobertura} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{OB-04 / M-04;}\newline\textbf{OB-01 / M-01;}\newline\textbf{AL-01} &
+\texttt{NU-03} (parcial) $\rightarrow$ \texttt{RU-08} &
+\texttt{CU-01}; \texttt{EV-01}; \texttt{CU-N01} &
+\texttt{RS-01-01} a \texttt{RS-01-05} &
+\texttt{RC-P03-01}; \texttt{VAL-02}; \texttt{VAL-12}; \texttt{VAL-23}; \texttt{SUP-02}. Registro digital candidato; campos pendientes (\texttt{AA-05}; \texttt{AA-08}; \texttt{AA-10}). \\ \hline
+\textbf{OB-04 / M-04;}\newline\textbf{OB-01 / M-01;}\newline\textbf{AL-01} &
+\texttt{NU-06} $\rightarrow$ \texttt{RU-09} &
+\texttt{CU-02}; \texttt{EV-03}; \texttt{CU-N01} &
+\texttt{RS-02-01} a \texttt{RS-02-06} &
+\texttt{RC-P04-01/02}; \texttt{VAL-08}; \texttt{VAL-17}; \texttt{VAL-24}. Dictamen de factibilidad operativa candidato (\texttt{AA-01}; \texttt{AA-08}). \\ \hline
+\textbf{OB-01 / M-01;}\newline\textbf{AL-02} &
+\texttt{NU-01} $\rightarrow$ \texttt{RU-01} &
+\texttt{CU-03}, \texttt{CU-04}; \texttt{ES-01}; \texttt{EV-05}, \texttt{EV-06} &
+\texttt{RS-03-01} a \texttt{RS-03-04}; \texttt{RS-04-01} a \texttt{RS-04-04} &
+\texttt{VAL-04}; \texttt{VAL-18}. Consulta de estado y responsables propuesta; catálogo de estados y permisos pendientes (\texttt{AA-06}; \texttt{AA-08}). \\ \hline
+\textbf{OB-01 / M-01;}\newline\textbf{AL-02} &
+\texttt{NU-04} $\rightarrow$ \texttt{RU-05} &
+\texttt{CU-05}; \texttt{ES-02}; \texttt{EV-07} &
+\texttt{RS-05-01} a \texttt{RS-05-04} &
+\texttt{RC-R03-01/02}; \texttt{VAL-04}; \texttt{VAL-18}. Registro de actuaciones de seguimiento candidato (\texttt{AA-06}; \texttt{AA-08}). \\ \hline
+\textbf{OB-01 / M-01;}\newline\textbf{AL-02} &
+\texttt{NU-04} $\rightarrow$ \texttt{RU-03} &
+\texttt{CU-06}; \texttt{EV-08} &
+\texttt{RS-06-01} a \texttt{RS-06-04} &
+\texttt{RC-R03-01/02}; \texttt{VAL-11}; \texttt{VAL-18}. Consulta cronológica de expediente candidato; retención y permisos pendientes (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{OB-02 / M-02;}\newline\textbf{AL-03} (parcial) &
+\texttt{NU-02} $\rightarrow$ \texttt{RU-02} &
+\texttt{CU-04}, \texttt{CU-08} &
+\texttt{RS-04-01} a \texttt{RS-04-04}; \texttt{RS-08-01} a \texttt{RS-08-04} &
+\texttt{VAL-04}; \texttt{VAL-09}. Cobertura parcial de visibilidad para coordinación académica (\texttt{AA-01}; \texttt{AA-06}). \\ \hline
+\textbf{OB-02 / M-02;}\newline\textbf{AL-03} &
+\texttt{NU-02} $\rightarrow$ \texttt{RU-06} &
+\texttt{CU-07}; \texttt{EV-09} &
+\texttt{RS-07-01} a \texttt{RS-07-03} &
+\texttt{RC-P04-03}; \texttt{VAL-04}; \texttt{VAL-09}; \texttt{VAL-23}. Registro de constancia de comunicación pertinente (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{OB-02 / M-02;}\newline\textbf{AL-03} &
+\texttt{NU-02}/\texttt{NU-05} $\rightarrow$ \texttt{RU-07} &
+\texttt{CU-08}; \texttt{EV-10} &
+\texttt{RS-08-01} a \texttt{RS-08-04} &
+\texttt{E-14}; \texttt{VAL-09}; \texttt{VAL-12}; \texttt{VAL-15}. Consulta segmentada de comunicaciones autorizadas (\texttt{AA-06}; \texttt{AA-10}). \\ \hline
+\textbf{OB-03 / M-03;}\newline\textbf{AL-04} &
+\texttt{NU-03} $\rightarrow$ \texttt{RU-04} &
+\texttt{CU-09}; \texttt{EV-02}; \texttt{CU-N02} &
+\texttt{RS-09-01} a \texttt{RS-09-04} &
+\texttt{RC-P03-02}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}. Necesidad respaldada; canal digital y vinculación actor-beneficiario por validar (\texttt{AA-06}; \texttt{AA-08}). \\ \hline
+\textbf{OB-01--OB-04;}\newline\textbf{M-01--M-04;}\newline\textbf{AL-05} &
+\texttt{NU-07} $\rightarrow$ \texttt{RU-10} &
+Bitácora electrónica y reportes agregados &
+\texttt{RS-11-01} a \texttt{RS-11-03} &
+\docFortySeven{}, Sec.~8.1--8.2; \texttt{VAL-14}; \texttt{VAL-19}; \texttt{VAL-21}. Incorporado en v1.0 MVP; indicadores y fuentes por confirmar (\texttt{AA-03}; \texttt{AA-07}; \texttt{AA-14}). \\ \hline
+\textbf{OB-01;}\newline\textbf{AL-01; AL-02} &
+\texttt{RU-11} &
+\texttt{CU-11}; \texttt{EV-12} &
+\texttt{RS-12-01} a \texttt{RS-12-03} &
+Desistimiento voluntario únicamente por la persona titular; preservación íntegra del expediente (\texttt{RN-04}; \texttt{RN-05}). \\ \hline
+\textbf{OB-01; OB-03;}\newline\textbf{AL-02; AL-04} &
+\texttt{RU-12} &
+\texttt{CU-12}; \texttt{EV-13} &
+\texttt{RS-13-01} a \texttt{RS-13-03} &
+Cierre administrativo sujeto a cero acciones pendientes y a estado habilitado (\texttt{RN-03}; \texttt{RN-05}). \\ \hline
+\end{longtable}
+}
+
+\noindent\textit{Nota sobre alcance diferido a v2.0+.} Los elementos \textbf{AL-06} (seguimiento longitudinal entre períodos), \textbf{AL-07} (catálogo abierto de servicios y guías de accesibilidad) y \textbf{AL-08} (alertas preventivas al inicio de período escolar) del DRN v1.0 quedan fuera de los casos de uso activos de v1.0 y se incorporarán en iteraciones posteriores una vez resueltos \texttt{AA-01}, \texttt{AA-02}, \texttt{AA-06}, \texttt{AA-08} y \texttt{AA-09}.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}
+  H{0.20\textwidth - 1.5\tabcolsep}
+  P{0.24\textwidth - 1.5\tabcolsep}
+  P{0.26\textwidth - 1.5\tabcolsep}
+  P{0.30\textwidth - 1.5\tabcolsep}@{}}
+\caption{Trazabilidad de reglas de negocio y preocupaciones de calidad entre DRU y DRS}\label{tab:trazabilidad-reglas-calidad}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Elemento} & \textbf{Relación en el DRU v1.0} & \textbf{Relación en el DRS v1.0} & \textbf{Fuente y asunto abierto} \\
+\midrule
+\endfirsthead
+\caption[]{Trazabilidad de reglas de negocio y preocupaciones de calidad entre DRU y DRS (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Elemento} & \textbf{Relación en el DRU v1.0} & \textbf{Relación en el DRS v1.0} & \textbf{Fuente y asunto abierto} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{RN-01} Competencia institucional &
+\texttt{CU-02}, \texttt{CU-05}; \texttt{NU-06}; \texttt{RU-09} &
+\texttt{RS-02-01}--\texttt{RS-02-06}; \texttt{RS-05-01}--\texttt{RS-05-04}; Sec.~2.4 &
+\docThirtyOne{}; \docFortyFive{}; \docFortySix{}; \texttt{RG-01}; \texttt{VAL-08}; \texttt{AA-01}. \\ \hline
+\textbf{RN-02} Protección de datos personales &
+\texttt{CU-01}--\texttt{CU-09}; \texttt{QC-04} &
+\texttt{RQ-04} y requisitos de autorización (\texttt{RS-xx-01}) &
+\docEleven{}; \texttt{RG-02}; \texttt{SUP-02}; \texttt{VAL-09}; \texttt{VAL-12}; \texttt{AA-06}; \texttt{AA-10}. \\ \hline
+\textbf{RN-03} Revisión de apoyos &
+\texttt{CU-09}; \texttt{NU-03}; \texttt{RU-04} &
+\texttt{RS-09-01}--\texttt{RS-09-04}; Sec.~2.4 &
+\texttt{RC-P03-02}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-10}; \texttt{VAL-11}; \texttt{AA-08}; \texttt{AA-14}. \\ \hline
+\textbf{RN-04} No cancelación unilateral &
+\texttt{CU-02} (\texttt{FA-01}); ciclo de estados &
+\texttt{RS-02-05}; Sec.~2.4 y Sec.~4.1 &
+DRN v1.0, Sec.~2.2 y 2.4; \texttt{VAL-20}; \texttt{AA-05}; \texttt{AA-08}. \\ \hline
+\textbf{RN-05} Inmutabilidad y notas aclaratorias &
+\texttt{CU-01} (\texttt{FA-02}); \texttt{CU-05} (\texttt{FA-02}); \texttt{CU-11}; \texttt{CU-12} &
+\texttt{RS-01-05}; \texttt{RS-05-04}; \texttt{RS-12-03}; \texttt{RS-13-03}; \texttt{DD-21} &
+\docEleven{}; integridad, trazabilidad y auditoría de registros. \\ \hline
+\textbf{QC-01} Accesibilidad y autonomía &
+Calidad transversal (\texttt{PQ-01}) &
+\texttt{RQ-01}; Sec.~5.1 (Interfaz de usuario) &
+\texttt{RG-03}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-25}; \texttt{AA-11}. \\ \hline
+\textbf{QC-02} Facilidad de uso &
+Calidad transversal (\texttt{PQ-02}) &
+\texttt{RQ-02} &
+\texttt{VAL-06}; \texttt{VAL-23}; \texttt{AA-06}; \texttt{AA-11}. \\ \hline
+\textbf{QC-03} Oportunidad de atención &
+\texttt{OB-02} / \texttt{M-02}; atributo del proceso (\texttt{PQ-03}) &
+Sec.~6.4 (atributo operativo del proceso, sin \texttt{RQ} de rendimiento fijado) &
+\texttt{VAL-04}; \texttt{VAL-15}; \texttt{AA-07}. \\ \hline
+\textbf{QC-04} Privacidad y control de acceso &
+Calidad transversal (\texttt{PQ-05}) &
+\texttt{RQ-04}; Sec.~4.4 (Retención y privacidad) &
+\docEleven{}; \texttt{RG-02}; \texttt{VAL-09}; \texttt{VAL-12}; \texttt{AA-06}; \texttt{AA-10}. \\ \hline
+\end{longtable}
+}
+
+\subsection{Asuntos abiertos priorizados (consolidados con DRN v1.0)}\label{sec:asuntos-abiertos-dru}
+
+La Tabla~\ref{tab:asuntos-abiertos-dru} recoge los asuntos abiertos relevantes para los requisitos de usuario, empleando exactamente la numeración consolidada \textbf{AA-01} a \textbf{AA-14} del Apéndice A del DRN v1.0.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}
+  H{0.08\textwidth - 1.5\tabcolsep}
+  P{0.58\textwidth - 1.5\tabcolsep}
+  P{0.34\textwidth - 1.5\tabcolsep}@{}}
+\caption{Asuntos abiertos del DRN v1.0 con impacto directo en el DRU v1.0}\label{tab:asuntos-abiertos-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Decisión o evidencia faltante} & \textbf{Destinatario institucional} \\
+\midrule
+\endfirsthead
+\caption[]{Asuntos abiertos del DRN v1.0 con impacto directo en el DRU v1.0 (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{ID} & \textbf{Decisión o evidencia faltante} & \textbf{Destinatario institucional} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{AA-01} &
+Identificar al patrocinador del proyecto y a la autoridad universitaria competente para aprobar alcance, prioridades, requisitos, cambios, aceptación y delimitación de competencias sobre los ajustes curriculares (\docThirtyOne{}; \docFortyFive{}; \texttt{VAL-05}; \texttt{VAL-07}). &
+Autoridades universitarias competentes / patrocinador por identificar. \\ \hline
+\textbf{AA-02} &
+Determinar frecuencia y causas documentadas de discontinuidad de apoyos entre períodos, experiencias educativas o docentes (\texttt{VAL-04}; \texttt{VAL-18}). &
+Entidades académicas, personal docente y estudiantado. \\ \hline
+\textbf{AA-03} &
+Identificar registros históricos autorizados que permitan medir el seguimiento y construir la bitácora agregada (\texttt{AL-05}) sin revelar datos personales (\texttt{VAL-14}; \texttt{VAL-21}). &
+UAT, coordinaciones PUEI y responsables de registros. \\ \hline
+\textbf{AA-05} &
+Confirmar el alcance propuesto (\texttt{AL-01}--\texttt{AL-08}, con \texttt{AL-01}--\texttt{AL-05} en v1.0 MVP) y las funciones digitales autorizadas, manteniendo excluida la cancelación unilateral (\texttt{VAL-07}; \texttt{VAL-16}; \texttt{VAL-20}). &
+Patrocinador, Coordinación UAT y responsables institucionales. \\ \hline
+\textbf{AA-06} &
+Confirmar las clases de usuario que operarán directamente el software, mecanismos de identificación sin barreras (\texttt{SUP-02}), representación cuando solicitante $\neq$ persona beneficiaria, restricciones del servicio social y permisos por operación (\texttt{VAL-02}; \texttt{VAL-03}; \texttt{VAL-09}; \texttt{VAL-23}). &
+Patrocinador, responsables del proceso y responsables tecnológicos. \\ \hline
+\textbf{AA-07} &
+Acordar población elegible, fuentes, períodos de corte, líneas base, metas para \texttt{M-01} a \texttt{M-04} y plazos de oportunidad asociados a \texttt{QC-03} (\texttt{VAL-14}; \texttt{VAL-15}; \texttt{VAL-21}). &
+Patrocinador y responsables autorizados de registros. \\ \hline
+\textbf{AA-08} &
+Definir el catálogo definitivo de estados (8 estados propuestos en DRN v1.0), transiciones, criterios de factibilidad operativa, validación de utilidad, no viabilidad y desistimiento (\texttt{RN-01}; \texttt{RN-03}; \texttt{RN-04}; \texttt{VAL-10}; \texttt{VAL-11}; \texttt{VAL-17}; \texttt{VAL-24}). &
+Responsables del proceso, UAT y personas beneficiarias. \\ \hline
+\textbf{AA-09} &
+Determinar si en versiones posteriores (v2.0+) existirán eventos temporales automáticos (\texttt{AL-08}) o integraciones institucionales y bajo qué protocolos (\texttt{VAL-04}; \texttt{VAL-07}; \texttt{VAL-18}). &
+Responsables del proceso y DGTI / responsables tecnológicos. \\ \hline
+\textbf{AA-10} &
+Definir categorías de datos personales, finalidades, fundamento jurídico, consentimiento, matriz de acceso por rol y plazos de retención/supresión (\docEleven{}; \texttt{RG-02}; \texttt{DEP-02}; \texttt{VAL-09}; \texttt{VAL-12}). &
+CUTAI y autoridad institucional del proceso. \\ \hline
+\textbf{AA-11} &
+Concretar la participación voluntaria y representación de personas beneficiarias y Product Champions para validar accesibilidad (\texttt{QC-01}) y facilidad de uso (\texttt{QC-02}) (\texttt{RG-03}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{VAL-25}). &
+Coordinación UAT, PUEI y facilitación docente. \\ \hline
+\textbf{AA-12} &
+Acordar criterios y autoridad responsable para la aprobación formal de los criterios de aceptación y de las versiones del DRN, DRU y DRS (\texttt{VAL-07}). &
+Patrocinador por identificar. \\ \hline
+\textbf{AA-13} &
+Confirmar la delimitación operativa entre ajustes razonables curriculares y servicios técnicos generales o solicitudes externas atendidas por la UAT (\texttt{VAL-16}; \texttt{VAL-17}; \texttt{VAL-22}). &
+Patrocinador y Coordinación UAT. \\ \hline
+\textbf{AA-14} &
+Determinar el significado operativo y aprovechamiento estadístico agregado de las encuestas de satisfacción actuales (\texttt{EV-04}), manteniéndolas diferenciadas de la validación de utilidad (\texttt{CU-09}) (\texttt{RC-P10-01}; \texttt{VAL-14}; \texttt{VAL-19}; \texttt{VAL-21}). &
+UAT y responsables autorizados de registros. \\ \hline
+\end{longtable}
+}
+
+\subsection{Consistencia con DRN v1.0 y control de integridad}\label{sec:consistencia-drn}
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}
+  H{0.20\textwidth - 1.5\tabcolsep}
+  P{0.40\textwidth - 1.5\tabcolsep}
+  P{0.40\textwidth - 1.5\tabcolsep}@{}}
+\caption{Verificación de consistencia del DRU v1.0 respecto al DRN v1.0}\label{tab:consistencia-drn}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Aspecto verificado} & \textbf{Resultado del cotejo con DRN v1.0} & \textbf{Acción aplicada en DRU v1.0} \\
+\midrule
+\endfirsthead
+\caption[]{Verificación de consistencia del DRU v1.0 respecto al DRN v1.0 (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Aspecto verificado} & \textbf{Resultado del cotejo con DRN v1.0} & \textbf{Acción aplicada en DRU v1.0} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objetivos y métricas} &
+DRN v1.0 incorpora \textbf{OB-04} y \textbf{M-04} para el registro central y evaluación de factibilidad operativa, además de \textbf{OB-01--OB-03} y \textbf{M-01--M-03}. &
+Actualizada toda la trazabilidad de \texttt{NU-06}, \texttt{RU-08}, \texttt{RU-09}, \texttt{CU-01} y \texttt{CU-02} hacia \texttt{OB-04} / \texttt{M-04} y \texttt{OB-01} / \texttt{M-01}. \\ \hline
+\textbf{Reordenamiento de alcance (\texttt{AL-01--AL-08})} &
+DRN v1.0 reordena el MVP en \texttt{AL-01} (registro/factibilidad), \texttt{AL-02} (consulta estado/antecedentes), \texttt{AL-03} (notificación docente), \texttt{AL-04} (validación utilidad) y \texttt{AL-05} (bitácora/reportes agregados), difiriendo \texttt{AL-06--AL-08} a v2.0+. &
+Reasignados todos los vínculos \texttt{AL} en necesidades, requisitos de usuario, casos de uso y matriz de trazabilidad; incorporado \texttt{NU-07} y \texttt{RU-10} para cubrir \texttt{AL-05}. \\ \hline
+\textbf{Corrección de defectos internos de v0.9} &
+En v0.9 la celda de \texttt{RU-03} remitía erróneamente a \texttt{NU-03}/\texttt{CU-01}, \texttt{RU-08} omitía su vínculo de alcance y coexistían menciones a v0.9 y v0.10. &
+Corregida la trazabilidad de \texttt{RU-03} (\texttt{NU-04}, \texttt{CU-06}, \texttt{AL-02}) y \texttt{RU-08} (\texttt{NU-03}, \texttt{CU-01}, \texttt{AL-01}); unificada la versión a \textbf{v1.0}. \\ \hline
+\textbf{Retiro de cancelación unilateral (\texttt{VAL-20})} &
+La UAT no cancela solicitudes unilateralmente; el DRN v1.0 establece los estados terminales alternativos \textit{No viable operativamente} y \textit{Desistida por solicitante}. &
+Formalizada \texttt{RN-04}; \texttt{CU-10} y \texttt{EV-11} se conservan exclusivamente como identificadores históricos retirados sin reutilización. \\ \hline
+\end{longtable}
+}
+
+\subsection{Revisión de calidad del DRU}\label{sec:revision-cuatro-preguntas}
+
+{\small
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}H{0.38\textwidth - 2\tabcolsep}P{0.62\textwidth - 2\tabcolsep}@{}}
+\caption{Verificación de criterios de calidad de requisitos de usuario}\label{tab:cuatro-preguntas}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Criterio / Pregunta de verificación} & \textbf{Resultado en el DRU v1.0} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Criterio / Pregunta de verificación} & \textbf{Resultado en el DRU v1.0} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\textbf{¿Cada necesidad importante tiene usuario o interesado identificable?} &
+Sí. Todas las necesidades (\texttt{NU-01} a \texttt{NU-07}) están vinculadas a interesados documentados y clases de usuario candidatas (\texttt{AC-01}, \texttt{AC-02}); la confirmación de acceso directo por perfil se rastrea en \texttt{AA-06}. \\ \hline
+\textbf{¿Cada necesidad y requisito se sostiene en evidencia verificable?} &
+Sí. Cada elemento cita registros comunes (\texttt{RC-...}), entrevistas (\texttt{E-...}, \texttt{E2-...}), observaciones (\texttt{VAL-...}) o normativa (\texttt{DOC-...}), diferenciando explícitamente los planteamientos candidatos mediante \textbf{[Propuesta]} y \textbf{[Supuesto]}. \\ \hline
+\textbf{¿Cada representación aporta análisis y trazabilidad?} &
+Sí. La Sección~\ref{sec:pregunta-hallazgo} explicita la pregunta analítica y el hallazgo de cada modelo, y la Tabla~\ref{tab:trazabilidad-dru} garantiza trazabilidad bidireccional completa con el DRN v1.0 y el DRS v1.0. \\ \hline
+\textbf{¿El DRU especifica necesidades de usuario y no diseño interno?} &
+Sí. Los enunciados \texttt{RU-01} a \texttt{RU-10} y los casos de uso \texttt{CU-01} a \texttt{CU-09} describen interacciones y resultados observables sin imponer arquitectura, motores de base de datos, pantallas definitivas ni integraciones no aprobadas. \\ \hline
+\end{longtable}
+}
+
+\clearpage
+\appendix
+\section{Glosario del dominio}\label{ap:glosario-dru}
+
+El glosario reúne los términos normativos, institucionales y operativos del dominio, conciliados con el Apéndice B del DRN v1.0 (Wiegers y Hokanson, 2023, Práctica 17).
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.03}
+\begin{longtable}{@{}
+  H{0.21\textwidth - 2\tabcolsep}
+  P{0.49\textwidth - 2\tabcolsep}
+  P{0.30\textwidth - 2\tabcolsep}@{}}
+\caption{Glosario de términos normativos, institucionales y operativos}\label{tab:glosario-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Término} & \textbf{Definición o estado} & \textbf{Fuente} \\
+\midrule
+\endfirsthead
+\caption[]{Glosario de términos normativos, institucionales y operativos (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Término} & \textbf{Definición o estado} & \textbf{Fuente} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Persona con discapacidad} &
+Aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás. &
+\docOne{}, art.~1. \\ \hline
+\textbf{Ajustes razonables} &
+Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar el goce o ejercicio de los derechos humanos y universitarios en condiciones de igualdad. &
+\docOne{}, art.~2; \docThirtyOne{}, art.~2, fracc.~II; \docFortyFive{}, nota~1. \\ \hline
+\textbf{Solicitud de Material o Servicio Técnico} &
+Petición de atención técnica discreta y finita (impresión Braille, modelos 3D, revisión de accesibilidad, adaptación de documentos o asesoría sobre herramientas). No equivale a una solicitud de ajuste razonable curricular. &
+\texttt{RC-P03-01}; \texttt{RC-P04-01}; \docFortySeven{}; DRN v1.0, Sec.~1.1. \\ \hline
+\textbf{Solicitud de Ajuste Razonable Curricular} &
+Petición de gestión longitudinal del caso académico de una persona a lo largo de su trayectoria, con actuaciones de distintas instancias y continuidad entre períodos, experiencias educativas y docentes. &
+\docThirtyOne{}, arts.~2 y 9--18; \docFortySix{}, Sec.~4--5; DRN v1.0, Sec.~1.1. \\ \hline
+\textbf{Persona beneficiaria} &
+Persona a quien está destinado un apoyo y cuyas necesidades y retroalimentación permiten valorar su utilidad. No necesariamente coincide con quien presenta la solicitud. &
+\texttt{RC-P03-02}; \texttt{RC-P08-02}; \texttt{VAL-03}; \texttt{VAL-06}. \\ \hline
+\textbf{Solicitante} &
+Persona que presenta una solicitud de apoyo ante la UAT o mediante el sistema candidato (\texttt{AC-01}). Puede coincidir con la persona beneficiaria o representarla (\texttt{AA-06}). &
+\texttt{RC-P03-01}; \texttt{VAL-02}; \texttt{CU-01}. \\ \hline
+\textbf{Encargado de la UAT} &
+Actor operativo candidato (\texttt{AC-02}) responsable de revisar la factibilidad operativa de solicitudes, documentar seguimiento y registrar comunicaciones pertinentes. &
+\texttt{CU-02}; \texttt{CU-05}--\texttt{CU-07}; \texttt{AA-01}; \texttt{AA-06}. \\ \hline
+\textbf{Factibilidad operativa} &
+Valoración de las posibilidades de atención de una solicitud considerando su naturaleza, los recursos disponibles y las capacidades de la UAT. No equivale a aprobación curricular (\texttt{RN-01}). &
+\texttt{RC-P04-01/02}; \texttt{CU-02}; \texttt{VAL-08}; \texttt{VAL-24}. \\ \hline
+\textbf{Validación del apoyo} &
+Comprobación participativa realizada con la persona beneficiaria para determinar si un material o apoyo responde a sus necesidades o requiere modificaciones (\texttt{CU-09}). No equivale a aprobación curricular ni a encuesta de satisfacción. &
+\texttt{RC-P03-02}; \texttt{RC-P05-01}; \texttt{VAL-03}; \texttt{VAL-06}; \texttt{RN-03}. \\ \hline
+\textbf{Seguimiento académico} &
+Verificación de necesidades y continuidad de respuestas académicas tras la atención a lo largo de la trayectoria escolar, distinta del seguimiento clínico. &
+\texttt{RC-R03-02}; DRN v1.0, Apéndice~B. \\ \hline
+\textbf{Actuación de seguimiento} &
+Acción operativa o constancia de resolución institucional documentada en el expediente de una solicitud (\texttt{CU-05}) para preservar continuidad. &
+\texttt{CU-05}; \texttt{CU-06}; \texttt{RC-R03-01/02}. \\ \hline
+\textbf{Expediente de solicitud} &
+Conjunto cronológico de antecedentes, dictámenes, comunicaciones y actuaciones documentados respecto a una solicitud (\texttt{CU-06}). &
+\texttt{CU-06}; \texttt{AA-06}; \texttt{AA-10}. \\ \hline
+\textbf{Comunicación pertinente} &
+Aviso documentado relacionado con una solicitud (como la notificación oportuna al docente) limitado a los datos mínimos necesarios para preparar el apoyo (\texttt{CU-07}, \texttt{CU-08}). &
+\texttt{RC-P04-03}; \texttt{RN-02}; \texttt{VAL-09}; \texttt{VAL-12}. \\ \hline
+\textbf{Bitácora electrónica de servicios} &
+Registro cronológico anonimizado de atenciones, tiempos de respuesta y resultados agregados para medición de indicadores en la UAT y coordinaciones PUEI (\texttt{AL-05}). &
+\docFortySeven{}, Sec.~8.1--8.2; DRN v1.0, Sec.~2.1. \\ \hline
+\textbf{No viable operativamente} &
+Estado terminal alternativo que documenta una imposibilidad técnica u operativa fundamentada por la UAT. No equivale a cancelación unilateral (\texttt{RN-04}). &
+\texttt{VAL-20}; \texttt{AA-08}; DRN v1.0, Sec.~2.2. \\ \hline
+\textbf{Desistida por solicitante} &
+Estado terminal alternativo que documenta la decisión de la persona solicitante de no continuar con el trámite. &
+\texttt{VAL-20}; \texttt{AA-08}; DRN v1.0, Sec.~2.2. \\ \hline
+\textbf{Encuesta de satisfacción} &
+Instrumento recomendado al finalizar un servicio de la UAT para valorar la atención general brindada. No sustituye la validación de utilidad de un apoyo (\texttt{CU-09}). &
+\texttt{RC-P10-01}; \texttt{VAL-19}; \texttt{AA-14}. \\ \hline
+\textbf{UAT / PUEI / CENDHIU / CUTAI / CTAIE} &
+Instancias universitarias con atribuciones técnicas, de inclusión, desarrollo integral, transparencia/protección de datos y escolaridad descritas en el marco normativo de la UV. &
+\docEleven{}; \docThirtyOne{}; \docFortyFive{}; \docFortySix{}; \docFortySeven{}. \\ \hline
+\textbf{DUA / PIAR / DIAC} &
+Referencias conceptuales de propuesta académica (\docFiftyOne{}, pp.~30--31 y 203). No constituyen normas institucionales vigentes; se descartan formatos obligatorios de diagnóstico clínico por privacidad (\texttt{SUP-02}). &
+\docFiftyOne{}; DRN v1.0, Apéndice~B. \\ \hline
+\end{longtable}
+}
+
+\clearpage
+\section{Fuentes, validez del expediente y marco normativo}\label{ap:fuentes-dru}
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.04}
+\begin{longtable}{@{}P{0.22\textwidth - 1\tabcolsep}P{0.78\textwidth - 1\tabcolsep}@{}}
+\caption{Fuentes documentales, evidencia empírica y referencias metodológicas}\label{tab:fuentes-dru}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Clave / Fuente} & \textbf{Identificación, alcance y validez} \\
+\midrule
+\endfirsthead
+\caption[]{Fuentes documentales, evidencia empírica y referencias metodológicas (continuación)}\\
+\toprule
+\rowcolor{AzulClaro}
+\textbf{Clave / Fuente} & \textbf{Identificación, alcance y validez} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{DRN v1.0} &
+Documento de Requisitos del Negocio --- Equipo 12, versión v1.0 (11/12/2026). Fuente rectora de visión, objetivos (\texttt{OB-01--OB-04}), métricas (\texttt{M-01--M-04}), alcance (\texttt{AL-01--AL-08}), ciclo de vida, riesgos (\texttt{RG-01--RG-03}), supuestos (\texttt{SUP-01--SUP-04}), dependencias (\texttt{DEP-01--DEP-04}) y asuntos abiertos (\texttt{AA-01--AA-14}). \\ \hline
+\texttt{RC-...} &
+\texttt{RS\_RegistroComun\_UAT\_2026-10-21\_plantilla.docx}; registro común de entrevista con la UAT, pendiente de ratificación formal. \\ \hline
+\texttt{E-01--E-19} &
+Evidencias primarias de la primera sesión de elicitación con personal de la UAT (22/10/2026). \\ \hline
+\texttt{E2-01--E2-25} y \texttt{VAL-01--VAL-25} &
+Fragmentos identificados de la segunda entrevista y observaciones de validación de alcance con la UAT (PY-09, noviembre de 2026). \\ \hline
+\docOne{} &
+Convención sobre los Derechos de las Personas con Discapacidad (ONU, 2006), arts.~1--2. \\ \hline
+\docEleven{} &
+Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20/03/2025, reforma 14/11/2025). \\ \hline
+\docThirtyOne{}, \docThirtyTwo{}, \docThirtyThree{}, \docThirtyFour{}, \docThirtySix{} &
+Normativa universitaria de la UV: Reglamento para la Inclusión de Personas con Discapacidad, Reglamento Interno de la FEI, Estatuto General (compendio 2026), Estatuto de los Alumnos y Reglamento del Sistema Institucional de Tutorías. \\ \hline
+\docFortyFive{}, \docFortySix{}, \docFortySeven{}, \docFortyEight{} &
+Instrumentos operativos de inclusión UV: Acuerdos CTAIE (2023), Protocolo para el Alumnado con Discapacidad (2024), Guía de uso de las UAT (2024) y Lineamientos para la inclusión (2019). \\ \hline
+\docFiftyOne{} &
+Tesina FEI sobre ajustes razonables curriculares (2023): referencia conceptual de contraste; se descartan formatos obligatorios de certificación clínica por incompatibilidad con \texttt{SUP-02} y \texttt{RG-02}. \\ \hline
+\textbf{Marco metodológico} &
+Wiegers, K. y Beatty, J. (2013). \textit{Software Requirements} (3.\textsuperscript{a} ed.). Microsoft Press (caps.~5, 6, 8, 9, 12, 13, 14, 17 y 29); Wiegers, K. y Hokanson, C. (2023). \textit{Software Requirements Essentials}. Addison-Wesley (Prácticas 1--20). \\ \hline
+\end{longtable}
+}
+
+\end{document}
