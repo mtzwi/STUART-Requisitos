@@ -1,6 +1,11 @@
 # Fdb version 4
-["pdflatex"] 1797146960.74748 "DRU_Equipo12.tex" "DRU_Equipo12.pdf" "DRU_Equipo12" 1797146967.15641 0
-  "C:/Users/aleja/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1796689388 121421 986c656c18d5dae14116b93751df729f ""
+["pdflatex"] 1797332217.84382 "DRU_Equipo12.tex" "DRU_Equipo12.pdf" "DRU_Equipo12" 1797332225.70954 0
+  "../Modelos/DRU/dru_arquitectura_paquetes.png" 1797305202 17459 50dd7caca76ade930ac586826ee809ac ""
+  "../Modelos/DRU/dru_casos_uso_pk01.png" 1797298045 53156 93f3719c77f310720b5f16dc84977484 ""
+  "../Modelos/DRU/dru_casos_uso_pk02.png" 1797298540 26933 7dcbb354152fcaa55399a51f7fc90b40 ""
+  "../Modelos/DRU/dru_casos_uso_pk03.png" 1797299437 38575 2bf4e66b58cf4706d9924d34181ce1f3 ""
+  "../Modelos/DRU/dru_diagrama_transicion_estados.png" 1797309064 45133 f1dbab3c3809c75cd2ca16ffb613d7b4 ""
+  "C:/Users/aleja/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1797325113 121421 986c656c18d5dae14116b93751df729f ""
   "C:/Users/aleja/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1796671885 13426957 658ab217c4741e6feaffbadc33f2ace1 ""
   "C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ec.enc" 1525740614 2457 aaabbccba4df2a7f7371410ee4e075a3 ""
   "C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ts1.enc" 1525740614 3124 3813fd4c981d99822890a2861b0d274c ""
@@ -95,10 +100,10 @@
   "C:/Users/aleja/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/aleja/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/aleja/AppData/Local/Programs/MiKTeX/tex/latex/xurl/xurl.sty" 1641733940 4675 e4b8c405820368c2dfb03526e16d725a ""
-  "DRU_Equipo12.aux" 1797146966 20382 6e7b556d3c1e8dd0dc2e5ae26bbe5fa3 "pdflatex"
-  "DRU_Equipo12.out" 1797146966 10033 ba87ffd261e95cb1ae78cce12a167a05 "pdflatex"
-  "DRU_Equipo12.tex" 1797146892 246511 6233db4a3a3e7d40d9bb8e51353f23f2 ""
-  "DRU_Equipo12.toc" 1797146966 4858 761b9127afdebd2e584b3dc49ec30ad0 "pdflatex"
+  "DRU_Equipo12.aux" 1797332224 22101 4ec8adbf0c3dd56834bcddba4a3e8e74 "pdflatex"
+  "DRU_Equipo12.out" 1797332224 9821 b5898189f267b13c8f1649db7e7405ad "pdflatex"
+  "DRU_Equipo12.tex" 1797332194 298866 d651d64bbd73f88746174b7f400c6720 ""
+  "DRU_Equipo12.toc" 1797332224 4862 552226392f3dc81a677125eb8916f08e "pdflatex"
   (generated)
   "DRU_Equipo12.aux"
   "DRU_Equipo12.fls"

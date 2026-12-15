@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.7)  12 DEC 2026 22:11
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.7)  15 DEC 2026 04:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -461,12 +461,34 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip93
 )
-(C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/xurl\xurl.sty
+(C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-abspage.sty
+Package: zref-abspage 2026-09-16 v2.38 Module abspage for zref (HO)
+
+(C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-base.sty
+Package: zref-base 2026-09-16 v2.38 Module base for zref (HO)
+
+(C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+) (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+Package zref Info: New property list: main on input line 772.
+Package zref Info: New property: default on input line 773.
+Package zref Info: New property: page on input line 774.
+)
+\c@abspage=\count320
+Package zref Info: New property: abspage on input line 68.
+) (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-savepos.sty
+Package: zref-savepos 2026-09-16 v2.38 Module savepos for zref (HO)
+Package zref Info: New property list: savepos on input line 57.
+Package zref Info: New property: posx on input line 59.
+Package zref Info: New property: posy on input line 60.
+) (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/xurl\xurl.sty
 Package: xurl 2022/01/09 v 0.10 modify URL breaks
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 33.
-LaTeX Font Info:    Trying to load font information for T1+qhv on input line 96
-.
+Package hyperref Info: Option `colorlinks' set `false' on input line 67.
+LaTeX Font Info:    Trying to load font information for T1+qhv on input line 15
+1.
 
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/tex-gyre\t1qhv.fd
 File: t1qhv.fd 2009/09/25 v1.2 font definition file for T1/qhv
@@ -474,35 +496,35 @@ File: t1qhv.fd 2009/09/25 v1.2 font definition file for T1/qhv
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdft
 ex.def
 File: l3backend-pdftex.def 2026-11-26 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count320
+\l__color_backend_stack_int=\count321
 ) (DRN_Equipo12.aux
-LaTeX Info: Redefining \. on input line 11.
-LaTeX Info: Redefining \% on input line 11.
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 11.
+(babel)             Reported on input line 12.
 )
 \openout1 = `DRN_Equipo12.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 96.
-LaTeX Font Info:    ... okay on input line 96.
-LaTeX Info: Redefining \. on input line 96.
-LaTeX Info: Redefining \% on input line 96.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Info: Redefining \. on input line 151.
+LaTeX Info: Redefining \% on input line 151.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -542,16 +564,16 @@ LaTeX Info: Redefining \% on input line 96.
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
 ii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count321
+\scratchcounter=\count322
 \scratchdimen=\dimen198
 \scratchbox=\box64
-\nofMPsegments=\count322
-\nofMParguments=\count323
+\nofMPsegments=\count323
+\nofMParguments=\count324
 \everyMPshowfont=\toks30
-\MPscratchCnt=\count324
+\MPscratchCnt=\count325
 \MPscratchDim=\dimen199
-\MPnumerator=\count325
-\makeMPintoPDFobject=\count326
+\MPnumerator=\count326
+\makeMPintoPDFobject=\count327
 \everyMPtoPDFconversion=\toks31
 )
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
@@ -564,13 +586,13 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-LaTeX Info: Redefining \microtypecontext on input line 96.
-Package microtype Info: Applying patch `item' on input line 96.
-Package microtype Info: Applying patch `toc' on input line 96.
-Package microtype Info: Applying patch `eqnum' on input line 96.
-Package microtype Info: Applying patch `footnote' on input line 96.
-Package microtype Info: Applying patch `verbatim' on input line 96.
-LaTeX Info: Redefining \microtypesetup on input line 96.
+LaTeX Info: Redefining \microtypecontext on input line 151.
+Package microtype Info: Applying patch `item' on input line 151.
+Package microtype Info: Applying patch `toc' on input line 151.
+Package microtype Info: Applying patch `eqnum' on input line 151.
+Package microtype Info: Applying patch `footnote' on input line 151.
+Package microtype Info: Applying patch `verbatim' on input line 151.
+LaTeX Info: Redefining \microtypesetup on input line 151.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -588,8 +610,378 @@ Package microtype Info: Loading generic protrusion settings for font family
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 96.
- (DRN_Equipo12.out) (DRN_Equipo12.out
-! I can't write on file `DRN_Equipo12.pdf'.
-(Press Enter to retry, or Control-C to exit; default file extension is `.pdf')
-Please type another file name for output: 
+Package hyperref Info: Link coloring OFF on input line 151.
+ (DRN_Equipo12.out) (DRN_Equipo12.out)
+\@outlinefile=\write3
+\openout3 = `DRN_Equipo12.out'.
+
+Package babel Info: Main language set to 'spanish'.
+Package hyperref Info: Option `pageanchor' set `false' on input line 153.
+
+(C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <10.95> on input line 174.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 174.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 174.
+
+[1
+
+{C:/Users/aleja/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/alej
+a/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ec.enc}]
+Package hyperref Info: Option `pageanchor' set `true' on input line 188.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 214.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 214.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 214.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 225.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 225.
+ [1]
+(DRN_Equipo12.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@toc=\write4
+\openout4 = `DRN_Equipo12.toc'.
+
+ [2
+
+] [3
+
+]
+<../Modelos/DRN/drn_ishikawa.png, id=141, 4095.3pt x 2436.10126pt>
+File: ../Modelos/DRN/drn_ishikawa.png Graphic file (type png)
+<use ../Modelos/DRN/drn_ishikawa.png>
+Package pdftex.def Info: ../Modelos/DRN/drn_ishikawa.png  used on input line 26
+2.
+(pdftex.def)             Requested size: 489.35266pt x 291.09286pt.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 266.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 266.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 266.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 266.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 268.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 268.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 268.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 268.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 268.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 268.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 270.
+<../Modelos/DRN/drn_modelo_objetivos_negocio.png, id=163, 1389.19pt x 1500.6062
+5pt>
+File: ../Modelos/DRN/drn_modelo_objetivos_negocio.png Graphic file (type png)
+<use ../Modelos/DRN/drn_modelo_objetivos_negocio.png>
+Package pdftex.def Info: ../Modelos/DRN/drn_modelo_objetivos_negocio.png  used 
+on input line 278.
+(pdftex.def)             Requested size: 489.38219pt x 528.63177pt.
+ [4 <../Modelos/DRN/drn_ishikawa.png (PNG copy)>]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 282.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 282.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 282.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 286.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 286.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 286.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 287.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 287.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 287.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 287.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 287.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 293.
+
+[5 <../Modelos/DRN/drn_modelo_objetivos_negocio.png (PNG copy)>]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 326.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 326.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 326.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 326.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 326.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <9> on input line 326.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 338.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 338.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 338.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 338.
+ [6] [7]
+<../Modelos/DRN/drn_arbol_caracteristicas.png, id=261, 3493.05pt x 1526.70375pt
+>
+File: ../Modelos/DRN/drn_arbol_caracteristicas.png Graphic file (type png)
+<use ../Modelos/DRN/drn_arbol_caracteristicas.png>
+Package pdftex.def Info: ../Modelos/DRN/drn_arbol_caracteristicas.png  used on 
+input line 385.
+(pdftex.def)             Requested size: 489.34348pt x 213.87685pt.
+
+[8 <../Modelos/DRN/drn_arbol_caracteristicas.png (PNG copy)>]
+Underfull \hbox (badness 2635) in paragraph at lines 438--438
+[]|\T1/qhv/b/n/9 (+20) No via-ble 
+ []
+
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 465.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 465.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 465.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 465.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 465.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 466.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 466.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 468.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 468.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 468.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 468.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 468.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 469.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 469.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 469.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 469.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 469.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 469.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 469.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 473.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 473.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 473.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 473.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 474.
+[9]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 502.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 502.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 502.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 514.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 517.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 517.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 517.
+ [10]
+Underfull \hbox (badness 1430) in paragraph at lines 576--576
+[]|\T1/qhv/b/n/9 (+20) DG-TI / 
+ []
+
+[11]
+<../Modelos/DRN/drn_diagrama_contexto.png, id=448, 2288.55pt x 1731.46875pt>
+File: ../Modelos/DRN/drn_diagrama_contexto.png Graphic file (type png)
+<use ../Modelos/DRN/drn_diagrama_contexto.png>
+Package pdftex.def Info: ../Modelos/DRN/drn_diagrama_contexto.png  used on inpu
+t line 591.
+(pdftex.def)             Requested size: 489.37471pt x 370.25061pt.
+ [12]
+<../Modelos/DRN/drn_mapa_ecosistema.png, id=458, 1626.075pt x 1038.88126pt>
+File: ../Modelos/DRN/drn_mapa_ecosistema.png Graphic file (type png)
+<use ../Modelos/DRN/drn_mapa_ecosistema.png>
+Package pdftex.def Info: ../Modelos/DRN/drn_mapa_ecosistema.png  used on input 
+line 597.
+(pdftex.def)             Requested size: 489.38942pt x 312.66545pt.
+ [13 <../Modelos/DRN/drn_diagrama_contexto.png (PNG copy)>] [14 <../Modelos/DRN
+/drn_mapa_ecosistema.png (PNG copy)>] [15]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 674.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 674.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 679.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 679.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 684.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 684.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 689.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 689.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 689.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 694.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 694.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 694.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 699.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 699.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 699.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 704.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 704.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 704.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 704.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 704.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 709.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 709.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 714.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 714.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 719.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 719.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 719.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 724.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 724.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 729.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 729.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 729.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 729.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 734.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 734.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 734.
+ [16
+
+] [17]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 765.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 768.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 768.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 774.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 774.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 774.
+
+Underfull \hbox (badness 1205) in paragraph at lines 775--775
+[]|\T1/qhv/b/n/9 (+20) Per-so-na 
+ []
+
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 780.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 780.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 780.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 783.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 783.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 783.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 783.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 783.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 786.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 789.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 789.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 789.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 789.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 792.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 795.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 804.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 807.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 810.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 810.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 813.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 816.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 819.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 822.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 828.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 831.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 834.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 837.
+[18
+
+] [19]
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 866.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 867.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 870.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 872.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 872.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 873.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 874.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 876.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 877.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 878.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 879.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 880.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 882.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 883.
+ [20
+
+]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 916.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
+ [21
+
+] (DRN_Equipo12.aux
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
+)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-26>
+ ***********
+Package rerunfilecheck Info: File `DRN_Equipo12.out' has not changed.
+(rerunfilecheck)             Checksum: F53AB99B1CDB65345FEBC063C3EC9AAD;4209.
+ ) 
+Here is how much of TeX's memory you used:
+ 16767 strings out of 467231
+ 280024 string characters out of 5400835
+ 799039 words of memory out of 5000000
+ 45760 multiletter control sequences out of 15000+600000
+ 692744 words of font info for 189 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 69i,12n,83p,1011b,682s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\aleja\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt
+0900.pk><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmr10.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/publi
+c/amsfonts/cm/cmsy10.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/ty
+pe1/public/tex-gyre/qhvb.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/font
+s/type1/public/tex-gyre/qhvbi.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/tex-gyre/qhvr.pfb><C:/Users/aleja/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/tex-gyre/qhvri.pfb>
+Output written on DRN_Equipo12.pdf (22 pages, 1175425 bytes).
+PDF statistics:
+ 787 PDF objects out of 1000 (max. 8388607)
+ 83 named destinations out of 1000 (max. 500000)
+ 47818 words of extra memory for PDF output out of 51595 (max. 10000000)
+

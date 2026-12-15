@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.7)  13 DEC 2026 01:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.7)  15 DEC 2026 04:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -464,7 +464,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/xurl\xurl.sty
 Package: xurl 2022/01/09 v 0.10 modify URL breaks
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 49.
+Package hyperref Info: Option `colorlinks' set `false' on input line 52.
 
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
@@ -478,7 +478,7 @@ Package: enumitem 2025/02/06 v3.11 Customized lists
    defining Unicode char U+2192 (decimal 8594)
    defining Unicode char U+2260 (decimal 8800)
    defining Unicode char U+202F (decimal 8239)
-LaTeX Font Info:    Trying to load font information for T1+qhv on input line 10
+LaTeX Font Info:    Trying to load font information for T1+qhv on input line 11
 5.
 
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/tex-gyre\t1qhv.fd
@@ -496,26 +496,26 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `DRU_Equipo12.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 105.
-LaTeX Font Info:    ... okay on input line 105.
-LaTeX Info: Redefining \. on input line 105.
-LaTeX Info: Redefining \% on input line 105.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Info: Redefining \. on input line 115.
+LaTeX Info: Redefining \% on input line 115.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -577,13 +577,13 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-LaTeX Info: Redefining \microtypecontext on input line 105.
-Package microtype Info: Applying patch `item' on input line 105.
-Package microtype Info: Applying patch `toc' on input line 105.
-Package microtype Info: Applying patch `eqnum' on input line 105.
-Package microtype Info: Applying patch `footnote' on input line 105.
-Package microtype Info: Applying patch `verbatim' on input line 105.
-LaTeX Info: Redefining \microtypesetup on input line 105.
+LaTeX Info: Redefining \microtypecontext on input line 115.
+Package microtype Info: Applying patch `item' on input line 115.
+Package microtype Info: Applying patch `toc' on input line 115.
+Package microtype Info: Applying patch `eqnum' on input line 115.
+Package microtype Info: Applying patch `footnote' on input line 115.
+Package microtype Info: Applying patch `verbatim' on input line 115.
+LaTeX Info: Redefining \microtypesetup on input line 115.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -601,60 +601,67 @@ Package microtype Info: Loading generic protrusion settings for font family
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 105.
+Package hyperref Info: Link coloring OFF on input line 115.
  (DRU_Equipo12.out) (DRU_Equipo12.out)
 \@outlinefile=\write3
 \openout3 = `DRU_Equipo12.out'.
 
 Package babel Info: Main language set to 'spanish'.
-Package hyperref Info: Option `pageanchor' set `false' on input line 106.
+Package hyperref Info: Option `pageanchor' set `false' on input line 116.
 
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 127.
+(Font)              <10.95> on input line 137.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 127.
+(Font)              <8> on input line 137.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 127.
+(Font)              <6> on input line 137.
 
 [1
 
 {C:/Users/aleja/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/alej
 a/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ec.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 144.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 187.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 187.
+Package hyperref Info: Option `pageanchor' set `true' on input line 154.
  [1]
 (DRU_Equipo12.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 4.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 4.
 )
 \tf@toc=\write4
 \openout4 = `DRU_Equipo12.toc'.
 
  [2
 
-] [3
+]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 209.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 209.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 209.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 209.
+ [3
 
 ]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 322.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 294.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 294.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 294.
 
-Underfull \hbox (badness 10000) in paragraph at lines 328--328
+Underfull \hbox (badness 10000) in paragraph at lines 297--297
 []|\T1/qhv/m/n/10 (+20) PY-03 / RC 
  []
 
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 332.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 334.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 299.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 299.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 299.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 299.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 300.
 LaTeX Font Info:    Trying to load font information for TS1+qhv on input line 3
-36.
+01.
 (C:\Users\aleja\AppData\Local\Programs\MiKTeX\tex/latex/tex-gyre\ts1qhv.fd
 File: ts1qhv.fd 2009/09/25 v1.2 font definition file for TS1/qhv
 )
@@ -665,696 +672,1025 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 [4{C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ts1.
 enc}]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 406.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 406.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 406.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 406.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 406.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 418.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 418.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 418.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 418.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 418.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 359.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 359.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 359.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 359.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 359.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 370.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 370.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 370.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 370.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 370.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 379.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 379.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 379.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 380.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 380.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 380.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 380.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 390.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 390.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 390.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 390.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 390.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 401.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 401.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 411.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 411.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 419.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 420.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 428.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 428.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 428.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 429.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 429.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 429.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 429.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 452.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 452.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 463.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 463.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 472.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 473.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 482.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 491.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 491.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 502.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 503.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 436.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 436.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 446.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 447.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 447.
  [5]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 536.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 538.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 540.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 454.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 454.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 478.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 479.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 480.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 481.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 481.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 481.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 481.
  [6]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 567.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 567.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 486.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 486.
+ [7]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 505.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 507.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 507.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 507.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 507.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 507.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 507.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 508.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 509.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 509.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 509.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 509.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 509.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 509.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 509.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 510.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 510.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 510.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 510.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 510.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 511.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 512.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 512.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 512.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 513.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 513.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 513.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 513.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 513.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 513.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 513.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 514.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 514.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 514.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 514.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 514.
+ [8]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 549.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 549.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 550.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 550.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 560.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 560.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 560.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 561.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 561.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 561.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 568.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 568.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 569.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 569.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 570.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 570.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 570.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 570.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 572.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 574.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 574.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 574.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 574.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 576.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 576.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 576.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 578.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 578.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 578.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 578.
-
-Underfull \hbox (badness 1122) in paragraph at lines 578--579
-[]|\T1/qhv/m/n/10 (+20) Prác-ti-ca do-cu-men-ta-da en 
- []
-
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 580.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 580.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 581.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 581.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 582.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 582.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 582.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 582.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 582.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 584.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 584.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 584.
-[7]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 628.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 628.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 640.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 640.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 640.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 587.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 587.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 588.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 588.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 589.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 589.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 599.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 599.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 600.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 601.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 601.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 601.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 601.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 606.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 606.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 607.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 607.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 607.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 608.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 608.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 615.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 615.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 616.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 616.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 617.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 617.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 617.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 627.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 627.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 629.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 639.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 639.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 641.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 641.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 641.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 641.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 649.
 Package hyperref Info: Option `pdfnewwindow' set `true' on input line 649.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 650.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 650.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 650.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 662.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 662.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 663.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 663.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 663.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 674.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 674.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 675.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 675.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 687.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 688.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 688.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 688.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 688.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 700.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 700.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 700.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 701.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 701.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 710.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 710.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 711.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 711.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 711.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 724.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 737.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 737.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 737.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 737.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 748.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 769.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 769.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 782.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 782.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 782.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 795.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 795.
- [8] [9]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 879.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 917.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 998.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 998.
- [10] [11] [12] [13] [14]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1137.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1137.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1137.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1179.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1180.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1180.
- [15
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 651.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 670.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 670.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 680.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 680.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 682.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 682.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 682.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 692.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 692.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 694.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 694.
+ [9] [10]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 751.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 751.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 763.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 763.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 768.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 778.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 778.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 791.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 791.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 801.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 801.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 803.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 814.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 814.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 828.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 828.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 840.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 840.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 851.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 851.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 864.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 864.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 864.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 876.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 876.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 888.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 888.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 903.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 903.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 915.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 931.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 931.
+ [11] [12]
+<../Modelos/DRU/dru_casos_uso_pk01.png, id=993, 676.5275pt x 629.35126pt>
+File: ../Modelos/DRU/dru_casos_uso_pk01.png Graphic file (type png)
+<use ../Modelos/DRU/dru_casos_uso_pk01.png>
+Package pdftex.def Info: ../Modelos/DRU/dru_casos_uso_pk01.png  used on input l
+ine 954.
+(pdftex.def)             Requested size: 489.40144pt x 455.27405pt.
+ [13]
+<../Modelos/DRU/dru_casos_uso_pk02.png, id=1004, 572.1375pt x 403.5075pt>
+File: ../Modelos/DRU/dru_casos_uso_pk02.png Graphic file (type png)
+<use ../Modelos/DRU/dru_casos_uso_pk02.png>
+Package pdftex.def Info: ../Modelos/DRU/dru_casos_uso_pk02.png  used on input l
+ine 959.
+(pdftex.def)             Requested size: 489.39217pt x 345.15027pt.
+ [14 <../Modelos/DRU/dru_casos_uso_pk01.png (PNG copy)>]
+<../Modelos/DRU/dru_casos_uso_pk03.png, id=1012, 646.415pt x 420.57124pt>
+File: ../Modelos/DRU/dru_casos_uso_pk03.png Graphic file (type png)
+<use ../Modelos/DRU/dru_casos_uso_pk03.png>
+Package pdftex.def Info: ../Modelos/DRU/dru_casos_uso_pk03.png  used on input l
+ine 964.
+(pdftex.def)             Requested size: 489.38672pt x 318.40533pt.
+ [15 <../Modelos/DRU/dru_casos_uso_pk02.png (PNG copy)>]
+<../Modelos/DRU/dru_arquitectura_paquetes.png, id=1018, 833.1125pt x 537.00626p
+t>
+File: ../Modelos/DRU/dru_arquitectura_paquetes.png Graphic file (type png)
+<use ../Modelos/DRU/dru_arquitectura_paquetes.png>
+Package pdftex.def Info: ../Modelos/DRU/dru_arquitectura_paquetes.png  used on 
+input line 968.
+(pdftex.def)             Requested size: 489.39647pt x 315.45435pt.
 
-] [16]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1268.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1268.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1269.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1271.
- [17
+[16 <../Modelos/DRU/dru_casos_uso_pk03.png (PNG copy)> <../Modelos/DRU/dru_arqu
+itectura_paquetes.png (PNG copy)>] [17]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1048.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1049.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1049.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1052.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1052.
+ [18
 
-] [18]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1365.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1365.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1365.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1365.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1365.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1365.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1365.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1366.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1366.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1368.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1368.
- [19
+] [19]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1115.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1115.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1116.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1117.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1119.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1119.
+ [20
 
-] [20]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1447.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1447.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1448.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1448.
- [21
+] [21]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1194.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1194.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1194.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1194.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1194.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1194.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1194.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1195.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1195.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1196.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1196.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1198.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1198.
+ [22
 
-]
-[22]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1538.
- [23
+] [23] [24]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1254.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1254.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1255.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1255.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1258.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1258.
 
-] [24]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1635.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1636.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1636.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1636.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1636.
- [25
+[25
 
 ] [26]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1718.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1718.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1718.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1719.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1719.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1322.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1322.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1322.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1322.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1322.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1322.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1323.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1326.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1326.
  [27
 
 ] [28]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1814.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1815.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1815.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1398.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1399.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1399.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1399.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1399.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1402.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1402.
  [29
 
-] [30] [31
+] [30]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1459.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1459.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1459.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1460.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1460.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1463.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1463.
+ [31
 
 ] [32]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1988.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1988.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1988.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1988.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1989.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1989.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1533.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1534.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1534.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1534.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1537.
  [33
 
 ] [34]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2035.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2035.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2035.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2035.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2084.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2084.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2084.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2084.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2085.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2085.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2087.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2087.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2093.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1606.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1606.
  [35
 
 ] [36]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2180.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2180.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2180.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2180.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2181.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2181.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2183.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2183.
-
-[37
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1664.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1664.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1667.
+ [37
 
 ] [38]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2263.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2263.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2263.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1698.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1698.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1698.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1698.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1737.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1737.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1737.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1737.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1738.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1738.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1739.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1739.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1741.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1741.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1742.
  [39
 
-] [40]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2305.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2305.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2305.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2305.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2357.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2357.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2357.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2357.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2357.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2357.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2358.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2358.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2358.
+]
+[40]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1812.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1812.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1813.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1813.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1815.
  [41
 
 ] [42]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2439.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2440.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1872.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1872.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1872.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1875.
  [43
 
+] [44]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1904.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1904.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1904.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1904.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1945.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1945.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1945.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1948.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1948.
+ [45
+
+] [46]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 1979.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2005.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2005.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2005.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2008.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2008.
+ [47
+
 ]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2483.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2483.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2483.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2486.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2486.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2486.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2486.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2489.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2489.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2489.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2489.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2489.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2492.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2492.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2495.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2495.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2498.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2498.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2498.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2498.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2498.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2501.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2501.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2501.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2504.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2504.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2504.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2504.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2507.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2507.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2507.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2507.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2510.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2513.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2513.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2513.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2516.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2522.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2522.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2525.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2525.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2525.
- [44] [45] [46] [47] [48]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2555.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2555.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2555.
- [49]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2670.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2670.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2688.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2688.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2706.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2790.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2790.
- [50]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2861.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2861.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2861.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2877.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2877.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3069.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3069.
- [51]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3111.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2041.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2041.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2041.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2041.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2041.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2043.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2043.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2043.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2043.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2043.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2043.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2045.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2045.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2045.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2045.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2045.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2045.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2045.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2047.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2047.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2047.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2047.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2049.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2049.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2049.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2049.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2051.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2051.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2051.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2051.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2051.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2051.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2051.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2053.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2053.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2053.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2053.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2053.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2053.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2055.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2055.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2055.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2055.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2055.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2055.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2057.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2057.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2057.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2057.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2057.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2057.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2059.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2059.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2059.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2061.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2061.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2061.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2061.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2061.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2063.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2063.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2063.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2065.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2065.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2067.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2067.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2067.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2067.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2069.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2069.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2069.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2069.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2069.
+ [48] [49] [50] [51] [52]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2096.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2096.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2096.
+ [53]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2161.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2161.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2172.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2172.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2185.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2185.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2198.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2198.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2200.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2200.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2213.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2213.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2217.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2217.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2229.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2229.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2234.
+ [54]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2296.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2296.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2296.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2296.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2310.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2310.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2374.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2374.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2374.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2387.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2387.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2389.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2389.
 
-[52]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3151.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3151.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3151.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3154.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3157.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3157.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3157.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3157.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3160.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3160.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3160.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3163.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3166.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3166.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3166.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3166.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3166.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3169.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3169.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3169.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3169.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3172.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3172.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3172.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3172.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3172.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3178.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3178.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3178.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3181.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3181.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3184.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3184.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3184.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3184.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3184.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3184.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3184.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3187.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3187.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3190.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3190.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3190.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3190.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3190.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3190.
- [53] [54] [55]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3238.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3238.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3238.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3238.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3238.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3241.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3241.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3244.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3244.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3244.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3244.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3247.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3247.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3247.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3247.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3250.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3250.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3253.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3253.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3253.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3256.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3259.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3259.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3259.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3259.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3262.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3265.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3268.
- [56] [57]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3313.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3313.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3313.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3313.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3316.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3316.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3319.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3319.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3319.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3319.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3319.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3322.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3322.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3322.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3322.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3322.
- [58] [59] [60]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3434.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3434.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3437.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3437.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3440.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3443.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3443.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3443.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3443.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3443.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3449.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3449.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3452.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3452.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3452.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3452.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3452.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3455.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3458.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3458.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3458.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3458.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3458.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3461.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3461.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3461.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3464.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3471.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3471.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3471.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3471.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3474.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3474.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3474.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3474.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3474.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3481.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3481.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3481.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3481.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3481.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3481.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3484.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3484.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3484.
+[55]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2566.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2566.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2606.
+ [56]
+<../Modelos/DRU/dru_diagrama_transicion_estados.png, id=3020, 1231.60126pt x 12
+90.8225pt>
+File: ../Modelos/DRU/dru_diagrama_transicion_estados.png Graphic file (type png
+)
+<use ../Modelos/DRU/dru_diagrama_transicion_estados.png>
+Package pdftex.def Info: ../Modelos/DRU/dru_diagrama_transicion_estados.png  us
+ed on input line 2612.
+(pdftex.def)             Requested size: 489.38065pt x 512.91238pt.
+ [57 <../Modelos/DRU/dru_diagrama_transicion_estados.png (PNG copy)>]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2645.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2645.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2645.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2645.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2645.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2647.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2647.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2647.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2649.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2649.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2649.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2649.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2649.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2649.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2651.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2651.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2651.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2651.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2651.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2653.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2653.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2653.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2655.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2655.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2655.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2655.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2655.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2655.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2655.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2657.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2657.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2657.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2657.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2657.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2657.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2659.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2661.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2661.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2663.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2665.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2665.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2665.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2665.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2667.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2669.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2671.
+
+[58] [59] [60]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2683.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2683.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2714.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2714.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2714.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2714.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2714.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2716.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2716.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2718.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2718.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2718.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2718.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2720.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2720.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2720.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2720.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2722.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2722.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2724.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2724.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2724.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2726.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2728.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2728.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2728.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2728.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2730.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2730.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2732.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2734.
  [61] [62]
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3522.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3522.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3522.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3522.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3522.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3525.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3525.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3525.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3528.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3528.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3531.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3531.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3531.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3531.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3531.
-
-Underfull \hbox (badness 1127) in paragraph at lines 3531--3532
-[]|[][][][][][][]\T1/qhv/m/n/10 (+20) ; [][][][][][][]; 
- []
-
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3534.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3537.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3540.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3543.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3543.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3543.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3546.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3546.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3546.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3552.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3552.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3552.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3552.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3552.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3552.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3555.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3555.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3558.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3561.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3561.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3561.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3561.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3564.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3564.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3567.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3567.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3567.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3573.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3573.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3573.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3576.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3576.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3576.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3579.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3579.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3579.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3579.
-
-Underfull \hbox (badness 1527) in paragraph at lines 3579--3580
-[][][][][][][]\T1/qhv/m/n/10 (+20) , flu-jos 6.0 y 6.1; 
- []
-
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3582.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3582.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3582.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3582.
-
-Underfull \hbox (badness 1092) in paragraph at lines 3582--3583
-[]|\T1/qhv/m/n/10 (+20) CU-N02; [][][][][][][]; [][][][][][][]; 
- []
-
-
-Underfull \hbox (badness 1127) in paragraph at lines 3582--3583
-[][][][][][][]\T1/qhv/m/n/10 (+20) ; [][][][][][][]; 
- []
-
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3585.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3585.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3585.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3585.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3585.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3588.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3588.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3588.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3588.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3588.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3588.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3591.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3591.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3591.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3600.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3603.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3603.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3603.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3603.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3603.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3609.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3609.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3609.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3612.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3612.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3612.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3612.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3612.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3612.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3612.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3615.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3615.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3621.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3621.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3621.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3624.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3624.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3624.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3627.
-Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3627.
-[63] [64] [65] [66] [67] [68] (DRU_Equipo12.aux
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2771.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2773.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2773.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2775.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2777.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2777.
+ [63] [64]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2811.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2813.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2813.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2813.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2813.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2815.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2817.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2817.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2817.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2817.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2819.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2819.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2819.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2819.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2821.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2821.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2821.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2821.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2823.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2823.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2823.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2823.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2825.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2827.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2827.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2827.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2827.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2829.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2829.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2829.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2831.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2831.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2831.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2831.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2831.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2833.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2833.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2833.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2835.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2835.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2835.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2835.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2835.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2835.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2837.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2837.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2837.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2837.
+ [65] [66]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2867.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2869.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2869.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2869.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2869.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2871.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2873.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2873.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2873.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2873.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2873.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2873.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2875.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2877.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2877.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2879.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2879.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2879.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2879.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2881.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2883.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2883.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2883.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2885.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2885.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2885.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2885.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2885.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2885.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2885.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2887.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2887.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2887.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2887.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2887.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2889.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2889.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2889.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2892.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2894.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2894.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2894.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2894.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2894.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2894.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2896.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2896.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2896.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2896.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2896.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2896.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2896.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2899.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2901.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2903.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2903.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2903.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2903.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2903.
+ [67] [68] [69]
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2938.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2938.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2938.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2938.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2938.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2938.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2938.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2940.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2940.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2940.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2940.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2940.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2942.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2942.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2944.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2946.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2946.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2946.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2948.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2950.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2952.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2952.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2952.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2954.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2954.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2954.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2954.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2954.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2956.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2956.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2958.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2958.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2958.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2958.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2958.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2958.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2960.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2960.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2962.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2962.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2962.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2964.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2964.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2964.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2964.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2966.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2966.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2968.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2968.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2968.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2972.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2972.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2972.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2972.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2972.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2972.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2974.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2974.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2974.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2976.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2976.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2976.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2976.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2978.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2978.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2978.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2978.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2980.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2980.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2980.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2980.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2980.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2982.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2982.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2982.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2982.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2982.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2982.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2984.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2984.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2984.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2986.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2986.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2990.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2992.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2992.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2992.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2992.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2992.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2996.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2996.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2996.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 2998.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3000.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3000.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3002.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3002.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3004.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3006.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3006.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3006.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3008.
+Package hyperref Info: Option `pdfnewwindow' set `true' on input line 3008.
+ [70] [71] [72]
+[73] [74] [75] (DRU_Equipo12.aux
 LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
 )
@@ -1363,84 +1699,24 @@ LaTeX2e <2026-11-01>
 L3 programming layer <2026-11-26>
  ***********
 Package rerunfilecheck Info: File `DRU_Equipo12.out' has not changed.
-(rerunfilecheck)             Checksum: BA87FFD261E95CB1AE78CCE12A167A05;10033.
+(rerunfilecheck)             Checksum: B5898189F267B13C8F1649DB7E7405AD;9821.
  ) 
 Here is how much of TeX's memory you used:
- 16990 strings out of 467231
- 280003 string characters out of 5400835
- 921963 words of memory out of 5000000
- 45837 multiletter control sequences out of 15000+600000
- 681435 words of font info for 170 fonts, out of 8000000 for 9000
+ 17337 strings out of 467231
+ 286526 string characters out of 5400835
+ 929380 words of memory out of 5000000
+ 45888 multiletter control sequences out of 15000+600000
+ 677591 words of font info for 165 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 69i,13n,83p,1368b,672s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-pdfTeX warning (dest): name{pq-04} has been referenced but does not exist, repl
-aced by a fixed one
-
-
-pdfTeX warning (dest): name{pq-02} has been referenced but does not exist, repl
-aced by a fixed one
-
-
-pdfTeX warning (dest): name{pq-01} has been referenced but does not exist, repl
-aced by a fixed one
-
-
-pdfTeX warning (dest): name{p-08} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-07} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-05} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-16} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-15} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-06} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-14} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-13} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-10} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-12} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-11} has been referenced but does not exist, repla
-ced by a fixed one
-
-
-pdfTeX warning (dest): name{p-09} has been referenced but does not exist, repla
-ced by a fixed one
-
-<C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cm
-sy10.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-g
-yre/qhvb.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/public/t
-ex-gyre/qhvr.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/publ
-ic/tex-gyre/qhvri.pfb>
-Output written on DRU_Equipo12.pdf (69 pages, 748441 bytes).
+ 69i,13n,83p,1486b,676s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmsy10.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex
+-gyre/qhvb.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/tex-gyre/qhvr.pfb><C:/Users/aleja/AppData/Local/Programs/MiKTeX/fonts/type1/pu
+blic/tex-gyre/qhvri.pfb>
+Output written on DRU_Equipo12.pdf (76 pages, 1366078 bytes).
 PDF statistics:
- 2560 PDF objects out of 2984 (max. 8388607)
- 269 named destinations out of 1000 (max. 500000)
- 41305 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 4595 PDF objects out of 5155 (max. 8388607)
+ 573 named destinations out of 1000 (max. 500000)
+ 39274 words of extra memory for PDF output out of 42996 (max. 10000000)
 
