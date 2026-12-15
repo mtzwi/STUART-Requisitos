@@ -1,4 +1,4 @@
-# STUART-Requisitos
+
 # STUART — Ingeniería de Requisitos
 
 **Sistema de Trazabilidad Universitaria de Ajustes Razonables y Tecnológicos**  
