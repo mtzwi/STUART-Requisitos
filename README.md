@@ -4,9 +4,7 @@
 **Sistema de Trazabilidad Universitaria de Ajustes Razonables y Tecnológicos**  
 *Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares*
 
-![Versión](https://img.shields.io/badge/Versi%C3%B3n-v1.0%20(L%C3%ADnea%20base%20parcial)-blue)
-![Institución](https://img.shields.io/badge/Instituci%C3%B3n-Universidad%20Veracruzana%20(FEI)-006847)
-![Equipo](https://img.shields.io/badge/Equipo-Equipo%2012-informational)
+
 
 ---
 
